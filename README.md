@@ -1,2 +1,50 @@
-# steam-price-archive
-Daily Steam price history, starting with Saudi Arabia. Vibe coded: written with AI by a complete beginner.
+# Steam Price Archive
+
+> ## ⚠️ This whole project is vibe coded
+> I'm not a programmer, I'm a complete beginner. I ran into a problem and tried to solve it myself, using AI. **An AI (Claude) wrote all of the code and this page.** The ideas and decisions are mine.
+>
+> Expect mistakes. Please read the code before you rely on it. If you know better, corrections are very welcome.
+
+A small bot that saves the price of everything on Steam once a day, starting with Saudi Arabia.
+
+## Why I made it
+I wanted to see past Steam prices in Saudi riyals on my Steam Deck. The open data I found covered many games, but I couldn't find DLC in it. So I tried to fill the gap myself.
+
+This is not made by Valve, SteamDB or Open-SteamDB. Prices come straight from Steam. Nothing is taken from SteamDB.
+
+## What it saves
+Games, DLC, demos, software, soundtracks, videos and hardware, plus the packages and bundles sold on their pages. Prices are saved only when they change.
+
+## How to read it
+Prices are in `data/<country>/<kind>/<file>.json`. The kind is `app`, `sub` (packages) or `bundle`.
+The file is the ID without its last digit, then the last three digits of that. Elden Ring is app 1245620, so it is in `data/SA/app/562.json`:
+
+```json
+"1245620":{"name":"ELDEN RING","type":"game","prices":[[1798480000,16185,24900,35,1799085600]]}
+```
+
+Each price is `[time, price, full price, discount %, sale end]`.
+- Times are Unix seconds (UTC).
+- Prices are in hundredths: `16185` is 161.85.
+- `0` means free. `null` means it is not sold in that country.
+- The sale end is there only during a sale, and only if Steam gives one.
+
+`data/status.json` says when the last full check was.
+
+## Good to know
+- History starts on the day the bot first ran. Older prices cannot be recovered.
+- The first time in an item's list is when the bot first saw that price. The price may be older.
+- The bot looks once a day, so a very short sale can be missed.
+- An app's normal package has the same price as the app, so it is not saved twice.
+- It uses Steam store addresses that Valve does not document. They can change.
+
+## Open-SteamDB
+[Open-SteamDB](https://github.com/LOVAHE/Open-SteamDB) inspired this. `export_osdb.py` copies this archive into its file layout.
+
+## Run your own
+1. Copy these files into a public GitHub repository.
+2. Open **Actions**, choose **Save Steam prices**, then **Run workflow**.
+
+It then runs by itself every day. For other countries, add a repository variable named `COUNTRIES`, for example `SA,US`. Each country takes about 330 requests a day.
+
+The code is vibe coded (written by AI) and under the MIT License.
