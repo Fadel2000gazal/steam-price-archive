@@ -209,7 +209,7 @@
 "4304440":{"name":"Quichotte: Desktop Knight Demo","type":"demo","prices":[[1798464212,0,0,0]]},
 "4324440":{"name":"CUBEMAN","type":"game","prices":[[1798463817,275,275,0]]},
 "4344440":{"name":"HoloSeeker: First Skin Release - Tokoyami Towa","type":"dlc","prices":[[1798464558,275,275,0]]},
-"4374440":{"name":"Submarine Homesick Blues","type":"game","prices":[[1798464336,462,1850,75,1798480800]]},
+"4374440":{"name":"Submarine Homesick Blues","type":"game","prices":[[1798464336,462,1850,75,1798480800],[1798497770,1850,1850,0]]},
 "4384440":{"name":"Bush 1022 Demo","type":"demo","prices":[[1798463764,0,0,0]]},
 "4424440":{"name":"RPG Maker MV - Timed Input Plugin","type":"dlc","prices":[[1798464249,2636,3295,20,1799085600]]},
 "4444440":{"name":"Fantasy Grounds - Book of Blades","type":"dlc","prices":[[1798463901,4119,5149,20,1799085600]]},
@@ -260,5 +260,6 @@
 "5684440":{"name":"Hearthrealm Idle","type":"game","prices":[[1798463977,0,0,0]]},
 "5734440":{"name":"Ascent Surf Demo","type":"demo","prices":[[1798463718,0,0,0]]},
 "5774440":{"name":"Per Ardua Ad Astra: Torn Skies Demo","type":"demo","prices":[[1798464172,0,0,0]]},
-"5794440":{"name":"ProjectOasis2 Soundtrack","type":"music","prices":[[1798464558,1394,1549,10,1798999205]]}
+"5794440":{"name":"ProjectOasis2 Soundtrack","type":"music","prices":[[1798464558,1394,1549,10,1798999205]]},
+"5954440":{"name":"Terrible Builders Demo","type":"demo","prices":[[1798497800,0,0,0]]}
 }

@@ -221,7 +221,7 @@
 "4516970":{"name":"Ego Lifting Simulator","type":"game","prices":[[1798463877,1799,2399,25,1799085600]]},
 "4536970":{"name":"Fish House Simulator","type":"game","prices":[[1798463922,450,1800,75,1799085600]]},
 "4566970":{"name":"The Grounds Escape","type":"game","prices":[[1798464380,639,1599,60,1799085600]]},
-"4616970":{"name":"S-Ranker","type":"game","prices":[[1798464261,976,1149,15,1798480848]]},
+"4616970":{"name":"S-Ranker","type":"game","prices":[[1798464261,976,1149,15,1798480848],[1798497685,1149,1149,0]]},
 "4626970":{"name":"Soulstack Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "4656970":{"name":"GoHome Demo","type":"demo","prices":[[1798463956,0,0,0]]},
 "4666970":{"name":"SCI±FL","type":"game","prices":[[1798464270,299,599,50,1799085600]]},
@@ -255,5 +255,6 @@
 "5676970":{"name":"Kakushigami | 隠し神","type":"game","prices":[[1798464027,1019,1199,15,1799344847]]},
 "5706970":{"name":"Roadlight Demo","type":"demo","prices":[[1798464237,0,0,0]]},
 "5776970":{"name":"Realm and River","type":"game","prices":[[1798464220,2429,2699,10,1798999251]]},
+"5926970":{"name":"Welcome to Emba - Digital Artbook & Poster","type":"dlc","prices":[[1798497942,681,909,25,1799690427]]},
 "5936970":{"name":"Mines and Lies Demo","type":"demo","prices":[[1798464095,0,0,0]]}
 }

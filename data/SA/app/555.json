@@ -37,7 +37,7 @@
 "945550":{"name":"Tiger Striker","type":"game","prices":[[1798464414,0,0,0]]},
 "955550":{"name":"Root Beer On Tap","type":"game","prices":[[1798464243,1395,1395,0]]},
 "975550":{"name":"SoundPackager 10","type":"software","prices":[[1798464308,1011,1349,25,1799085600]]},
-"985550":{"name":"Escape Legacy : Ancient Scrolls Demo","type":"demo","prices":[[1798463887,0,0,0]]},
+"985550":{"name":"Escape Legacy : Ancient Scrolls Demo","type":"demo","prices":[[1798463887,0,0,0],[1798498038,null]]},
 "1005550":{"name":"World of Warships — Huanghe","type":"dlc","prices":[[1798464503,7200,7200,0]]},
 "1015550":{"name":"Asdivine Dios","type":"game","prices":[[1798463718,1290,4300,70,1799085600]]},
 "1025550":{"name":"Great Battles of the American Civil War","type":"game","prices":[[1798463961,1097,2195,50,1799085600]]},

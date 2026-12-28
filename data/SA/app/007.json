@@ -244,5 +244,6 @@
 "5780070":{"name":"LocalLore","type":"game","prices":[[1798464059,0,0,0]]},
 "5820070":{"name":"The Hole Is Hungry Demo","type":"demo","prices":[[1798464380,0,0,0]]},
 "5870070":{"name":"深掘矿工 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
-"5920070":{"name":"Enderball Demo","type":"demo","prices":[[1798463882,0,0,0]]}
+"5920070":{"name":"Enderball Demo","type":"demo","prices":[[1798463882,0,0,0]]},
+"6000070":{"name":"Chrysabliss Demo","type":"demo","prices":[[1798497152,0,0,0]]}
 }

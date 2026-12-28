@@ -231,7 +231,7 @@
 "4864610":{"name":"Void Reaver - Supporter Pack","type":"dlc","prices":[[1798464472,456,609,25,1799085600]]},
 "4884610":{"name":"Wend","type":"game","prices":[[1798464488,2649,5299,50,1799085600]]},
 "4894610":{"name":"Cozy Liora - Dog Companion🐶","type":"dlc","prices":[[1798463810,157,315,50,1799085600]]},
-"4904610":{"name":"Memoirs Demo","type":"demo","prices":[[1798464087,0,0,0]]},
+"4904610":{"name":"Memoirs Demo","type":"demo","prices":[[1798464087,0,0,0],[1798498038,null]]},
 "4914610":{"name":"Dear Magical Girls","type":"game","prices":[[1798463832,0,0,0]]},
 "4934610":{"name":"Hidden Cats: Castle","type":"game","prices":[[1798463985,315,315,0]]},
 "4954610":{"name":"Bumper Core","type":"game","prices":[[1798463764,1875,1875,0]]},

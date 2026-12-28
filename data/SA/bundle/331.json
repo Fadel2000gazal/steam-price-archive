@@ -46,8 +46,8 @@
 "103312":{"name":"Click the Button x Horde of Distraction","type":"bundle","prices":[[1798463793,2737,2949,7,1799085600]]},
 "103313":{"name":"Roll for Order: Sort Every Set! x No Asteroids","type":"bundle","prices":[[1798464132,3778,3778,0]]},
 "103315":{"name":"Cozy Potions: Craft & Sort","type":"bundle","prices":[[1798463810,3288,4667,30,1799085600]]},
-"103316":{"name":"A Place for Hue x Tidy Up the Flower Shop","type":"bundle","prices":[[1798463686,2608,3058,15,1798480841]]},
-"103317":{"name":"A Place for Hue x Tidy Up the Flower Shop Christmas","type":"bundle","prices":[[1798463686,3076,3238,5,1798480841]]},
-"103318":{"name":"Too Many Things to Sort","type":"bundle","prices":[[1798463686,2464,3058,19,1798480841]]},
-"103319":{"name":"A Place for Hue x Tidy Farm","type":"bundle","prices":[[1798463686,2464,3058,19,1798480841]]}
+"103316":{"name":"A Place for Hue x Tidy Up the Flower Shop","type":"bundle","prices":[[1798463686,2608,3058,15,1798480841],[1798497039,2770,3058,9,1799085600]]},
+"103317":{"name":"A Place for Hue x Tidy Up the Flower Shop Christmas","type":"bundle","prices":[[1798463686,3076,3238,5,1798480841],[1798497039,3238,3238,0]]},
+"103318":{"name":"Too Many Things to Sort","type":"bundle","prices":[[1798463686,2464,3058,19,1798480841],[1798497039,2626,3058,14,1799085600]]},
+"103319":{"name":"A Place for Hue x Tidy Farm","type":"bundle","prices":[[1798463686,2464,3058,19,1798480841],[1798497039,2626,3058,14,1799085600]]}
 }

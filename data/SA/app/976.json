@@ -46,7 +46,7 @@
 "1029760":{"name":"TANKNAROK","type":"game","prices":[[1798464357,1046,1395,25,1799085600]]},
 "1039760":{"name":"Nightstar: Alliance Original Soundtrack","type":"dlc","prices":[[1798464132,299,299,0]]},
 "1089760":{"name":"Mini Transport","type":"game","prices":[[1798464095,220,275,20,1799085600]]},
-"1099760":{"name":"Escape Legacy VR Demo","type":"demo","prices":[[1798463887,0,0,0]]},
+"1099760":{"name":"Escape Legacy VR Demo","type":"demo","prices":[[1798463887,0,0,0],[1798498038,null]]},
 "1119760":{"name":"Rainbow Jigsaw 彩虹拼图","type":"game","prices":[[1798464215,262,525,50,1799085600]]},
 "1129760":{"name":"String Theory","type":"game","prices":[[1798464333,3095,3095,0]]},
 "1139760":{"name":"DEDstress","type":"game","prices":[[1798463835,2195,2195,0]]},

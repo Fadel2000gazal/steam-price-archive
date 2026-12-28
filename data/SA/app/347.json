@@ -216,6 +216,7 @@
 "4913470":{"name":"Forza Horizon 6 1983 Nissan Skyline 2000 Turbo RS","type":"dlc","prices":[[1798463930,1200,1200,0]]},
 "4953470":{"name":"CapyHaven","type":"game","prices":[[1798463772,3186,3749,15,1799085600]]},
 "5043470":{"name":"MEAT PARADE Demo","type":"demo","prices":[[1798464081,0,0,0]]},
+"5073470":{"name":"Tactical Tile Breaker Incremental","type":"game","prices":[[1798497790,1264,2039,38,1799690454]]},
 "5083470":{"name":"ORACLE: Humanity, Automated","type":"game","prices":[[1798464152,2060,2575,20,1799085600]]},
 "5113470":{"name":"Anomalies Files","type":"game","prices":[[1798463708,809,1349,40,1798567231]]},
 "5123470":{"name":"DOA6LR Minato Debut Costume Bundle","type":"dlc","prices":[[1798463853,2500,2500,0]]},
@@ -238,5 +239,6 @@
 "5783470":{"name":"Minesweeper: Retiled Demo","type":"demo","prices":[[1798464095,0,0,0]]},
 "5793470":{"name":"The Greatest Rock Paper Scissors Demo","type":"demo","prices":[[1798464380,0,0,0]]},
 "5843470":{"name":"RigidGems Museum Demo","type":"demo","prices":[[1798464231,0,0,0]]},
-"5873470":{"name":"Guardia del Umbral Demo","type":"demo","prices":[[1798463966,0,0,0]]}
+"5873470":{"name":"Guardia del Umbral Demo","type":"demo","prices":[[1798463966,0,0,0]]},
+"6003470":{"name":"ROAR Demo","type":"demo","prices":[[1798497659,0,0,0]]}
 }

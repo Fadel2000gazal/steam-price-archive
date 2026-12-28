@@ -225,7 +225,7 @@
 "5350430":{"name":"Foundry","type":"software","prices":[[1798463932,1502,1502,0]]},
 "5380430":{"name":"TBS: TASK BAR SURVIVOR Demo","type":"demo","prices":[[1798464359,0,0,0]]},
 "5400430":{"name":"Nordrstein: Vikings Together","type":"game","prices":[[1798464137,182,609,70,1799085600]]},
-"5420430":{"name":"Beach Manager Simulator Demo","type":"demo","prices":[[1798463735,0,0,0]]},
+"5420430":{"name":"Beach Manager Simulator Demo","type":"demo","prices":[[1798463735,0,0,0],[1798498038,null]]},
 "5440430":{"name":"Fenrir's Ragnarök – Die Kinder Lokis","type":"dlc","prices":[[1798463914,1549,1549,0]]},
 "5450430":{"name":"Hillbilly Yacht Club: Fishing","type":"game","prices":[[1798463985,0,0,0]]},
 "5490430":{"name":"Don't Drop It Demo","type":"demo","prices":[[1798463856,0,0,0]]},

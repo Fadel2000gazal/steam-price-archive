@@ -37,14 +37,14 @@
 "78517":{"name":"Miseria X Idle Chapel","type":"bundle","prices":[[1798464001,2406,3688,35,1799085600]]},
 "78518":{"name":"Youth Legend","type":"bundle","prices":[[1798464541,3080,9358,67,1799085600]]},
 "78519":{"name":"Fun Spaceship Adventures","type":"bundle","prices":[[1798464100,4560,6816,33,1799085600]]},
-"88510":{"name":"Super Adventure Handshakes","type":"bundle","prices":[[1798463972,1671,4161,60,1798480804]]},
+"88510":{"name":"Super Adventure Handshakes","type":"bundle","prices":[[1798463972,1671,4161,60,1798480804],[1798497357,2065,4161,50,1799085600]]},
 "88511":{"name":"SquidlyGeolight","type":"bundle","prices":[[1798463948,994,994,0]]},
 "88512":{"name":"Incremental Fishing x SmashCore","type":"bundle","prices":[[1798464006,1760,2533,31,1799085600]]},
 "88513":{"name":"Cozy Sim","type":"bundle","prices":[[1798463810,5872,7619,23,1799085600]]},
-"88516":{"name":"Fight then Shake","type":"bundle","prices":[[1798463972,2012,3239,38,1798480804]]},
+"88516":{"name":"Fight then Shake","type":"bundle","prices":[[1798463972,2012,3239,38,1798480804],[1798497357,2406,3239,26,1799085600]]},
 "88517":{"name":"Roman Sands RE:Build + Paratopic: Overdub","type":"bundle","prices":[[1798464163,4600,5750,20,1799085600]]},
 "88518":{"name":"Rushcremental - SmashCore","type":"bundle","prices":[[1798464258,1747,2428,28,1799085600]]},
-"88519":{"name":"Long Arms","type":"bundle","prices":[[1798463972,1717,2649,35,1798480804]]},
+"88519":{"name":"Long Arms","type":"bundle","prices":[[1798463972,1717,2649,35,1798480804],[1798497357,2111,2649,20,1799085600]]},
 "98510":{"name":"Tidy Up Christmas Shop X Shelve the Potions!","type":"bundle","prices":[[1798464282,2770,3058,9,1799085600]]},
 "98511":{"name":"Before & After the Storm","type":"bundle","prices":[[1798464368,2302,3058,25,1799085600]]},
 "98512":{"name":"Chest Buster x Comrade, Secrets Escape!","type":"bundle","prices":[[1798463784,3382,3868,13,1799085600]]},
@@ -57,5 +57,5 @@
 "108512":{"name":"Ultimate Friendslop","type":"bundle","prices":[[1798463943,4261,6928,38,1799085600]]},
 "108517":{"name":"Football Academy Manager × President FC","type":"bundle","prices":[[1798463927,6262,7333,15,1799085600]]},
 "108518":{"name":"Whisker Wanderlust: The Wondrous Journey & Fantasy Idle Dungeon","type":"bundle","prices":[[1798463911,627,3509,82,1799085600]]},
-"108519":{"name":"Get to Work, Gnomes! & Cosmo Cat","type":"bundle","prices":[[1798463807,1949,2437,20,1798480826]]}
+"108519":{"name":"Get to Work, Gnomes! & Cosmo Cat","type":"bundle","prices":[[1798463807,1949,2437,20,1798480826],[1798497172,2273,2437,7,1799085600]]}
 }

@@ -19,7 +19,7 @@
 "70044":{"name":"Genfulew Effect Bundle","type":"bundle","prices":[[1798464252,14392,17991,20,1799085600]]},
 "70045":{"name":"SILENT HILL f x FATAL FRAME II REMAKE","type":"bundle","prices":[[1798463914,11538,25059,54,1799085600]]},
 "70046":{"name":"Desktop Raid - Deluxe Edition","type":"bundle","prices":[[1798463843,2110,3099,32,1799085600]]},
-"70048":{"name":"Pet Pumpkin Complete","type":"bundle","prices":[[1798463972,2050,2356,13,1798480804]]},
+"70048":{"name":"Pet Pumpkin Complete","type":"bundle","prices":[[1798463972,2050,2356,13,1798480804],[1798497357,2356,2356,0]]},
 "70049":{"name":"The Door Series Anthology","type":"bundle","prices":[[1798463708,1899,4497,58,1799085600]]},
 "80043":{"name":"Loot Frog + Master Healer Kale with useless party","type":"bundle","prices":[[1798464062,2439,2698,10,1799085600]]},
 "80044":{"name":"Loot Frog + Piñata Go Boom","type":"bundle","prices":[[1798464062,2304,2649,13,1799085600]]},
@@ -46,5 +46,5 @@
 "110043":{"name":"Dopamine Inducing","type":"bundle","prices":[[1798463683,4593,6601,30,1798552800]]},
 "110044":{"name":"HexaHole","type":"bundle","prices":[[1798463683,2387,3538,33,1798552800]]},
 "110045":{"name":"HexaFishing","type":"bundle","prices":[[1798463982,2476,3538,30,1798552800]]},
-"110048":{"name":"BIGGER BEASTS! + Zaz Tower + Aventureiro 95","type":"bundle","prices":[[1798463725,4234,6205,32,1798480832]]}
+"110048":{"name":"BIGGER BEASTS! + Zaz Tower + Aventureiro 95","type":"bundle","prices":[[1798463725,4234,6205,32,1798480832],[1798497084,5110,6205,18,1799085600]]}
 }

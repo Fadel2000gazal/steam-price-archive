@@ -203,7 +203,7 @@
 "4513410":{"name":"Yuki-Onna Checker","type":"game","prices":[[1798464564,437,795,45,1799085600]]},
 "4523410":{"name":"GatoCat World Maker","type":"software","prices":[[1798463945,795,795,0]]},
 "4533410":{"name":"Mota Must Die Demo","type":"demo","prices":[[1798464109,0,0,0]]},
-"4573410":{"name":"Apple Picker","type":"game","prices":[[1798463710,727,909,20,1798480859]]},
+"4573410":{"name":"Apple Picker","type":"game","prices":[[1798463710,727,909,20,1798480859],[1798497067,909,909,0]]},
 "4603410":{"name":"NeuralBeat Studio","type":"software","prices":[[1798464127,5264,5849,10,1799085600]]},
 "4673410":{"name":"Bit Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "4713410":{"name":"Cthuloop","type":"game","prices":[[1798463817,0,0,0]]},
@@ -241,5 +241,6 @@
 "5633410":{"name":"Conquest Tactics : Realm of Sin - Nyra Christmas Costume","type":"dlc","prices":[[1798463805,609,609,0]]},
 "5763410":{"name":"RaidCats: Your Cat for Your Stream","type":"game","prices":[[1798464215,0,0,0]]},
 "5783410":{"name":"Bubble Hero: The Five Elements Demo","type":"demo","prices":[[1798463762,0,0,0]]},
+"5793410":{"name":"PUGALO Demo","type":"demo","prices":[[1798497618,0,0,0]]},
 "5863410":{"name":"Sorry, Boki! Demo","type":"demo","prices":[[1798464308,0,0,0]]}
 }

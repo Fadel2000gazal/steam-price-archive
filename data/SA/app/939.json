@@ -247,8 +247,9 @@
 "5509390":{"name":"Rogue Fantasy: The Ever-Shifting Worlds Demo","type":"demo","prices":[[1798464240,0,0,0]]},
 "5519390":{"name":"Salva's Chess","type":"game","prices":[[1798464264,2149,2149,0]]},
 "5559390":{"name":"Reliquary","type":"game","prices":[[1798464226,909,909,0]]},
-"5639390":{"name":"Pirates vs Aliens","type":"game","prices":[[1798464180,2624,2949,11,1798480807]]},
+"5639390":{"name":"Pirates vs Aliens","type":"game","prices":[[1798464180,2624,2949,11,1798480807],[1798497593,2949,2949,0]]},
 "5679390":{"name":"WinDock","type":"software","prices":[[1798464494,750,750,0]]},
 "5779390":{"name":"Riftsmith: Idle ARPG Demo","type":"demo","prices":[[1798464231,0,0,0]]},
-"5859390":{"name":"Server-Admin Simulator Soundtrack","type":"music","prices":[[1798464276,299,299,0]]}
+"5859390":{"name":"Server-Admin Simulator Soundtrack","type":"music","prices":[[1798464276,299,299,0]]},
+"6009390":{"name":"Diaper Squad Demo","type":"demo","prices":[[1798497215,0,0,0]]}
 }

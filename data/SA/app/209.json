@@ -211,7 +211,7 @@
 "4572090":{"name":"Water Drop Brick Breaker - Diamond Rain Skin Pack","type":"dlc","prices":[[1798464484,909,909,0]]},
 "4652090":{"name":"ホワイトノウェイ（Stay on the white lines）","type":"game","prices":[[1798464526,1599,1599,0]]},
 "4672090":{"name":"Sunderborn Demo","type":"demo","prices":[[1798464339,0,0,0]]},
-"4682090":{"name":"Waywardens","type":"game","prices":[[1798464484,2294,2699,15,1798480812]]},
+"4682090":{"name":"Waywardens","type":"game","prices":[[1798464484,2294,2699,15,1798480812],[1798497939,2699,2699,0]]},
 "4692090":{"name":"Unstable Nuclear Reactor Demo","type":"demo","prices":[[1798464458,0,0,0]]},
 "4712090":{"name":"I HATE SNAKE: Retro Phone Simulator Demo","type":"demo","prices":[[1798463998,0,0,0]]},
 "4742090":{"name":"Tidy Backpack: In the Faraway Lands Demo","type":"demo","prices":[[1798464410,0,0,0]]},
@@ -255,9 +255,10 @@
 "5602090":{"name":"Angel Legion-DLC Banquet Star (Green)","type":"dlc","prices":[[1798463705,0,0,0]]},
 "5672090":{"name":"ドカ食い！ぱくぱくデストロイ Demo","type":"demo","prices":[[1798464524,0,0,0]]},
 "5692090":{"name":"Broller","type":"game","prices":[[1798463762,0,0,0]]},
-"5702090":{"name":"Soldagen","type":"game","prices":[[1798464305,1394,1549,10,1798480829]]},
+"5702090":{"name":"Soldagen","type":"game","prices":[[1798464305,1394,1549,10,1798480829],[1798497733,1549,1549,0]]},
 "5792090":{"name":"Go: Scholar's Garden Demo","type":"demo","prices":[[1798463953,0,0,0]]},
 "5832090":{"name":"I'm not an Idiot Demo","type":"demo","prices":[[1798464001,0,0,0]]},
 "5842090":{"name":"Keep on Truckin' Demo","type":"demo","prices":[[1798464027,0,0,0]]},
+"5902090":{"name":"天下太平 - Paper Duel","type":"game","prices":[[1798497998,0,0,0]]},
 "5972090":{"name":"Choom: Survivors Demo","type":"demo","prices":[[1798463787,0,0,0]]}
 }

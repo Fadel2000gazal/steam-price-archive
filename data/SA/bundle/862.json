@@ -52,13 +52,13 @@
 "98628":{"name":"Tear Bird Collection","type":"bundle","prices":[[1798463861,3672,4678,22,1799085600]]},
 "98629":{"name":"Dungeon Settlers x Noble Fates","type":"bundle","prices":[[1798463869,9045,11064,18,1799085600]]},
 "108620":{"name":"Rubinite X NanoApostle","type":"bundle","prices":[[1798464121,5521,8953,38,1799085600]]},
-"108621":{"name":"GONE DIGGING - Sky Harvest","type":"bundle","prices":[[1798463956,1323,2380,44,1798480834]]},
-"108622":{"name":"GONE DIGGING - Sporting Goods Shop","type":"bundle","prices":[[1798463956,1664,3302,50,1798480834]]},
-"108623":{"name":"GONE DIGGING - Takara Cards","type":"bundle","prices":[[1798463956,1211,3415,65,1798480834]]},
-"108624":{"name":"GONE DIGGING - Taora Survival","type":"bundle","prices":[[1798463956,1138,3680,69,1798480834]]},
+"108621":{"name":"GONE DIGGING - Sky Harvest","type":"bundle","prices":[[1798463956,1323,2380,44,1798480834],[1798497339,1637,2380,31,1799085600]]},
+"108622":{"name":"GONE DIGGING - Sporting Goods Shop","type":"bundle","prices":[[1798463956,1664,3302,50,1798480834],[1798497339,1978,3302,40,1799085600]]},
+"108623":{"name":"GONE DIGGING - Takara Cards","type":"bundle","prices":[[1798463956,1211,3415,65,1798480834],[1798497339,1525,3415,55,1799085600]]},
+"108624":{"name":"GONE DIGGING - Taora Survival","type":"bundle","prices":[[1798463956,1138,3680,69,1798480834],[1798497339,1452,3680,61,1799085600]]},
 "108625":{"name":"DIRECT CONTACT: Complete Edition","type":"bundle","prices":[[1798463849,3748,5594,33,1799085600]]},
-"108626":{"name":"GONE DIGGING - Tidy Mall Together","type":"bundle","prices":[[1798463956,2200,2514,12,1798480834]]},
-"108627":{"name":"GONE DIGGING - Tobacco Shop Simulator","type":"bundle","prices":[[1798463956,1664,3302,50,1798480834]]},
+"108626":{"name":"GONE DIGGING - Tidy Mall Together","type":"bundle","prices":[[1798463956,2200,2514,12,1798480834],[1798497339,2514,2514,0]]},
+"108627":{"name":"GONE DIGGING - Tobacco Shop Simulator","type":"bundle","prices":[[1798463956,1664,3302,50,1798480834],[1798497339,1978,3302,40,1799085600]]},
 "108628":{"name":"Scarecrow: 90s Crime Story x Slaughter Void","type":"bundle","prices":[[1798464267,3946,4768,17,1799085600]]},
-"108629":{"name":"GONE DIGGING - TV Archive Tidy Up Together","type":"bundle","prices":[[1798463956,1309,2109,38,1798480834]]}
+"108629":{"name":"GONE DIGGING - TV Archive Tidy Up Together","type":"bundle","prices":[[1798463956,1309,2109,38,1798480834],[1798497339,1623,2109,23,1799085600]]}
 }

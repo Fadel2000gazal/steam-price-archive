@@ -39,6 +39,7 @@
 "80446":{"name":"Frostrain 2 Deluxe Edition","type":"bundle","prices":[[1798463937,2605,3279,21,1799085600]]},
 "80447":{"name":"Warrior Cats: Clans of the Forest - Feral Edition","type":"bundle","prices":[[1798464481,6620,9458,30,1799085600]]},
 "80449":{"name":"Birdwatching Notebook + Fish to Dish: Idle Sushi","type":"bundle","prices":[[1798463742,2858,3572,20,1799085600]]},
+"90441":{"name":"AAAbsorber","type":"bundle","prices":[[1798497042,1321,1594,17,1799085600]]},
 "90442":{"name":"Shared Universe","type":"bundle","prices":[[1798463805,3029,5075,40,1799085600]]},
 "90443":{"name":"Kotek_na_marse ft. markuwaaaaa","type":"bundle","prices":[[1798464158,1939,2942,34,1799085600]]},
 "90444":{"name":"Doggy Don't Care x Pie in the Sky","type":"bundle","prices":[[1798463853,4510,5961,24,1799085600]]},
@@ -49,8 +50,8 @@
 "90449":{"name":"Cultivation Road + Alchemy Master","type":"bundle","prices":[[1798463698,2223,2779,20,1799085600]]},
 "110440":{"name":"Stock the Store & Clean the Shore","type":"bundle","prices":[[1798464308,2655,3319,20,1798740029]]},
 "110441":{"name":"Gnomes at Home & Shores to Roam","type":"bundle","prices":[[1798463953,2475,3094,20,1798740001]]},
-"110442":{"name":"Tidy Garage x Desert Cleaner","type":"bundle","prices":[[1798463840,2464,2743,10,1798480803]]},
-"110445":{"name":"Christmas Castle Tidy Up Together x Desert Cleaner","type":"bundle","prices":[[1798463787,2325,2743,15,1798480853]]},
+"110442":{"name":"Tidy Garage x Desert Cleaner","type":"bundle","prices":[[1798463840,2464,2743,10,1798480803],[1798497209,2743,2743,0]]},
+"110445":{"name":"Christmas Castle Tidy Up Together x Desert Cleaner","type":"bundle","prices":[[1798463787,2325,2743,15,1798480853],[1798497152,2743,2743,0]]},
 "110446":{"name":"Bricks in Place: Tidy Up the Manor! x Desert Cleaner","type":"bundle","prices":[[1798463759,2161,2161,0]]},
 "110449":{"name":"I Am Cat + I Am Cat: Vacation","type":"bundle","prices":[[1798463998,3481,4198,17,1799085600]]}
 }

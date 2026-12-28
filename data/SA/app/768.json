@@ -243,12 +243,13 @@
 "5467680":{"name":"Charmosaic","type":"game","prices":[[1798463782,0,0,0]]},
 "5507680":{"name":"沉海录 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5527680":{"name":"Red Door - Horror Maze","type":"game","prices":[[1798464220,2211,2949,25,1798567238]]},
-"5557680":{"name":"Avatar Legends: The Fighting Game - Tagah Character Pack","type":"dlc","prices":[[1798463725,0,1550,100]]},
+"5557680":{"name":"Avatar Legends: The Fighting Game - Tagah Character Pack","type":"dlc","prices":[[1798463725,0,1550,100],[1798497084,1550,1550,0]]},
 "5577680":{"name":"Greed, the dice game","type":"game","prices":[[1798463961,1239,1549,20,1798740002]]},
 "5597680":{"name":"Slime to Me Demo","type":"demo","prices":[[1798464296,0,0,0]]},
 "5607680":{"name":"Wildermeld","type":"game","prices":[[1798464494,4299,4299,0]]},
 "5617680":{"name":"Last Pasture Demo","type":"demo","prices":[[1798464044,0,0,0]]},
 "5777680":{"name":"Princess Maker: Children of Revelation - Support Package","type":"dlc","prices":[[1798464570,2149,2149,0]]},
+"5787680":{"name":"Unlawful Assembly","type":"game","prices":[[1798497908,2506,2949,15,1799690454]]},
 "5867680":{"name":"Scrap Magnet Demo","type":"demo","prices":[[1798464270,0,0,0]]},
-"5887680":{"name":"For The Kingdom Demo","type":"demo","prices":[[1798463927,0,0,0]]}
+"5887680":{"name":"For The Kingdom Demo","type":"demo","prices":[[1798463927,0,0,0],[1798498038,null]]}
 }

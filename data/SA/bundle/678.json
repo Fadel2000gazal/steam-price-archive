@@ -53,9 +53,11 @@
 "96787":{"name":"Gun Restoration x Ore Factory Squad","type":"bundle","prices":[[1798463966,2411,4341,44,1799085600]]},
 "96788":{"name":"Gun Restoration x Recycling Center Simulator","type":"bundle","prices":[[1798463966,1786,4989,64,1799085600]]},
 "96789":{"name":"Gun Restoration x Rest Area Simulator","type":"bundle","prices":[[1798463966,1970,3711,47,1799085600]]},
-"106784":{"name":"Puzzle Dungeon Bundle","type":"bundle","prices":[[1798463843,3476,3758,8,1798480822]]},
-"106787":{"name":"The Engagement Universe","type":"bundle","prices":[[1798463882,3858,4958,22,1798480811]]},
+"106784":{"name":"Puzzle Dungeon Bundle","type":"bundle","prices":[[1798463843,3476,3758,8,1798480822],[1798497212,3758,3758,0]]},
+"106785":{"name":"Knowmad x Pumpkin Reaper","type":"bundle","prices":[[1798497432,1718,2148,20,1799085600]]},
+"106787":{"name":"The Engagement Universe","type":"bundle","prices":[[1798463882,3858,4958,22,1798480811],[1798497255,4418,4958,11,1799085600]]},
 "116780":{"name":"Xiqiao Chronicles × Tower Defense Arsenal Collection","type":"bundle","prices":[[1798464535,1047,1416,26,1798826432]]},
 "116781":{"name":"Planet Harvester x Worm Harvest","type":"bundle","prices":[[1798464186,3508,3868,9,1799085600]]},
-"116782":{"name":"Planet Harvester x Lost Bitcoin","type":"bundle","prices":[[1798464062,3238,3598,10,1799085600]]}
+"116782":{"name":"Planet Harvester x Lost Bitcoin","type":"bundle","prices":[[1798464062,3238,3598,10,1799085600]]},
+"116785":{"name":"Become Blackhole x A Game About Digging For Worms","type":"bundle","prices":[[1798497036,2856,3328,14,1799085600]]}
 }

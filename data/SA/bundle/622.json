@@ -46,11 +46,11 @@
 "96226":{"name":"Dark Psychology","type":"bundle","prices":[[1798463872,499,1446,65,1799085600]]},
 "96228":{"name":"MOBU × Wonderland Gacha House: Muster","type":"bundle","prices":[[1798464098,3185,4248,25,1799085600]]},
 "96229":{"name":"benmakesgames.com","type":"bundle","prices":[[1798463720,9107,11385,20,1799085600]]},
-"106220":{"name":"Snap & Print & Trench Lord: Eastern Front","type":"bundle","prices":[[1798464299,2620,4431,41,1798480822]]},
-"106221":{"name":"Snap & Print & Eggo","type":"bundle","prices":[[1798464299,1605,3279,51,1798480822]]},
-"106223":{"name":"Snap & Print & Tiny Pasture","type":"bundle","prices":[[1798464299,2270,3279,31,1798480822]]},
-"106224":{"name":"Snap & Print & E-Shop Tycoon","type":"bundle","prices":[[1798463872,3492,5218,33,1798480822]]},
-"106228":{"name":"Snap & Print & Garlic Builder","type":"bundle","prices":[[1798463945,1688,3894,57,1798480822]]},
-"106229":{"name":"Snap & Print & Mad Smartphone Tycoon","type":"bundle","prices":[[1798464070,2003,4678,57,1798480822]]},
+"106220":{"name":"Snap & Print & Trench Lord: Eastern Front","type":"bundle","prices":[[1798464299,2620,4431,41,1798480822],[1798497726,3227,4431,27,1799085600]]},
+"106221":{"name":"Snap & Print & Eggo","type":"bundle","prices":[[1798464299,1605,3279,51,1798480822],[1798497726,2212,3279,33,1799085600]]},
+"106223":{"name":"Snap & Print & Tiny Pasture","type":"bundle","prices":[[1798464299,2270,3279,31,1798480822],[1798497726,2877,3279,12,1799085600]]},
+"106224":{"name":"Snap & Print & E-Shop Tycoon","type":"bundle","prices":[[1798463872,3492,5218,33,1798480822],[1798497243,4099,5218,21,1799085600]]},
+"106228":{"name":"Snap & Print & Garlic Builder","type":"bundle","prices":[[1798463945,1688,3894,57,1798480822],[1798497326,2330,3894,40,1799085600]]},
+"106229":{"name":"Snap & Print & Mad Smartphone Tycoon","type":"bundle","prices":[[1798464070,2003,4678,57,1798480822],[1798497470,2645,4678,43,1799085600]]},
 "116227":{"name":"Hold Back the Horde: Dark Fantasy Bundle","type":"bundle","prices":[[1798464106,1137,1920,41,1799085600]]}
 }

@@ -223,7 +223,7 @@
 "4573370":{"name":"Hoard Seeker","type":"game","prices":[[1798464538,1549,1549,0]]},
 "4593370":{"name":"オクリ -OKURI- Demo","type":"demo","prices":[[1798464524,0,0,0]]},
 "4623370":{"name":"Fantasy Grounds - Dungeon Crawl Classics - DCC Day #1: Shadow of the Beakmen","type":"dlc","prices":[[1798463904,1500,1875,20,1799085600]]},
-"4743370":{"name":"Castle Ruglia","type":"game","prices":[[1798463777,1259,2099,40,1798480800]]},
+"4743370":{"name":"Castle Ruglia","type":"game","prices":[[1798463777,1259,2099,40,1798480800],[1798497141,2099,2099,0]]},
 "4783370":{"name":"Alchemania Demo","type":"demo","prices":[[1798463698,0,0,0]]},
 "4813370":{"name":"Limerence Demo: Gen's Story","type":"demo","prices":[[1798464054,0,0,0]]},
 "4823370":{"name":"Good Person","type":"game","prices":[[1798463958,674,1349,50,1799085600]]},
@@ -256,5 +256,6 @@
 "5633370":{"name":"Conquest Tactics : Realm of Sin - Elenora Seraphim Costume","type":"dlc","prices":[[1798463805,609,609,0]]},
 "5773370":{"name":"Gate Busters Demo","type":"demo","prices":[[1798463945,0,0,0]]},
 "5803370":{"name":"Lucky Pikinini - IMS Intelligence Corp Demo","type":"demo","prices":[[1798464065,0,0,0]]},
+"5853370":{"name":"AGENCY Soundtrack","type":"music","prices":[[1798497050,629,699,10,1799690436]]},
 "5863370":{"name":"ExplosiveThinking Demo","type":"demo","prices":[[1798463896,0,0,0]]}
 }

@@ -50,8 +50,8 @@
 "100187":{"name":"Interstellar Dice Adventure","type":"bundle","prices":[[1798463720,3808,4273,11,1799085600]]},
 "100188":{"name":"Tiny Dwellings & Monster Battles","type":"bundle","prices":[[1798464100,3048,5124,41,1799085600]]},
 "100189":{"name":"Dice Showdown on the Pitch","type":"bundle","prices":[[1798463846,3422,3778,9,1799085600]]},
-"110180":{"name":"The Whole Machine","type":"bundle","prices":[[1798463759,8813,11117,21,1798480802]]},
-"110181":{"name":"Die Again","type":"bundle","prices":[[1798463759,9365,11812,21,1798480802]]},
-"110187":{"name":"Graveyard Shift","type":"bundle","prices":[[1798463759,5846,6878,15,1798480802]]},
-"110188":{"name":"Cold Open","type":"bundle","prices":[[1798463759,8813,11117,21,1798480802]]}
+"110180":{"name":"The Whole Machine","type":"bundle","prices":[[1798463759,8813,11117,21,1798480802],[1798497122,11117,11117,0]]},
+"110181":{"name":"Die Again","type":"bundle","prices":[[1798463759,9365,11812,21,1798480802],[1798497122,11812,11812,0]]},
+"110187":{"name":"Graveyard Shift","type":"bundle","prices":[[1798463759,5846,6878,15,1798480802],[1798497122,6878,6878,0]]},
+"110188":{"name":"Cold Open","type":"bundle","prices":[[1798463759,8813,11117,21,1798480802],[1798497122,11117,11117,0]]}
 }

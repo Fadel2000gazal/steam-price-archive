@@ -238,5 +238,6 @@
 "5510810":{"name":"Off the Table!","type":"game","prices":[[1798464143,599,1199,50,1799085600]]},
 "5610810":{"name":"Enshrouded - Winter Hearth Pack","type":"dlc","prices":[[1798463885,2399,2399,0]]},
 "5660810":{"name":"JUNK ORBIT Demo","type":"demo","prices":[[1798464025,0,0,0]]},
-"5770810":{"name":"Desktop Forge - Supporter Pack","type":"dlc","prices":[[1798463843,2149,2149,0]]}
+"5770810":{"name":"Desktop Forge - Supporter Pack","type":"dlc","prices":[[1798463843,2149,2149,0]]},
+"5840810":{"name":"Glyphcast Tacklebox Pass: Season 1 Premium","type":"dlc","prices":[[1798497336,609,609,0]]}
 }

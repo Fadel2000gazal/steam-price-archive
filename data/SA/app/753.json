@@ -230,6 +230,7 @@
 "5087530":{"name":"LINK IT","type":"game","prices":[[1798464057,1011,1349,25,1799085600]]},
 "5097530":{"name":"SIGNOS: AI Robot Builder","type":"game","prices":[[1798464288,1079,1349,20,1799085600]]},
 "5107530":{"name":"Steeled","type":"game","prices":[[1798464328,1154,2099,45,1799085600]]},
+"5117530":{"name":"Look-Book-Worm!","type":"game","prices":[[1798497457,772,909,15,1799085611]]},
 "5127530":{"name":"TOO MANY CLANKERS","type":"game","prices":[[1798464426,1599,1599,0]]},
 "5197530":{"name":"Heart Light: Knight of the Gnomes Demo","type":"demo","prices":[[1798463977,0,0,0]]},
 "5227530":{"name":"THE WELL IS NOT EMPTY Soundtrack","type":"music","prices":[[1798464404,909,909,0]]},
@@ -248,5 +249,6 @@
 "5697530":{"name":"AIseki","type":"game","prices":[[1798463698,0,0,0]]},
 "5787530":{"name":"Street Generals Demo","type":"demo","prices":[[1798464333,0,0,0]]},
 "5807530":{"name":"Clogfather Demo","type":"demo","prices":[[1798463796,0,0,0]]},
-"5927530":{"name":"Rest in Business Demo","type":"demo","prices":[[1798464229,0,0,0]]}
+"5927530":{"name":"Rest in Business Demo","type":"demo","prices":[[1798464229,0,0,0]]},
+"6007530":{"name":"STATE Z Demo","type":"demo","prices":[[1798497760,0,0,0]]}
 }

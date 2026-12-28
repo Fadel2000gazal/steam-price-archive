@@ -249,5 +249,6 @@
 "5715200":{"name":"Little Cast","type":"game","prices":[[1798464057,299,299,0]]},
 "5775200":{"name":"Vampire Must Die: Chain Divine Demo","type":"demo","prices":[[1798464464,0,0,0]]},
 "5825200":{"name":"Cambell's Oddity Box - Digestion","type":"dlc","prices":[[1798463769,0,0,0]]},
-"5895200":{"name":"Tidy Up: The Office Demo","type":"demo","prices":[[1798464410,0,0,0]]}
+"5895200":{"name":"Tidy Up: The Office Demo","type":"demo","prices":[[1798464410,0,0,0]]},
+"5925200":{"name":"Mancycle Demo","type":"demo","prices":[[1798497477,0,0,0]]}
 }

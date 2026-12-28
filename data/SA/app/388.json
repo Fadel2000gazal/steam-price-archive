@@ -231,7 +231,7 @@
 "4143880":{"name":"Get In Get Out Demo","type":"demo","prices":[[1798463948,0,0,0]]},
 "4173880":{"name":"Froggy's Adventures","type":"game","prices":[[1798463935,2575,2575,0]]},
 "4183880":{"name":"PokerHeroes Demo","type":"demo","prices":[[1798464189,0,0,0]]},
-"4193880":{"name":"Silent Spirits: Prologue","type":"demo","prices":[[1798464288,0,0,0]]},
+"4193880":{"name":"Silent Spirits: Prologue","type":"demo","prices":[[1798464288,0,0,0],[1798498038,null]]},
 "4203880":{"name":"THE SCREAM OF DARKNESS","type":"game","prices":[[1798464395,0,0,0]]},
 "4213880":{"name":"High Pleasure Mall","type":"game","prices":[[1798463985,179,599,70,1799085600]]},
 "4263880":{"name":"AiO Verse","type":"game","prices":[[1798463696,2507,2849,12,1799085600]]},
@@ -281,6 +281,7 @@
 "5673880":{"name":"VehicleLog - Advanced Map (Africa)","type":"dlc","prices":[[1798464464,0,0,0]]},
 "5703880":{"name":"Push To Fire Demo","type":"demo","prices":[[1798464207,0,0,0]]},
 "5763880":{"name":"Steve Demo","type":"demo","prices":[[1798464331,0,0,0]]},
+"5783880":{"name":"Synergy Keep Demo","type":"demo","prices":[[1798497786,0,0,0]]},
 "5803880":{"name":"Sigil Wright - Coffee Patron (No Game Content)","type":"dlc","prices":[[1798464288,5299,5299,0]]},
 "5823880":{"name":"Deathrise Demo","type":"demo","prices":[[1798463835,0,0,0]]},
 "5843880":{"name":"Greedy Knight Demo","type":"demo","prices":[[1798463961,0,0,0]]}

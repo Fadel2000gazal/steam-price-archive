@@ -209,6 +209,7 @@
 "4559430":{"name":"Memory Games","type":"game","prices":[[1798464087,137,1370,90,1799085600]]},
 "4579430":{"name":"OASIUM: Green Raid","type":"game","prices":[[1798464140,0,0,0]]},
 "4609430":{"name":"Super Auto Pets - Pack Bundle","type":"dlc","prices":[[1798464339,14999,14999,0]]},
+"4659430":{"name":"Zaccaria Pinball - Primal Carnage Table Pack 2","type":"dlc","prices":[[1798497973,1030,2575,60,1799085600]]},
 "4679430":{"name":"Train Sim World® 7: Sand Patch Grade Route Add-On","type":"dlc","prices":[[1798464435,1749,6999,75,1799085600]]},
 "4699430":{"name":"The Birth Cry","type":"game","prices":[[1798464368,223,745,70,1799085600]]},
 "4709430":{"name":"Dark Web","type":"game","prices":[[1798463827,190,909,79,1799085600]]},
@@ -245,5 +246,6 @@
 "5539430":{"name":"Radioactive (The Official Soundtrack)","type":"music","prices":[[1798464212,1199,1199,0]]},
 "5619430":{"name":"Coreward","type":"game","prices":[[1798463807,2122,4629,54,1799085600]]},
 "5679430":{"name":"Butcher's Delight!","type":"game","prices":[[1798463767,0,0,0]]},
+"5819430":{"name":"Dr. Tod's Very Good Clinic Demo","type":"demo","prices":[[1798497229,0,0,0]]},
 "5829430":{"name":"Somewhere Above Demo","type":"demo","prices":[[1798464305,0,0,0]]}
 }

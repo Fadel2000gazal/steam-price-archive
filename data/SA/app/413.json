@@ -177,7 +177,7 @@
 "3984130":{"name":"Pyrotoad","type":"game","prices":[[1798464209,684,1850,63,1799085600]]},
 "4004130":{"name":"Elara And the Machine","type":"game","prices":[[1798463877,597,1195,50,1799085600]]},
 "4024130":{"name":"Charm&Clue","type":"game","prices":[[1798463782,1647,3295,50,1799085600]]},
-"4074130":{"name":"The Three Moons Demo","type":"demo","prices":[[1798464401,0,0,0]]},
+"4074130":{"name":"The Three Moons Demo","type":"demo","prices":[[1798464401,0,0,0],[1798498038,null]]},
 "4084130":{"name":"Infinite Food Factory","type":"game","prices":[[1798464009,525,525,0]]},
 "4094130":{"name":"Christmas Wonderland 11: Collector's Edition","type":"game","prices":[[1798463787,2249,2249,0]]},
 "4104130":{"name":"Undercover Demo","type":"demo","prices":[[1798464538,0,0,0]]},
@@ -245,6 +245,6 @@
 "5644130":{"name":"Deepdelver Demo","type":"demo","prices":[[1798463835,0,0,0]]},
 "5664130":{"name":"Creator's Fall: Tactics Demo","type":"demo","prices":[[1798463812,0,0,0]]},
 "5704130":{"name":"Cozy Milky Way Demo","type":"demo","prices":[[1798463810,0,0,0]]},
-"5794130":{"name":"Froggy Tidy Up - Cat Lover Supporter Pack","type":"dlc","prices":[[1798463935,818,909,10,1798480824]]},
+"5794130":{"name":"Froggy Tidy Up - Cat Lover Supporter Pack","type":"dlc","prices":[[1798463935,818,909,10,1798480824],[1798497314,909,909,0]]},
 "5954130":{"name":"Scrap to Rocket Demo","type":"demo","prices":[[1798464270,0,0,0]]}
 }

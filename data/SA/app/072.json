@@ -254,7 +254,7 @@
 "5340720":{"name":"Hex Seculum — Castle Ebonpykes","type":"dlc","prices":[[1798463982,909,909,0]]},
 "5350720":{"name":"2Desktop","type":"game","prices":[[1798463677,1349,1349,0]]},
 "5370720":{"name":"Hold'em Fold'em Poker - Worlds Away","type":"dlc","prices":[[1798463987,636,909,30,1799085600]]},
-"5380720":{"name":"The Grid Detective Demo","type":"demo","prices":[[1798464380,0,0,0]]},
+"5380720":{"name":"The Grid Detective Demo","type":"demo","prices":[[1798464380,0,0,0],[1798498038,null]]},
 "5390720":{"name":"A Rover's Journey Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "5400720":{"name":"A SHEEP GAME: Sheep Dreams","type":"dlc","prices":[[1798463686,599,1199,50,1799085600]]},
 "5430720":{"name":"ULTRACRACK - Timed Modes","type":"dlc","prices":[[1798464452,1242,1242,0]]},

@@ -226,11 +226,12 @@
 "5542000":{"name":"Red Eye Empire - Supporter Pack","type":"dlc","prices":[[1798464220,1499,1499,0]]},
 "5552000":{"name":"RuneGarden Demo","type":"demo","prices":[[1798464258,0,0,0]]},
 "5562000":{"name":"Auraria Demo","type":"demo","prices":[[1798463723,0,0,0]]},
-"5572000":{"name":"Defend With Guns","type":"game","prices":[[1798463838,899,1199,25,1798480858]]},
+"5572000":{"name":"Defend With Guns","type":"game","prices":[[1798463838,899,1199,25,1798480858],[1798497207,1199,1199,0]]},
 "5582000":{"name":"Long Walk Home","type":"game","prices":[[1798464059,4294,4294,0]]},
 "5612000":{"name":"Beware the Wolf!","type":"game","prices":[[1798463740,1549,1549,0]]},
 "5762000":{"name":"Kinbeasts: Tile Pact Demo","type":"demo","prices":[[1798464032,0,0,0]]},
 "5812000":{"name":"Little Cooks Demo","type":"demo","prices":[[1798464057,0,0,0]]},
 "5832000":{"name":"The Last Feather Demo","type":"demo","prices":[[1798464383,0,0,0]]},
-"5852000":{"name":"LIVORA - The Boardroom","type":"dlc","prices":[[1798464057,1079,1199,10,1798912804]]}
+"5852000":{"name":"LIVORA - The Boardroom","type":"dlc","prices":[[1798464057,1079,1199,10,1798912804]]},
+"5882000":{"name":"Calcio 98 - Japanese League 1998/99","type":"dlc","prices":[[1798497130,1199,1199,0]]}
 }

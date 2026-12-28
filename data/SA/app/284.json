@@ -193,7 +193,7 @@
 "3732840":{"name":"Slime Match Adventure","type":"game","prices":[[1798464296,525,525,0]]},
 "3762840":{"name":"The Minigames Game","type":"game","prices":[[1798464389,0,0,0]]},
 "3772840":{"name":"STAR FISH Demo","type":"demo","prices":[[1798464322,0,0,0]]},
-"3782840":{"name":"Mingle","type":"game","prices":[[1798464095,1529,1799,15,1798480815]]},
+"3782840":{"name":"Mingle","type":"game","prices":[[1798464095,1529,1799,15,1798480815],[1798497499,1799,1799,0]]},
 "3802840":{"name":"Soul Astray Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "3812840":{"name":"magical capture","type":"game","prices":[[1798464070,272,909,70,1799085600]]},
 "3822840":{"name":"Capitalist Misadventures","type":"game","prices":[[1798463772,1850,1850,0]]},
@@ -263,5 +263,6 @@
 "5622840":{"name":"NOCEBO STATE Demo","type":"demo","prices":[[1798464135,0,0,0]]},
 "5632840":{"name":"Xiangqi: The Art of War Demo","type":"demo","prices":[[1798464505,0,0,0]]},
 "5672840":{"name":"Mead & Embers: A Viking Tavern Demo","type":"demo","prices":[[1798464081,0,0,0]]},
-"5702840":{"name":"CATASTROPHE in a BOTTLE Demo","type":"demo","prices":[[1798463777,0,0,0]]}
+"5702840":{"name":"CATASTROPHE in a BOTTLE Demo","type":"demo","prices":[[1798463777,0,0,0]]},
+"5872840":{"name":"GeoGuess","type":"game","prices":[[1798497330,0,0,0]]}
 }

@@ -228,11 +228,12 @@
 "5423450":{"name":"十国驿卒 Demo","type":"demo","prices":[[1798464532,0,0,0]]},
 "5433450":{"name":"Christmasing Around: Christmas Delivery Chaos","type":"game","prices":[[1798463787,1396,2149,35,1798567246]]},
 "5483450":{"name":"My Party Is Grinding - Vanguard Party","type":"dlc","prices":[[1798464117,959,1199,20,1799085600]]},
-"5593450":{"name":"DAN DAN THE TIER LIST TOGETHER!","type":"game","prices":[[1798463825,1394,1549,10,1798480840]]},
+"5593450":{"name":"DAN DAN THE TIER LIST TOGETHER!","type":"game","prices":[[1798463825,1394,1549,10,1798480840],[1798497191,1549,1549,0]]},
 "5663450":{"name":"The Depths Are Hungry Demo","type":"demo","prices":[[1798464374,0,0,0]]},
 "5693450":{"name":"天府沉默传奇","type":"game","prices":[[1798464538,0,0,0]]},
 "5733450":{"name":"The Adventurers' Forge Demo","type":"demo","prices":[[1798464365,0,0,0]]},
 "5763450":{"name":"Dart Night Demo","type":"demo","prices":[[1798463827,0,0,0]]},
+"5793450":{"name":"Bunker Ration Demo","type":"demo","prices":[[1798497127,0,0,0]]},
 "5823450":{"name":"AstroTec Demo","type":"demo","prices":[[1798463720,0,0,0]]},
 "5913450":{"name":"Motor Saga Demo","type":"demo","prices":[[1798464109,0,0,0]]}
 }

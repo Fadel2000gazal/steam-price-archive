@@ -214,7 +214,7 @@
 "4579890":{"name":"Disease","type":"game","prices":[[1798463851,229,1149,80,1799085600]]},
 "4589890":{"name":"FindHuman","type":"game","prices":[[1798463919,599,599,0]]},
 "4599890":{"name":"Hong Kong Horror Incident: Yik Sin House","type":"game","prices":[[1798463990,787,1125,30,1799085600]]},
-"4609890":{"name":"Rupture Demo","type":"demo","prices":[[1798464258,0,0,0]]},
+"4609890":{"name":"Rupture Demo","type":"demo","prices":[[1798464258,0,0,0],[1798498038,null]]},
 "4619890":{"name":"Path of Exile 2 - Eternal Bloodreaver Supporter Pack","type":"dlc","prices":[[1798464166,33746,33746,0]]},
 "4659890":{"name":"ShiftDeck","type":"software","prices":[[1798464282,516,2349,78,1799085600]]},
 "4679890":{"name":"Train Sim World® 7: RhB Arosa Aggregates Pack","type":"dlc","prices":[[1798464435,1124,3749,70,1799085600]]},

@@ -253,6 +253,7 @@
 "5511860":{"name":"Free the Statue","type":"game","prices":[[1798463932,2149,2149,0]]},
 "5521860":{"name":"Paper Train Rush","type":"game","prices":[[1798464163,2949,2949,0]]},
 "5541860":{"name":"Driftage","type":"game","prices":[[1798463864,929,1549,40,1799258440]]},
+"5671860":{"name":"Tower Trainer","type":"game","prices":[[1798497874,6029,6699,10,1799085657]]},
 "5701860":{"name":"Nancy Drew®: Tomb of the Lost Queen Strategy Guide","type":"dlc","prices":[[1798464121,1199,1199,0]]},
 "5751860":{"name":"THE FIFTH MASK Demo","type":"demo","prices":[[1798464377,0,0,0]]},
 "5761860":{"name":"Back in the Box: Game Night Tidy-Up Demo","type":"demo","prices":[[1798463728,0,0,0]]},
@@ -260,5 +261,6 @@
 "5791860":{"name":"Lanternstair: Explore the Underneath Demo","type":"demo","prices":[[1798464040,0,0,0]]},
 "5821860":{"name":"共鸣防线 Demo","type":"demo","prices":[[1798464532,0,0,0]]},
 "5831860":{"name":"ConsoleMouse Demo","type":"demo","prices":[[1798463805,0,0,0]]},
+"5881860":{"name":"Starmax Demo","type":"demo","prices":[[1798497757,0,0,0]]},
 "5921860":{"name":"Tillow Demo","type":"demo","prices":[[1798464417,0,0,0]]}
 }

@@ -138,7 +138,7 @@
 "2821450":{"name":"Sands of Hope","type":"game","prices":[[1798464264,1072,2495,57,1799085600]]},
 "2831450":{"name":"EARTH DEFENSE FORCE: WORLD BROTHERS 2 - Colonist β, Heart of Brocade: Reskin","type":"dlc","prices":[[1798463872,525,525,0]]},
 "2851450":{"name":"Crucible of the Forgotten","type":"game","prices":[[1798463815,1994,2849,30,1799085600]]},
-"2941450":{"name":"Steal Deal","type":"game","prices":[[1798464328,1146,1349,15,1798480801]]},
+"2941450":{"name":"Steal Deal","type":"game","prices":[[1798464328,1146,1349,15,1798480801],[1798497760,1349,1349,0]]},
 "2951450":{"name":"Date Z - Complete Romances and Secrets Pack","type":"dlc","prices":[[1798463827,214,2675,92,1799085600]]},
 "2961450":{"name":"Free Chess: Brutalist Set","type":"dlc","prices":[[1798463932,367,525,30,1799085600]]},
 "2971450":{"name":"Unicopia","type":"game","prices":[[1798464455,525,525,0]]},
@@ -235,6 +235,6 @@
 "5581450":{"name":"T.S.K Commander Demo","type":"demo","prices":[[1798464351,0,0,0]]},
 "5601450":{"name":"WW2:THE GREAT PATRIOTIC WAR DEMO","type":"demo","prices":[[1798464529,0,0,0]]},
 "5641450":{"name":"Gacha Gacha Pon: Capsule Roguelite Demo","type":"demo","prices":[[1798463940,0,0,0]]},
-"5661450":{"name":"Hulin Backrooms RPG","type":"game","prices":[[1798463995,1619,1799,10,1798480843]]},
+"5661450":{"name":"Hulin Backrooms RPG","type":"game","prices":[[1798463995,1619,1799,10,1798480843],[1798497385,1799,1799,0]]},
 "5711450":{"name":"NÖBET Demo","type":"demo","prices":[[1798464140,0,0,0]]}
 }

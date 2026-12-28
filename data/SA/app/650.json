@@ -267,8 +267,9 @@
 "5606500":{"name":"Exil Island Demo","type":"demo","prices":[[1798463893,0,0,0]]},
 "5636500":{"name":"GunMix","type":"game","prices":[[1798463969,0,0,0]]},
 "5676500":{"name":"Crunky's Critter Collector","type":"game","prices":[[1798463815,0,0,0]]},
+"5686500":{"name":"Pavés - Riot and protest simulator","type":"game","prices":[[1798497583,2211,2949,25,1799085647]]},
 "5736500":{"name":"Adventures Online: Silver Founder Upgrade","type":"dlc","prices":[[1798463691,5362,5362,0]]},
-"5816500":{"name":"Blood Rails — Supporter Pack","type":"dlc","prices":[[1798463749,959,1199,20,1798480820]]},
+"5816500":{"name":"Blood Rails — Supporter Pack","type":"dlc","prices":[[1798463749,959,1199,20,1798480820],[1798497111,1199,1199,0]]},
 "5846500":{"name":"Lumanto - Reaper Class","type":"dlc","prices":[[1798464067,1549,1549,0]]},
 "5936500":{"name":"Just Blow It Up Demo","type":"demo","prices":[[1798464025,0,0,0]]}
 }

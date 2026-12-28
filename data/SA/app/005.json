@@ -227,7 +227,7 @@
 "4940050":{"name":"Blush of Y","type":"game","prices":[[1798463752,229,1349,83,1799085600]]},
 "5000050":{"name":"DragonSword : Awakening - Costume : Moonlight on the Night Sea","type":"dlc","prices":[[1798463861,2099,2099,0]]},
 "5010050":{"name":"Questmonger","type":"game","prices":[[1798464212,1004,1499,33,1799085600]]},
-"5040050":{"name":"Notched","type":"software","prices":[[1798464137,1504,2149,30,1798480859]]},
+"5040050":{"name":"Notched","type":"software","prices":[[1798464137,1504,2149,30,1798480859],[1798497547,2149,2149,0]]},
 "5050050":{"name":"Dead Relay Demo","type":"demo","prices":[[1798463830,0,0,0]]},
 "5060050":{"name":"Onmal","type":"software","prices":[[1798464152,0,0,0]]},
 "5070050":{"name":"Alien Hordes","type":"game","prices":[[1798463698,1874,3749,50,1799085600]]},
@@ -247,5 +247,6 @@
 "5580050":{"name":"Fog Xiangqi Demo","type":"demo","prices":[[1798464564,0,0,0]]},
 "5650050":{"name":"VAIL VR Ascendancy 2026 Champion Bundle","type":"dlc","prices":[[1798464461,2949,2949,0]]},
 "5660050":{"name":"Dead Copies Demo","type":"demo","prices":[[1798463830,0,0,0]]},
-"5830050":{"name":"Idle Fighter","type":"game","prices":[[1798464001,0,0,0]]}
+"5830050":{"name":"Idle Fighter","type":"game","prices":[[1798464001,0,0,0]]},
+"5910050":{"name":"ROKUMENSHU Demo","type":"demo","prices":[[1798497665,0,0,0]]}
 }

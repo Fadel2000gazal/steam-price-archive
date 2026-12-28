@@ -223,7 +223,7 @@
 "4603670":{"name":"[Bober Bros] Last Pill Bar","type":"game","prices":[[1798463683,1279,1599,20,1799085600]]},
 "4623670":{"name":"Lavatro Demo","type":"demo","prices":[[1798464044,0,0,0]]},
 "4633670":{"name":"Data Dive","type":"game","prices":[[1798463827,0,0,0]]},
-"4663670":{"name":"Defend The Nest","type":"game","prices":[[1798463838,2039,2399,15,1798480800]]},
+"4663670":{"name":"Defend The Nest","type":"game","prices":[[1798463838,2039,2399,15,1798480800],[1798497207,2399,2399,0]]},
 "4693670":{"name":"Membrillo Hid My Socks - Digital Artbook","type":"dlc","prices":[[1798464084,818,909,10,1799085600]]},
 "4703670":{"name":"Foundation Typer","type":"game","prices":[[1798463932,0,0,0]]},
 "4713670":{"name":"Kiln - Psychonauts 2 Decoration Pack","type":"dlc","prices":[[1798464032,449,599,25,1799085600]]},
@@ -261,5 +261,6 @@
 "5623670":{"name":"Meltdown Acres Demo","type":"demo","prices":[[1798464084,0,0,0]]},
 "5663670":{"name":"Beezarr Demo","type":"demo","prices":[[1798463737,0,0,0]]},
 "5673670":{"name":"Tengri Survivors","type":"game","prices":[[1798464362,818,909,10,1798653616]]},
+"5793670":{"name":"KOCHEGAR Demo","type":"demo","prices":[[1798497432,0,0,0]]},
 "5803670":{"name":"Sword Repair Shop Demo","type":"demo","prices":[[1798464348,0,0,0]]}
 }

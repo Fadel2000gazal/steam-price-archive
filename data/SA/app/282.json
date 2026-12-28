@@ -243,7 +243,8 @@
 "5462820":{"name":"Massive Army Battle - Sandbox Pack","type":"dlc","prices":[[1798464078,1474,2949,50,1799085600]]},
 "5472820":{"name":"Coloring Pixels - Skylines Pack","type":"dlc","prices":[[1798463802,239,299,20,1799085600]]},
 "5512820":{"name":"The Deconsecration Initiative Demo","type":"demo","prices":[[1798464371,0,0,0]]},
-"5652820":{"name":"A Game About Stealing RAM Demo","type":"demo","prices":[[1798463683,0,0,0]]},
+"5652820":{"name":"A Game About Stealing RAM Demo","type":"demo","prices":[[1798463683,0,0,0],[1798498038,null]]},
 "5762820":{"name":"Totally Unstable: Altitude Toxins","type":"game","prices":[[1798464426,0,0,0]]},
-"5822820":{"name":"Slimes: More Firepower! Demo","type":"demo","prices":[[1798464296,0,0,0]]}
+"5822820":{"name":"Slimes: More Firepower! Demo","type":"demo","prices":[[1798464296,0,0,0]]},
+"5852820":{"name":"PuzzleClicks","type":"game","prices":[[1798497625,2359,2949,20,1799690448]]}
 }

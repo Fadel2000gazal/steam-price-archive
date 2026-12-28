@@ -246,5 +246,7 @@
 "5584190":{"name":"Task Bar Deads - Dog Rex","type":"dlc","prices":[[1798464357,1199,1199,0]]},
 "5654190":{"name":"Crystal Cascade Demo","type":"demo","prices":[[1798463817,0,0,0]]},
 "5664190":{"name":"Garden Toy Guard","type":"game","prices":[[1798464558,456,609,25,1799344837]]},
-"5764190":{"name":"Auto Battle Assistants Demo","type":"demo","prices":[[1798463723,0,0,0]]}
+"5764190":{"name":"Auto Battle Assistants Demo","type":"demo","prices":[[1798463723,0,0,0]]},
+"5794190":{"name":"TenK Breakout","type":"game","prices":[[1798497800,2159,2399,10,1799085654]]},
+"5874190":{"name":"SNATCH & BETRAY Demo","type":"demo","prices":[[1798497730,0,0,0]]}
 }

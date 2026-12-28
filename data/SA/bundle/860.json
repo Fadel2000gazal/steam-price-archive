@@ -43,14 +43,14 @@
 "98605":{"name":"Ugoku Sushi Bar & Tiny Birdtopia","type":"bundle","prices":[[1798463742,3036,5061,40,1799085600]]},
 "98606":{"name":"Tiny Aquarium: Social Fishkeeping & Tiny Birdtopia","type":"bundle","prices":[[1798463742,2361,3675,36,1799085600]]},
 "98608":{"name":"Anomaly President & Tiny Birdtopia","type":"bundle","prices":[[1798463708,3967,5488,28,1799085600]]},
-"108600":{"name":"GONE DIGGING - Few Nights More","type":"bundle","prices":[[1798463917,985,3590,73,1798480834]]},
-"108601":{"name":"GONE DIGGING - Garbage","type":"bundle","prices":[[1798463945,769,3590,79,1798480834]]},
-"108602":{"name":"GONE DIGGING - Gladiator Guild Manager","type":"bundle","prices":[[1798463951,1559,3860,60,1798480834]]},
+"108600":{"name":"GONE DIGGING - Few Nights More","type":"bundle","prices":[[1798463917,985,3590,73,1798480834],[1798497294,1299,3590,64,1799085600]]},
+"108601":{"name":"GONE DIGGING - Garbage","type":"bundle","prices":[[1798463945,769,3590,79,1798480834],[1798497326,1083,3590,70,1799085600]]},
+"108602":{"name":"GONE DIGGING - Gladiator Guild Manager","type":"bundle","prices":[[1798463951,1559,3860,60,1798480834],[1798497333,1873,3860,51,1799085600]]},
 "108603":{"name":"Deluxe Edition","type":"bundle","prices":[[1798464117,7834,7834,0]]},
-"108604":{"name":"GONE DIGGING - Gunbot Diplomacy","type":"bundle","prices":[[1798463956,1011,1970,49,1798480834]]},
-"108605":{"name":"GONE DIGGING - Island Market Simulator","type":"bundle","prices":[[1798463956,1458,2649,45,1798480834]]},
-"108606":{"name":"GONE DIGGING - Island Sort","type":"bundle","prices":[[1798463956,2200,2514,12,1798480834]]},
+"108604":{"name":"GONE DIGGING - Gunbot Diplomacy","type":"bundle","prices":[[1798463956,1011,1970,49,1798480834],[1798497339,1325,1970,33,1799085600]]},
+"108605":{"name":"GONE DIGGING - Island Market Simulator","type":"bundle","prices":[[1798463956,1458,2649,45,1798480834],[1798497339,1772,2649,33,1799085600]]},
+"108606":{"name":"GONE DIGGING - Island Sort","type":"bundle","prices":[[1798463956,2200,2514,12,1798480834],[1798497339,2514,2514,0]]},
 "108607":{"name":"Buy Genome Guardian 2 x Slay the GoblinZ","type":"bundle","prices":[[1798463948,2439,4079,40,1798653658]]},
-"108608":{"name":"GONE DIGGING - Luck & Loot","type":"bundle","prices":[[1798463956,1233,2200,44,1798480834]]},
-"108609":{"name":"GONE DIGGING - Mall Tidy Up Together","type":"bundle","prices":[[1798463956,1188,2109,44,1798480834]]}
+"108608":{"name":"GONE DIGGING - Luck & Loot","type":"bundle","prices":[[1798463956,1233,2200,44,1798480834],[1798497339,1547,2200,30,1799085600]]},
+"108609":{"name":"GONE DIGGING - Mall Tidy Up Together","type":"bundle","prices":[[1798463956,1188,2109,44,1798480834],[1798497339,1502,2109,29,1799085600]]}
 }

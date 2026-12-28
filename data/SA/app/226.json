@@ -246,5 +246,6 @@
 "5582260":{"name":"Get Your Cards in a Row Demo","type":"demo","prices":[[1798463948,0,0,0]]},
 "5652260":{"name":"田园牧歌","type":"game","prices":[[1798464556,0,0,0]]},
 "5662260":{"name":"Last Gallon","type":"game","prices":[[1798464044,1549,1549,0]]},
-"5692260":{"name":"Starfall Defense - Supernova Crown Pack","type":"dlc","prices":[[1798464325,609,609,0]]}
+"5692260":{"name":"Starfall Defense - Supernova Crown Pack","type":"dlc","prices":[[1798464325,609,609,0]]},
+"5782260":{"name":"Ghostly Laundry","type":"game","prices":[[1798497333,608,761,20,1799172045]]}
 }

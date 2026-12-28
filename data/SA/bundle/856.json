@@ -49,11 +49,11 @@
 "98562":{"name":"Blood & Fluffs - IGNOBLE & Flufftopia: Fluffmazing Edition","type":"bundle","prices":[[1798463925,1618,2312,30,1799085600]]},
 "98565":{"name":"The Indie 500","type":"bundle","prices":[[1798463696,4200,6632,37,1799085600]]},
 "98567":{"name":"Observation x DERELIKT","type":"bundle","prices":[[1798463840,3677,7783,53,1799085600]]},
-"108560":{"name":"Handymen Together and Tank Mechanic Simulator","type":"bundle","prices":[[1798463972,2137,5462,61,1798480840]]},
-"108561":{"name":"Handymen Together and Thief Simulator","type":"bundle","prices":[[1798463972,2148,6002,64,1798480840]]},
-"108562":{"name":"Handymen Together and Thief Simulator 2","type":"bundle","prices":[[1798463972,2480,6002,59,1798480840]]},
-"108563":{"name":"Handymen Together and UBOAT","type":"bundle","prices":[[1798463972,3348,7851,57,1798480840]]},
-"108567":{"name":"Handymen Together and SUCCUBUS","type":"bundle","prices":[[1798463972,2317,6951,67,1798480840]]},
-"108568":{"name":"Handymen Together and Bum Simulator","type":"bundle","prices":[[1798463764,2537,5916,57,1798480840]]},
-"108569":{"name":"Handymen Together and Haunted House Renovator","type":"bundle","prices":[[1798463972,3094,6452,52,1798480840]]}
+"108560":{"name":"Handymen Together and Tank Mechanic Simulator","type":"bundle","prices":[[1798463972,2137,5462,61,1798480840],[1798497357,2600,5462,52,1799085600]]},
+"108561":{"name":"Handymen Together and Thief Simulator","type":"bundle","prices":[[1798463972,2148,6002,64,1798480840],[1798497357,2611,6002,56,1799085600]]},
+"108562":{"name":"Handymen Together and Thief Simulator 2","type":"bundle","prices":[[1798463972,2480,6002,59,1798480840],[1798497357,2943,6002,51,1799085600]]},
+"108563":{"name":"Handymen Together and UBOAT","type":"bundle","prices":[[1798463972,3348,7851,57,1798480840],[1798497357,3811,7851,51,1799085600]]},
+"108567":{"name":"Handymen Together and SUCCUBUS","type":"bundle","prices":[[1798463972,2317,6951,67,1798480840],[1798497357,2780,6951,60,1799085600]]},
+"108568":{"name":"Handymen Together and Bum Simulator","type":"bundle","prices":[[1798463764,2537,5916,57,1798480840],[1798497127,3000,5916,49,1799085600]]},
+"108569":{"name":"Handymen Together and Haunted House Renovator","type":"bundle","prices":[[1798463972,3094,6452,52,1798480840],[1798497357,3557,6452,45,1799085600]]}
 }

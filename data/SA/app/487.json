@@ -220,7 +220,7 @@
 "4784870":{"name":"GameUP Demo","type":"demo","prices":[[1798463943,0,0,0]]},
 "4874870":{"name":"Dolly Dolly Dolly","type":"game","prices":[[1798463853,674,1349,50,1799085600]]},
 "4884870":{"name":"Stigmata Demo","type":"demo","prices":[[1798464331,0,0,0]]},
-"4894870":{"name":"Rogue Curling","type":"game","prices":[[1798464240,1769,2949,40,1798480810]]},
+"4894870":{"name":"Rogue Curling","type":"game","prices":[[1798464240,1769,2949,40,1798480810],[1798497662,2949,2949,0]]},
 "4934870":{"name":"Maneki Mania Land: Clicker Park Demo","type":"demo","prices":[[1798464076,0,0,0]]},
 "4944870":{"name":"Fuse Beads Simulator","type":"game","prices":[[1798463940,674,1349,50,1799085600]]},
 "4964870":{"name":"True Nightmare - Diner Loop Demo","type":"demo","prices":[[1798464446,0,0,0]]},
@@ -245,5 +245,6 @@
 "5634870":{"name":"DEAD SECTOR Demo","type":"demo","prices":[[1798463832,0,0,0]]},
 "5684870":{"name":"Pixel Dungeon VR - S-Rank Hunter Frost Bundle","type":"dlc","prices":[[1798464183,5299,5299,0]]},
 "5694870":{"name":"Pinball FX - Williams™ Pinball Volume 11","type":"dlc","prices":[[1798464180,4509,4509,0]]},
+"5764870":{"name":"Velvet Crown","type":"game","prices":[[1798497918,432,432,0]]},
 "5904870":{"name":"Litter Treasures Demo","type":"demo","prices":[[1798464057,0,0,0]]}
 }

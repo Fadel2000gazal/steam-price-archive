@@ -43,14 +43,14 @@
 "98667":{"name":"Hands Over x Final Sentence","type":"bundle","prices":[[1798463917,1832,3216,43,1799085600]]},
 "98668":{"name":"Rogue Realm × Hold the Dawn","type":"bundle","prices":[[1798463987,3536,5291,33,1799085600]]},
 "98669":{"name":"Void Reaver - Digital Deluxe Edition","type":"bundle","prices":[[1798464472,2005,2676,25,1799085600]]},
-"108660":{"name":"Slimetopia - Quiet Bloom","type":"bundle","prices":[[1798464212,3130,3778,17,1798480817]]},
-"108661":{"name":"Slimetopia - Retail Company Simulator","type":"bundle","prices":[[1798464229,2353,4566,48,1798480817]]},
-"108662":{"name":"Slimetopia - Rungore","type":"bundle","prices":[[1798464258,2400,5124,53,1798480817]]},
-"108663":{"name":"Slimetopia - Sky Harvest","type":"bundle","prices":[[1798464293,2253,3644,38,1798480817]]},
-"108664":{"name":"Slimetopia - Sporting Goods Shop","type":"bundle","prices":[[1798464296,2594,4566,43,1798480817]]},
+"108660":{"name":"Slimetopia - Quiet Bloom","type":"bundle","prices":[[1798464212,3130,3778,17,1798480817],[1798497628,3778,3778,0]]},
+"108661":{"name":"Slimetopia - Retail Company Simulator","type":"bundle","prices":[[1798464229,2353,4566,48,1798480817],[1798497648,3001,4566,34,1799085600]]},
+"108662":{"name":"Slimetopia - Rungore","type":"bundle","prices":[[1798464258,2400,5124,53,1798480817],[1798497682,3048,5124,41,1799085600]]},
+"108663":{"name":"Slimetopia - Sky Harvest","type":"bundle","prices":[[1798464293,2253,3644,38,1798480817],[1798497720,2901,3644,20,1799085600]]},
+"108664":{"name":"Slimetopia - Sporting Goods Shop","type":"bundle","prices":[[1798464296,2594,4566,43,1798480817],[1798497723,3242,4566,29,1799085600]]},
 "108665":{"name":"Doomed Crew × River Runners","type":"bundle","prices":[[1798463856,2117,3079,31,1799085600]]},
-"108666":{"name":"Slimetopia - Takara Cards","type":"bundle","prices":[[1798464296,2141,4679,54,1798480817]]},
-"108667":{"name":"Slimetopia - Taora Survival","type":"bundle","prices":[[1798464296,2068,4944,58,1798480817]]},
-"108668":{"name":"Slimetopia - The First Pixel","type":"bundle","prices":[[1798464296,2950,3598,18,1798480817]]},
-"108669":{"name":"Slimetopia - Tidy Mall Together","type":"bundle","prices":[[1798464296,3130,3778,17,1798480817]]}
+"108666":{"name":"Slimetopia - Takara Cards","type":"bundle","prices":[[1798464296,2141,4679,54,1798480817],[1798497723,2789,4679,40,1799085600]]},
+"108667":{"name":"Slimetopia - Taora Survival","type":"bundle","prices":[[1798464296,2068,4944,58,1798480817],[1798497723,2716,4944,45,1799085600]]},
+"108668":{"name":"Slimetopia - The First Pixel","type":"bundle","prices":[[1798464296,2950,3598,18,1798480817],[1798497723,3598,3598,0]]},
+"108669":{"name":"Slimetopia - Tidy Mall Together","type":"bundle","prices":[[1798464296,3130,3778,17,1798480817],[1798497723,3778,3778,0]]}
 }

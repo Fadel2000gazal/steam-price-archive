@@ -271,7 +271,7 @@
 "5542300":{"name":"Flying Island Miner","type":"game","prices":[[1798463927,1549,1549,0]]},
 "5572300":{"name":"FIT IT","type":"game","prices":[[1798463922,1549,1549,0]]},
 "5612300":{"name":"Big League","type":"game","prices":[[1798463742,0,0,0]]},
-"5622300":{"name":"Smash the Walls","type":"game","prices":[[1798464299,1019,1199,15,1798480832]]},
+"5622300":{"name":"Smash the Walls","type":"game","prices":[[1798464299,1019,1199,15,1798480832],[1798497726,1199,1199,0]]},
 "5642300":{"name":"Starfall Ascendant Demo","type":"demo","prices":[[1798464325,0,0,0]]},
 "5702300":{"name":"SHOAL: One Among Many Demo","type":"demo","prices":[[1798464285,0,0,0]]},
 "5862300":{"name":"PTZ","type":"game","prices":[[1798464204,0,0,0]]}
