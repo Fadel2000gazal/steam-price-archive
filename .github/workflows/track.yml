@@ -1,0 +1,44 @@
+name: Save Steam prices
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Steam changes prices at 10:00 Pacific time, which is 17:00 or 18:00 UTC.
+    - cron: '23 18 * * *'
+    # Second chance, only if the first one did not finish.
+    - cron: '41 22 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: save-prices
+  cancel-in-progress: false
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Check that Steam answers
+        run: python bot.py --check
+      - name: Save prices
+        env:
+          COUNTRIES: ${{ vars.COUNTRIES || 'SA' }}
+          SKIP_IF_DONE: ${{ github.event_name == 'schedule' && '1' || '' }}
+        run: python bot.py
+      - name: Upload what changed
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          [ -d data ] || exit 0
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Prices $(date -u +%d/%m/%Y)"
+          for i in 1 2 3; do git push && exit 0; sleep 10; git pull -q --rebase; done
+          exit 1
