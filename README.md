@@ -1,9 +1,11 @@
 # Steam Price Archive
 
 > ## ⚠️ This whole project is vibe coded
-> I'm not a programmer, I'm a complete beginner. I ran into a problem and tried to solve it myself, using AI. **An AI (Claude) wrote all of the code and this page.** The ideas and decisions are mine.
+> I would rather it wasn't. But I'm not a programmer, I'm a complete beginner, and I wanted to fix this problem, so I did what I could: I used AI. **An AI (Claude) wrote all of the code and this page.** The ideas and decisions are mine.
 >
-> Expect mistakes. Please read the code before you rely on it. If you know better, corrections are very welcome.
+> Expect mistakes, and please read the code before you rely on it.
+>
+> **If you're a real developer, please make this better.** Fix it, rewrite it, or build your own version from it. I'd be happy to see that.
 
 A small bot that saves the price of everything on Steam once a day, starting with Saudi Arabia.
 
@@ -38,6 +40,16 @@ Each price is `[time, price, full price, discount %, sale end]`.
 - An app's normal package has the same price as the app, so it is not saved twice.
 - It uses Steam store addresses that Valve does not document. They can change.
 
+## Open source: use it, change it, help
+All of it is open source under the [MIT License](LICENSE). You don't need to ask me first. You can use it, copy it, change it and share it, even in your own projects.
+
+Ways to help, big or small:
+- **Found a mistake or have an idea?** Open an issue. Simple words are fine, I'm learning too.
+- **Can code?** Send a pull request. Rewriting the AI's code properly is very welcome, even all of it.
+- **Want to take it further?** Fork it and make your own version.
+- **Live in another country?** Run your own copy for your prices (see "Run your own" below).
+- **Making an app, website or plugin?** Use the data in it.
+
 ## Open-SteamDB
 [Open-SteamDB](https://github.com/LOVAHE/Open-SteamDB) inspired this. `export_osdb.py` copies this archive into its file layout.
 
@@ -47,4 +59,4 @@ Each price is `[time, price, full price, discount %, sale end]`.
 
 It then runs by itself every day. For other countries, add a repository variable named `COUNTRIES`, for example `SA,US`. Each country takes about 330 requests a day.
 
-The code is vibe coded (written by AI) and under the MIT License.
+The code is under the MIT License. I claim no rights over the price data: it is a record of Steam's public prices, so use it freely.
