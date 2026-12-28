@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copies the archive into Open-SteamDB's file layout, so it can be imported there.
 
-VIBE CODED: an AI (Claude) wrote this code from Fadel's ideas. Please review it before you rely on it.
+VIBE CODED: an AI (Claude) wrote this code from the owner's ideas. Please review it before you rely on it.
 
     pip install brotli
     python export_osdb.py SA SAR out        all apps

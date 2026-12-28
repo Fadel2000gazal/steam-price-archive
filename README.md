@@ -7,10 +7,10 @@
 >
 > **If you're a real developer, please make this better.** Fix it, rewrite it, or build your own version from it. I'd be happy to see that.
 
-A small bot that saves the price of everything on Steam once a day, starting with Saudi Arabia.
+A small bot that saves the price of everything on Steam once a day. For now it saves the prices of the Saudi Arabia store (SA). Other countries can be added.
 
 ## Why I made it
-I wanted to see past Steam prices in Saudi riyals on my Steam Deck. The open data I found covered many games, but I couldn't find DLC in it. So I tried to fill the gap myself.
+I wanted to see past Steam prices in my own currency on my Steam Deck. The open data I found covered many games, but I couldn't find DLC in it. So I tried to fill the gap myself.
 
 This is not made by Valve, SteamDB or Open-SteamDB. Prices come straight from Steam. Nothing is taken from SteamDB.
 
@@ -51,15 +51,15 @@ Ways to help, big or small:
 - **Making an app, website or plugin?** Use the data in it.
 
 ## Did the AI use your code?
-AI learns from other people's code, and I can't always tell where something came from. If the AI used your code here and you don't like it, please open an issue. **I will definitely stop the project.**
+AI learns from other people's code, and I can't always tell where something came from. If the AI used your code here and you don't like it, **just message me (open an issue) and I will take the project down or archive it.**
 
 I vibe code a lot, but I'm trying to learn. I only post things that fix an inconvenience I had myself.
 
 ## Who made this
 - **Code: 100% Claude**, an AI made by Anthropic. Claude also wrote this page.
-- **Fadel:** the idea and the decisions.
+- **Me:** the idea and the decisions.
 
-GitHub shows Fadel's name on the files because they were uploaded from his account.
+GitHub shows my account on the files because they were uploaded from it.
 
 ## Open-SteamDB
 [Open-SteamDB](https://github.com/LOVAHE/Open-SteamDB) inspired this. `export_osdb.py` copies this archive into its file layout.

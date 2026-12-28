@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Saves the price of everything on Steam once a day, and only writes what changed.
 
-VIBE CODED: an AI (Claude) wrote this code from Fadel's ideas. Please review it before you rely on it.
+VIBE CODED: an AI (Claude) wrote this code from the owner's ideas. Please review it before you rely on it.
 
     python bot.py            save today's prices
     python bot.py --check    ask Steam for a few items and save nothing
