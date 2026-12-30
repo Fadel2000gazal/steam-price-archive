@@ -231,13 +231,14 @@
 "5447610":{"name":"GeoPop","type":"game","prices":[[1798463948,1161,1549,25,1799085600]]},
 "5467610":{"name":"Wild Warlocks Demo","type":"demo","prices":[[1798464494,0,0,0]]},
 "5487610":{"name":"Animal Fights Together","type":"game","prices":[[1798463705,414,414,0]]},
-"5497610":{"name":"SJM - Ski Jumping Manager","type":"game","prices":[[1798464290,7499,7499,0]]},
+"5497610":{"name":"SJM - Ski Jumping Manager","type":"game","prices":[[1798464290,7499,7499,0],[1798588738,5999,7499,20,1799593200]]},
 "5507610":{"name":"Dice Quest","type":"game","prices":[[1798463846,2399,2399,0]]},
 "5527610":{"name":"Oath of Heaven: Enhanced Edition","type":"dlc","prices":[[1798464140,1052,1052,0]]},
 "5547610":{"name":"Survivor Town","type":"game","prices":[[1798464345,1549,1549,0]]},
 "5637610":{"name":"Escape The Game Dev Demo","type":"demo","prices":[[1798463887,0,0,0]]},
 "5647610":{"name":"Memory Games Cows Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5677610":{"name":"Warheads vs Wizards Demo","type":"demo","prices":[[1798464481,0,0,0]]},
+"5797610":{"name":"Idle Three Kingdoms","type":"game","prices":[[1798589027,1439,1799,20,1799776854]]},
 "5807610":{"name":"Smiley's Demo","type":"demo","prices":[[1798464299,0,0,0]]},
 "5897610":{"name":"Run Jelly Run Demo","type":"demo","prices":[[1798464258,0,0,0]]}
 }

@@ -219,7 +219,7 @@
 "4838880":{"name":"Ratatan - Cobun Set","type":"dlc","prices":[[1798464218,861,1149,25,1799085600]]},
 "4858880":{"name":"Strayed - Digitized Skin Pack","type":"dlc","prices":[[1798464333,299,599,50,1799085600]]},
 "4888880":{"name":"Some of You May Die - Supporter Pack","type":"dlc","prices":[[1798464305,1349,1349,0]]},
-"4898880":{"name":"ECHO:VORTEX - Supporter Pack","type":"dlc","prices":[[1798463874,2099,2099,0]]},
+"4898880":{"name":"ECHO:VORTEX - Supporter Pack","type":"dlc","prices":[[1798463874,2099,2099,0],[1798589059,null]]},
 "4938880":{"name":"Puzzling Places - Monthly Pack #24 - Berlin","type":"dlc","prices":[[1798464209,1349,1349,0]]},
 "4948880":{"name":"Type the World Demo","type":"demo","prices":[[1798464449,0,0,0]]},
 "4958880":{"name":"Keypad Simulator Demo","type":"demo","prices":[[1798464030,0,0,0]]},
@@ -251,5 +251,6 @@
 "5648880":{"name":"Memory Games Coniferous Trees Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5798880":{"name":"Deadside \"Pixel Forest\" Skin Set","type":"dlc","prices":[[1798463832,1549,1549,0]]},
 "5838880":{"name":"Reelmarch Demo","type":"demo","prices":[[1798464223,0,0,0]]},
-"5898880":{"name":"Virtual Interactive Fireplace - Marmots","type":"dlc","prices":[[1798464469,517,609,15,1798480823],[1798497921,609,609,0]]}
+"5898880":{"name":"Virtual Interactive Fireplace - Marmots","type":"dlc","prices":[[1798464469,517,609,15,1798480823],[1798497921,609,609,0]]},
+"5938880":{"name":"Nightmare Mines - Emerald Board","type":"dlc","prices":[[1798588557,909,909,0]]}
 }

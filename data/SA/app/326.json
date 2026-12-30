@@ -136,7 +136,7 @@
 "2703260":{"name":"3D PUZZLE - Post-Apocalyptic 3","type":"game","prices":[[1798463681,1874,37495,95,1799085600]]},
 "2723260":{"name":"Alchemy: Origins Demo","type":"demo","prices":[[1798463698,0,0,0]]},
 "2733260":{"name":"Lefties' Righteous Arcade Emporium","type":"game","prices":[[1798464047,999,999,0]]},
-"2743260":{"name":"Nowhere","type":"game","prices":[[1798464137,3000,3000,0]]},
+"2743260":{"name":"Nowhere","type":"game","prices":[[1798464137,3000,3000,0],[1798588567,3749,3749,0]]},
 "2763260":{"name":"Moyu world","type":"game","prices":[[1798464109,6149,6149,0]]},
 "2773260":{"name":"The Multiverse Trilogy Demo","type":"demo","prices":[[1798464392,0,0,0]]},
 "2793260":{"name":"Atomic Owl Soundtrack","type":"music","prices":[[1798463723,995,995,0]]},
@@ -263,5 +263,6 @@
 "5583260":{"name":"Wings And Torrent Demo","type":"demo","prices":[[1798464494,0,0,0]]},
 "5633260":{"name":"Solitaire After Dark","type":"game","prices":[[1798464305,0,0,0]]},
 "5673260":{"name":"Dagong Huanyouji - ORBITA RING STATION","type":"dlc","prices":[[1798464544,0,0,0]]},
-"5773260":{"name":"Dark Kitchen Demo","type":"demo","prices":[[1798463825,0,0,0]]}
+"5773260":{"name":"Dark Kitchen Demo","type":"demo","prices":[[1798463825,0,0,0]]},
+"5813260":{"name":"Warlock Arena Supporter Pack","type":"dlc","prices":[[1798588955,1199,1199,0]]}
 }

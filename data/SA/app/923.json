@@ -197,7 +197,7 @@
 "3889230":{"name":"Trails in the Sky 1st Chapter - Zeram Capsule Set 3","type":"dlc","prices":[[1798464432,663,663,0]]},
 "3899230":{"name":"Yaarmi Tycoon","type":"game","prices":[[1798464509,359,599,40,1799085600]]},
 "3909230":{"name":"Fun Zone Omega","type":"game","prices":[[1798463937,668,2675,75,1799085600]]},
-"3919230":{"name":"Inferis: Dead Below","type":"game","prices":[[1798464009,1000,1000,0]]},
+"3919230":{"name":"Inferis: Dead Below","type":"game","prices":[[1798464009,1000,1000,0],[1798588420,400,1000,60,1799085600]]},
 "3929230":{"name":"Have aN ICE day","type":"game","prices":[[1798463974,0,0,0]]},
 "3949230":{"name":"Knock On The Occult Door Demo","type":"demo","prices":[[1798464035,0,0,0]]},
 "3969230":{"name":"Lizards Must Die 2 - Character \"George the Red Lizard\"","type":"dlc","prices":[[1798464059,198,795,75,1799085600]]},
@@ -265,5 +265,7 @@
 "5539230":{"name":"Wishing Well","type":"game","prices":[[1798464496,1919,2399,20,1799344847]]},
 "5549230":{"name":"Golf Orbit: Make Aim Great Again DLC","type":"dlc","prices":[[1798463956,909,909,0]]},
 "5589230":{"name":"OVERSWARM Soundtrack","type":"music","prices":[[1798464158,1549,1549,0]]},
+"5809230":{"name":"Three Kingdoms Defense Demo","type":"demo","prices":[[1798588872,0,0,0]]},
+"5919230":{"name":"Server-Admin Simulator - Heat Recovery","type":"dlc","prices":[[1798588721,609,609,0]]},
 "5939230":{"name":"Tasty Beverage Demo","type":"demo","prices":[[1798464357,0,0,0]]}
 }

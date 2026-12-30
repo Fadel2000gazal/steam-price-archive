@@ -244,5 +244,6 @@
 "5655530":{"name":"Rival Squirrels - Christmas","type":"dlc","prices":[[1798464234,636,909,30,1798480849],[1798497655,909,909,0]]},
 "5665530":{"name":"Cheating Maze","type":"game","prices":[[1798463782,0,0,0]]},
 "5715530":{"name":"Labyrinth Slave Demo","type":"demo","prices":[[1798464561,0,0,0]]},
-"5925530":{"name":"Sound of the Night Demo","type":"demo","prices":[[1798464308,0,0,0]]}
+"5925530":{"name":"Sound of the Night Demo","type":"demo","prices":[[1798464308,0,0,0]]},
+"5945530":{"name":"Reaching for The Star Demo","type":"demo","prices":[[1798588654,0,0,0]]}
 }

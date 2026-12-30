@@ -238,7 +238,7 @@
 "4780980":{"name":"ESCAPE: The Cabin Demo","type":"demo","prices":[[1798463887,0,0,0]]},
 "4810980":{"name":"异馆十二月","type":"game","prices":[[1798464541,1499,1499,0]]},
 "4820980":{"name":"Greed and Greed","type":"game","prices":[[1798463961,157,315,50,1799085600]]},
-"4830980":{"name":"BAFF B","type":"game","prices":[[1798463728,179,599,70,1798567200]]},
+"4830980":{"name":"BAFF B","type":"game","prices":[[1798463728,179,599,70,1798567200],[1798588104,599,599,0]]},
 "4850980":{"name":"Lune 13 Demo","type":"demo","prices":[[1798464067,0,0,0]]},
 "4870980":{"name":"AltusPixel","type":"software","prices":[[1798463700,629,2099,70,1799085600]]},
 "4890980":{"name":"Red Reconquest","type":"game","prices":[[1798464223,3275,3275,0]]},
@@ -274,7 +274,7 @@
 "5570980":{"name":"Earthworks","type":"game","prices":[[1798463874,2402,2402,0]]},
 "5700980":{"name":"Mr. Sleepy Man - Fan Pak","type":"dlc","prices":[[1798464111,1049,1049,0]]},
 "5730980":{"name":"AVILION forever - Additional Chapters 8-15","type":"dlc","prices":[[1798463725,1799,1799,0]]},
-"5780980":{"name":"Draft Day Sports: College Basketball 27","type":"game","prices":[[1798463859,8999,9999,10,1798567254]]},
+"5780980":{"name":"Draft Day Sports: College Basketball 27","type":"game","prices":[[1798463859,8999,9999,10,1798567254],[1798588250,9999,9999,0]]},
 "5830980":{"name":"Chaos Chess Definitive Edition - Carnival of Madness","type":"dlc","prices":[[1798463782,1394,1549,10,1798653656]]},
 "5840980":{"name":"Doorgrave Demo","type":"demo","prices":[[1798463856,0,0,0]]},
 "5860980":{"name":"Rune Force Demo","type":"demo","prices":[[1798464258,0,0,0]]}

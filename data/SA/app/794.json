@@ -38,7 +38,7 @@
 "897940":{"name":"High Cats","type":"game","prices":[[1798463985,1195,1195,0]]},
 "907940":{"name":"Defense Contract","type":"game","prices":[[1798463838,995,995,0]]},
 "917940":{"name":"LEMURIA","type":"game","prices":[[1798464047,1349,2249,40,1799085600]]},
-"937940":{"name":"Sea Dogs: City of Abandoned Ships","type":"game","prices":[[1798464270,897,1795,50,1799085600]]},
+"937940":{"name":"Sea Dogs: City of Abandoned Ships","type":"game","prices":[[1798464270,897,1795,50,1799085600],[1798589059,null]]},
 "947940":{"name":"SCP: Ground Zero","type":"game","prices":[[1798464270,0,0,0]]},
 "967940":{"name":"Assault On Metaltron","type":"game","prices":[[1798463718,1595,1595,0]]},
 "1007940":{"name":"Classic Jigsaw Puzzles","type":"game","prices":[[1798463793,674,1349,50,1799085600]]},
@@ -236,7 +236,7 @@
 "4797940":{"name":"Gun Cultivate","type":"game","prices":[[1798464532,599,599,0]]},
 "4807940":{"name":"烘焙糕手 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "4827940":{"name":"Wasteland Messenger","type":"game","prices":[[1798464484,2654,2949,10,1799085600]]},
-"4857940":{"name":"Pinkybites Demo","type":"demo","prices":[[1798464180,0,0,0]]},
+"4857940":{"name":"Pinkybites Demo","type":"demo","prices":[[1798464180,0,0,0],[1798589059,null]]},
 "4867940":{"name":"The Art Keeper Demo","type":"demo","prices":[[1798464365,0,0,0]]},
 "4887940":{"name":"Amber & Amulets: A Gemporium Side Story","type":"dlc","prices":[[1798463703,976,1149,15,1799085600]]},
 "4907940":{"name":"DCS: F-14B(U) by Heatblur Simulations","type":"dlc","prices":[[1798463830,21499,21499,0]]},
@@ -268,6 +268,7 @@
 "5607940":{"name":"Codex of Divine Beasts Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5617940":{"name":"Veridium: Final Pulse Demo","type":"demo","prices":[[1798464467,0,0,0]]},
 "5667940":{"name":"Pixel Pause - Cozy Cats Pack","type":"dlc","prices":[[1798464183,609,609,0]]},
+"5707940":{"name":"HOMELEY","type":"game","prices":[[1798588399,2159,2699,20,1799776826]]},
 "5807940":{"name":"Street Empire","type":"game","prices":[[1798464333,0,0,0]]},
 "5817940":{"name":"One More Legion Demo","type":"demo","prices":[[1798464149,0,0,0]]}
 }

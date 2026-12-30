@@ -191,6 +191,7 @@
 "4422970":{"name":"Morse Depths: WWII","type":"game","prices":[[1798464106,1239,1549,20,1799085600]]},
 "4432970":{"name":"Bonebreaker Bastion Demo","type":"demo","prices":[[1798463752,0,0,0]]},
 "4452970":{"name":"PaddleUP! Demo","type":"demo","prices":[[1798464160,0,0,0]]},
+"4482970":{"name":"Overbooked","type":"game","prices":[[1798588586,2761,3249,15,1799776817]]},
 "4502970":{"name":"Gothic Steel Demo","type":"demo","prices":[[1798463958,0,0,0]]},
 "4542970":{"name":"Come to my party! Demo","type":"demo","prices":[[1798463802,0,0,0]]},
 "4552970":{"name":"Driftkill: Repurpose Protocol","type":"game","prices":[[1798463864,0,0,0]]},
@@ -229,5 +230,6 @@
 "5462970":{"name":"Agent Guild: World","type":"software","prices":[[1798463696,0,0,0]]},
 "5472970":{"name":"Rat Game Soundtrack","type":"music","prices":[[1798464218,909,909,0]]},
 "5502970":{"name":"Mommy Milker Monster Hunters","type":"game","prices":[[1798464100,0,0,0]]},
-"5642970":{"name":"Memento Memori Demo","type":"demo","prices":[[1798464087,0,0,0]]}
+"5642970":{"name":"Memento Memori Demo","type":"demo","prices":[[1798464087,0,0,0]]},
+"5912970":{"name":"Bannervale - The Amber Orchards","type":"dlc","prices":[[1798588107,909,909,0]]}
 }

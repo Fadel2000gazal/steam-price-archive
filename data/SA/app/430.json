@@ -120,7 +120,7 @@
 "2004300":{"name":"Stonkers","type":"game","prices":[[1798464331,397,795,50,1799085600]]},
 "2014300":{"name":"Sugarcreek","type":"game","prices":[[1798464336,239,1195,80,1799085600]]},
 "2024300":{"name":"Hide Alone","type":"game","prices":[[1798463985,809,1349,40,1799085600]]},
-"2054300":{"name":"Futr8","type":"game","prices":[[1798463940,1850,1850,0]]},
+"2054300":{"name":"Futr8","type":"game","prices":[[1798463940,1850,1850,0],[1798588341,1110,1850,40,1799085600]]},
 "2064300":{"name":"Devil's Deck: Astray Destiny","type":"dlc","prices":[[1798464544,995,995,0]]},
 "2074300":{"name":"RATOMON Demo","type":"demo","prices":[[1798464218,0,0,0]]},
 "2084300":{"name":"Schism","type":"game","prices":[[1798464267,1337,2675,50,1799085600]]},
@@ -299,5 +299,6 @@
 "5604300":{"name":"Doody Calls - Turd World War","type":"game","prices":[[1798463856,1549,1549,0]]},
 "5774300":{"name":"The Corvenza Ledger Demo","type":"demo","prices":[[1798464371,0,0,0]]},
 "5784300":{"name":"Idle Caravan Demo","type":"demo","prices":[[1798464001,0,0,0]]},
+"5884300":{"name":"Thalor","type":"game","prices":[[1798588822,0,0,0]]},
 "5914300":{"name":"ULUS Demo","type":"demo","prices":[[1798464452,0,0,0]]}
 }

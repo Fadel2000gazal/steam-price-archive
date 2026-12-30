@@ -216,7 +216,7 @@
 "5176690":{"name":"Bar Keeper","type":"game","prices":[[1798463730,1279,1599,20,1799085600]]},
 "5186690":{"name":"Game Keeper: Somebody Messed Up My Shop!","type":"game","prices":[[1798463943,1199,1999,40,1799085600]]},
 "5236690":{"name":"Heart of the Machine - Supporter Pack","type":"dlc","prices":[[1798463977,2396,2995,20,1799085600]]},
-"5246690":{"name":"Feeding Gooble Demo","type":"demo","prices":[[1798463914,0,0,0]]},
+"5246690":{"name":"Feeding Gooble Demo","type":"demo","prices":[[1798463914,0,0,0],[1798589059,null]]},
 "5266690":{"name":"Nozie Tower Defense XL Demo","type":"demo","prices":[[1798464137,0,0,0]]},
 "5306690":{"name":"Relic Recoil","type":"game","prices":[[1798464226,1889,2099,10,1799085600]]},
 "5326690":{"name":"Cindervale","type":"game","prices":[[1798463789,1149,1149,0]]},

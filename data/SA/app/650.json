@@ -271,5 +271,6 @@
 "5736500":{"name":"Adventures Online: Silver Founder Upgrade","type":"dlc","prices":[[1798463691,5362,5362,0]]},
 "5816500":{"name":"Blood Rails — Supporter Pack","type":"dlc","prices":[[1798463749,959,1199,20,1798480820],[1798497111,1199,1199,0]]},
 "5846500":{"name":"Lumanto - Reaper Class","type":"dlc","prices":[[1798464067,1549,1549,0]]},
-"5936500":{"name":"Just Blow It Up Demo","type":"demo","prices":[[1798464025,0,0,0]]}
+"5936500":{"name":"Just Blow It Up Demo","type":"demo","prices":[[1798464025,0,0,0]]},
+"5946500":{"name":"Newt Demo","type":"demo","prices":[[1798588554,0,0,0]]}
 }

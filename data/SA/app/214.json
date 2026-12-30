@@ -60,7 +60,7 @@
 "1232140":{"name":"Blue Drifter","type":"game","prices":[[1798463752,397,795,50,1799085600]]},
 "1252140":{"name":"Suzerain Original Soundtrack","type":"music","prices":[[1798464348,562,2249,75,1799085600]]},
 "1262140":{"name":"Rangok Skies","type":"game","prices":[[1798464218,219,2195,90,1799085600]]},
-"1282140":{"name":"Fires At Midnight","type":"game","prices":[[1798463919,2495,2495,0]]},
+"1282140":{"name":"Fires At Midnight","type":"game","prices":[[1798463919,2495,2495,0],[1798588318,748,2495,70,1799085600]]},
 "1292140":{"name":"Grim Tales: The Generous Gift Collector's Edition","type":"game","prices":[[1798463964,1433,4095,65,1799085600]]},
 "1302140":{"name":"Seed of Life Demo","type":"demo","prices":[[1798464273,0,0,0]]},
 "1322140":{"name":"Puzzle Party Demo","type":"demo","prices":[[1798464207,0,0,0]]},
@@ -217,7 +217,7 @@
 "4642140":{"name":"VENERA 31","type":"game","prices":[[1798464467,1287,2575,50,1799085600]]},
 "4672140":{"name":"WinBolo","type":"game","prices":[[1798464494,0,0,0]]},
 "4692140":{"name":"Teddy Collector - Cyberpunk Pack","type":"dlc","prices":[[1798464359,315,315,0]]},
-"4702140":{"name":"TCG Football Card Shop Simulator","type":"game","prices":[[1798464359,2359,2949,20,1798567203]]},
+"4702140":{"name":"TCG Football Card Shop Simulator","type":"game","prices":[[1798464359,2359,2949,20,1798567203],[1798588813,2948,6339,53,1799085600]]},
 "4772140":{"name":"Bees Harvest Demo","type":"demo","prices":[[1798463737,0,0,0]]},
 "4792140":{"name":"SurfaceBox","type":"game","prices":[[1798464345,1875,1875,0]]},
 "4812140":{"name":"RSVP","type":"game","prices":[[1798464256,681,909,25,1799085600]]},
@@ -254,6 +254,7 @@
 "5602140":{"name":"Tap Tap Fish: Abyssrium Desktop Demo","type":"demo","prices":[[1798464357,0,0,0]]},
 "5632140":{"name":"Astral Phase Soundtrack","type":"music","prices":[[1798463720,609,609,0]]},
 "5762140":{"name":"Geargrave Probably Salvaged","type":"game","prices":[[1798463945,4299,4299,0]]},
+"5822140":{"name":"Goddess Crushing Earth","type":"game","prices":[[1798588359,1769,2949,40,1799776805]]},
 "5862140":{"name":"needmoar.games","type":"software","prices":[[1798464123,0,0,0]]},
 "5872140":{"name":"Devour All: From Grub to Sky Dragon Demo","type":"demo","prices":[[1798463846,0,0,0]]}
 }

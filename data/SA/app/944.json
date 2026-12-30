@@ -234,6 +234,7 @@
 "5299440":{"name":"Extinction Force Demo","type":"demo","prices":[[1798463896,0,0,0]]},
 "5339440":{"name":"Aquroti","type":"software","prices":[[1798463710,777,864,10,1799085600]]},
 "5349440":{"name":"Puzzles Meteorites Artbook","type":"dlc","prices":[[1798464209,137,1370,90,1799085600]]},
+"5379440":{"name":"Draw Chess","type":"game","prices":[[1798588253,0,0,0]]},
 "5439440":{"name":"Overexposed Demo","type":"demo","prices":[[1798464158,0,0,0]]},
 "5469440":{"name":"Legends Reloaded Demo","type":"demo","prices":[[1798464047,0,0,0]]},
 "5489440":{"name":"A Week Before Autumn Demo","type":"demo","prices":[[1798463686,0,0,0]]},
@@ -247,5 +248,6 @@
 "5789440":{"name":"Double R: Red Roulette Demo","type":"demo","prices":[[1798463859,0,0,0]]},
 "5799440":{"name":"Mallet Knights: The Puck of Destiny Demo","type":"demo","prices":[[1798464073,0,0,0]]},
 "5819440":{"name":"DP-47 Demo","type":"demo","prices":[[1798463859,0,0,0]]},
-"5869440":{"name":"Until Broken Demo","type":"demo","prices":[[1798464458,0,0,0]]}
+"5869440":{"name":"Until Broken Demo","type":"demo","prices":[[1798464458,0,0,0]]},
+"5899440":{"name":"Cyber Maze Demo","type":"demo","prices":[[1798588211,0,0,0]]}
 }

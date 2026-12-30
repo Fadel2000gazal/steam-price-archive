@@ -1,6 +1,6 @@
 {
 "220":{"name":"Half-Life 2","type":"game","prices":[[1798463972,589,2949,80,1799085600]]},
-"10220":{"name":"Postal III","type":"game","prices":[[1798464192,697,1395,50,1799085600]]},
+"10220":{"name":"Postal III","type":"game","prices":[[1798464192,697,1395,50,1799085600],[1798589059,null]]},
 "280220":{"name":"Creeper World 3: Arc Eternal","type":"game","prices":[[1798463812,1087,3295,67,1799085600]]},
 "300220":{"name":"Victim of Xen","type":"game","prices":[[1798464467,4999,4999,0]]},
 "370220":{"name":"Animal Gods","type":"game","prices":[[1798463705,3300,3300,0]]},
@@ -188,7 +188,7 @@
 "3870220":{"name":"Doomsday.Inc","type":"game","prices":[[1798463856,740,1850,60,1799085600]]},
 "3880220":{"name":"Dimmed Light","type":"game","prices":[[1798463849,205,2050,90,1799085600]]},
 "3890220":{"name":"Doodle Empires Demo","type":"demo","prices":[[1798463856,0,0,0]]},
-"3900220":{"name":"Proximity","type":"game","prices":[[1798464204,4019,6699,40,1798567220]]},
+"3900220":{"name":"Proximity","type":"game","prices":[[1798464204,4019,6699,40,1798567220],[1798588633,6699,6699,0]]},
 "3920220":{"name":"High Fantasy Idle Demo","type":"demo","prices":[[1798463985,0,0,0]]},
 "3940220":{"name":"Lazy Lord: War on the Desktop","type":"game","prices":[[1798464044,341,525,35,1799085600]]},
 "3960220":{"name":"Bloksie (for now)","type":"game","prices":[[1798463749,1195,1195,0]]},

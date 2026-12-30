@@ -258,5 +258,6 @@
 "5674140":{"name":"Assembled","type":"game","prices":[[1798463718,1199,1199,0]]},
 "5704140":{"name":"Weather Wars Demo","type":"demo","prices":[[1798464488,0,0,0]]},
 "5784140":{"name":"Arrange & Restore – Lava and Ice Companions","type":"dlc","prices":[[1798463715,609,609,0]]},
-"5804140":{"name":"Candy Mountain Demo","type":"demo","prices":[[1798463769,0,0,0]]}
+"5804140":{"name":"Candy Mountain Demo","type":"demo","prices":[[1798463769,0,0,0]]},
+"5834140":{"name":"Rockremental Demo","type":"demo","prices":[[1798588677,0,0,0]]}
 }

@@ -246,7 +246,7 @@
 "5109460":{"name":"Desktop Ball","type":"game","prices":[[1798463840,1079,1349,20,1799085600]]},
 "5119460":{"name":"Letter Lost Soundtrack","type":"music","prices":[[1798464050,1214,1349,10,1799085600]]},
 "5129460":{"name":"Dead March: Dark Lord Rising Demo","type":"demo","prices":[[1798463830,0,0,0]]},
-"5169460":{"name":"Cloudbusters Demo","type":"demo","prices":[[1798463796,0,0,0]]},
+"5169460":{"name":"Cloudbusters Demo","type":"demo","prices":[[1798463796,0,0,0],[1798589059,null]]},
 "5179460":{"name":"Motocross The Force Demo","type":"demo","prices":[[1798464109,0,0,0]]},
 "5189460":{"name":"Strange Absurdity: DOG STAR","type":"game","prices":[[1798464333,2099,2099,0]]},
 "5229460":{"name":"EverPet","type":"game","prices":[[1798463890,0,0,0]]},
@@ -269,6 +269,7 @@
 "5609460":{"name":"Farmion Demo","type":"demo","prices":[[1798463911,0,0,0]]},
 "5649460":{"name":"Voxel Zoo Tycoon","type":"game","prices":[[1798464472,1037,1549,33,1798740024]]},
 "5669460":{"name":"Magical Girl Defense Demo","type":"demo","prices":[[1798464070,0,0,0]]},
+"5709460":{"name":"Wait Fast","type":"game","prices":[[1798588951,818,909,10,1799172031]]},
 "5769460":{"name":"Velthurin Demo","type":"demo","prices":[[1798464464,0,0,0]]},
 "5919460":{"name":"Oh My Geode! Demo","type":"demo","prices":[[1798497553,0,0,0]]}
 }

@@ -216,7 +216,7 @@
 "5161320":{"name":"Cook, Serve, Delicious: Remustard! Demo","type":"demo","prices":[[1798463805,0,0,0]]},
 "5171320":{"name":"Epoch Forge Demo","type":"demo","prices":[[1798463885,0,0,0]]},
 "5181320":{"name":"Japanese Swordsmith Demo","type":"demo","prices":[[1798464532,0,0,0]]},
-"5191320":{"name":"Too Lucky To Die","type":"game","prices":[[1798464426,269,299,10,1798567213]]},
+"5191320":{"name":"Too Lucky To Die","type":"game","prices":[[1798464426,269,299,10,1798567213],[1798588891,299,299,0]]},
 "5221320":{"name":"三更夜后 Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "5231320":{"name":"Aeterna: Shattered Legacy Demo","type":"demo","prices":[[1798463693,0,0,0]]},
 "5241320":{"name":"Jigsaw Puzzle World - Dolphins & Whales","type":"dlc","prices":[[1798464019,318,795,60,1799085600]]},
@@ -231,11 +231,12 @@
 "5481320":{"name":"We Are The Survivors Demo","type":"demo","prices":[[1798464484,0,0,0]]},
 "5491320":{"name":"Satellite Odyssey Horizons","type":"game","prices":[[1798464264,0,0,0]]},
 "5501320":{"name":"Asian Story","type":"game","prices":[[1798463718,0,0,0]]},
-"5511320":{"name":"Hay in a Needlestack","type":"game","prices":[[1798463974,3186,3749,15,1798567203]]},
+"5511320":{"name":"Hay in a Needlestack","type":"game","prices":[[1798463974,3186,3749,15,1798567203],[1798588383,3749,3749,0]]},
 "5531320":{"name":"MuzzleFlash Demo","type":"demo","prices":[[1798464114,0,0,0]]},
 "5561320":{"name":"PIZZA 66 Demo","type":"demo","prices":[[1798464183,0,0,0]]},
 "5581320":{"name":"LUYSA Electronics","type":"software","prices":[[1798464067,5299,5299,0]]},
 "5591320":{"name":"The Cardkov Demo","type":"demo","prices":[[1798464368,0,0,0]]},
 "5711320":{"name":"Indie Game Dev Handbook - Supporter Pack","type":"dlc","prices":[[1798464006,1549,1549,0]]},
-"5731320":{"name":"One Million Mines Demo","type":"demo","prices":[[1798464149,0,0,0]]}
+"5731320":{"name":"One Million Mines Demo","type":"demo","prices":[[1798464149,0,0,0]]},
+"5921320":{"name":"Kingpin of the Strip Demo","type":"demo","prices":[[1798588450,0,0,0]]}
 }

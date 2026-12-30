@@ -224,7 +224,7 @@
 "4755030":{"name":"Soccerboy vs Aliens - World 2 - Desert Arena","type":"dlc","prices":[[1798464302,315,315,0]]},
 "4775030":{"name":"Magical Girl Yusya-chan and the Labyrinth of Lust Original Soundtrack","type":"music","prices":[[1798464567,1580,1975,20,1799085600]]},
 "4865030":{"name":"Tiantang Beach in Fangchenggang","type":"game","prices":[[1798464410,315,315,0]]},
-"4895030":{"name":"Backrooms Clicker","type":"game","prices":[[1798463728,944,1349,30,1798567254]]},
+"4895030":{"name":"Backrooms Clicker","type":"game","prices":[[1798463728,944,1349,30,1798567254],[1798588104,1349,1349,0]]},
 "4905030":{"name":"Market Panic","type":"game","prices":[[1798464076,2624,3749,30,1799085600]]},
 "4955030":{"name":"Hungry Hungry Human Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "4995030":{"name":"Folded Fables: Tidy Up The Dragon Hoard","type":"game","prices":[[1798463927,1263,1599,21,1799085600]]},
@@ -268,6 +268,7 @@
 "5635030":{"name":"Shitty Shift: Toilet Sim Demo","type":"demo","prices":[[1798464285,0,0,0]]},
 "5685030":{"name":"DOPAGAKI FINAL FLASH","type":"game","prices":[[1798463856,727,909,20,1799172002]]},
 "5695030":{"name":"PEAK IMMORTAL","type":"game","prices":[[1798464556,1099,1099,0]]},
+"5735030":{"name":"Interchange","type":"game","prices":[[1798588423,7999,7999,0]]},
 "5795030":{"name":"Arcane Commander: Overdrive Demo","type":"demo","prices":[[1798463713,0,0,0]]},
 "5815030":{"name":"Sink My Heart Demo","type":"demo","prices":[[1798464290,0,0,0]]}
 }

@@ -166,7 +166,7 @@
 "3720470":{"name":"Overwork Empire","type":"game","prices":[[1798464158,1072,1650,35,1799085600]]},
 "3730470":{"name":"VAIL VR Detective Character and Weapon Skin Bundle","type":"dlc","prices":[[1798464461,14999,14999,0]]},
 "3750470":{"name":"新庄园时代","type":"game","prices":[[1798464547,0,0,0]]},
-"3760470":{"name":"Boy Escape from School","type":"game","prices":[[1798463757,809,1349,40,1798567252]]},
+"3760470":{"name":"Boy Escape from School","type":"game","prices":[[1798463757,809,1349,40,1798567252],[1798588138,1333,1715,22,1799085600]]},
 "3770470":{"name":"FrenchConnection","type":"game","prices":[[1798463935,2245,2495,10,1799085600]]},
 "3790470":{"name":"Maestro's Cold War 2 - Grandeur et Illusions","type":"dlc","prices":[[1798464070,1116,1395,20,1799085600]]},
 "3810470":{"name":"Staxxi","type":"software","prices":[[1798464328,599,599,0]]},
@@ -239,8 +239,9 @@
 "5440470":{"name":"Wild Cosmic Demo","type":"demo","prices":[[1798464494,0,0,0]]},
 "5450470":{"name":"Lost in the Desert with Giant Spiders Demo","type":"demo","prices":[[1798464062,0,0,0]]},
 "5500470":{"name":"Portrait Photography Master","type":"game","prices":[[1798464192,1239,1549,20,1799517600]]},
-"5580470":{"name":"Touhou Chihaya Battle Festival","type":"game","prices":[[1798464426,2064,2949,30,1798567229]]},
+"5580470":{"name":"Touhou Chihaya Battle Festival","type":"game","prices":[[1798464426,2064,2949,30,1798567229],[1798588894,2949,2949,0]]},
 "5600470":{"name":"Warriors of Legend: Three Kingdoms Demo","type":"demo","prices":[[1798464481,0,0,0]]},
 "5740470":{"name":"MineAxis","type":"game","prices":[[1798464092,0,0,0]]},
-"5820470":{"name":"不祥之夜：回魂 - 晚棠","type":"dlc","prices":[[1798464526,3249,3249,0]]}
+"5820470":{"name":"不祥之夜：回魂 - 晚棠","type":"dlc","prices":[[1798464526,3249,3249,0]]},
+"6010470":{"name":"Team Building Demo","type":"demo","prices":[[1798588813,0,0,0]]}
 }

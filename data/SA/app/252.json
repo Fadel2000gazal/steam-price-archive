@@ -17,10 +17,10 @@
 "362520":{"name":"METAL SLUG DEFENSE - “Morden Army Pack” Vol.1","type":"dlc","prices":[[1798464089,1700,1700,0]]},
 "372520":{"name":"Epanalepsis - Soundtrack","type":"dlc","prices":[[1798463885,1700,1700,0]]},
 "412520":{"name":"Evil Defenders","type":"game","prices":[[1798463893,1195,1195,0]]},
-"452520":{"name":"Sea Dogs: To Each His Own - The Final Lesson","type":"dlc","prices":[[1798464270,700,1400,50,1799085600]]},
-"452521":{"name":"Sea Dogs: To Each His Own - Flying the Jolly Roger","type":"dlc","prices":[[1798464270,850,1700,50,1799085600]]},
-"452522":{"name":"Sea Dogs: To Each His Own - Hero of the Nation","type":"dlc","prices":[[1798464270,597,1195,50,1799085600]]},
-"452523":{"name":"Sea Dogs: To Each His Own - Happily Ever After","type":"dlc","prices":[[1798464270,597,1195,50,1799085600]]},
+"452520":{"name":"Sea Dogs: To Each His Own - The Final Lesson","type":"dlc","prices":[[1798464270,700,1400,50,1799085600],[1798589059,null]]},
+"452521":{"name":"Sea Dogs: To Each His Own - Flying the Jolly Roger","type":"dlc","prices":[[1798464270,850,1700,50,1799085600],[1798589059,null]]},
+"452522":{"name":"Sea Dogs: To Each His Own - Hero of the Nation","type":"dlc","prices":[[1798464270,597,1195,50,1799085600],[1798589059,null]]},
+"452523":{"name":"Sea Dogs: To Each His Own - Happily Ever After","type":"dlc","prices":[[1798464270,597,1195,50,1799085600],[1798589059,null]]},
 "462520":{"name":"Super Kaiju","type":"game","prices":[[1798464342,5600,5600,0]]},
 "492520":{"name":"Resume Maker® for Mac","type":"software","prices":[[1798464229,4095,4095,0]]},
 "502520":{"name":"Ultimate General: Civil War","type":"game","prices":[[1798464452,1537,6149,75,1799085600]]},
@@ -267,5 +267,7 @@
 "5632520":{"name":"Empire Autobattler Demo","type":"demo","prices":[[1798463880,0,0,0]]},
 "5662520":{"name":"守灯工坊 Demo","type":"demo","prices":[[1798464538,0,0,0]]},
 "5672520":{"name":"MageInc Demo","type":"demo","prices":[[1798464070,0,0,0]]},
-"5692520":{"name":"SK:Frenemy","type":"game","prices":[[1798464290,0,0,0]]}
+"5692520":{"name":"SK:Frenemy","type":"game","prices":[[1798464290,0,0,0]]},
+"5792520":{"name":"PM: 23-in-1 2D Sprite & Tile Generator Studio","type":"software","prices":[[1798588617,11599,14499,20,1799776827]]},
+"5842520":{"name":"Fishing And Life Task Demo","type":"demo","prices":[[1798588320,0,0,0]]}
 }

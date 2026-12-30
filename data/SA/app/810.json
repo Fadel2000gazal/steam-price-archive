@@ -176,7 +176,7 @@
 "3428100":{"name":"NICE PUDDING WORLD DX","type":"game","prices":[[1798464521,137,275,50,1799085600]]},
 "3478100":{"name":"RPG Maker MZ - RPG Maker 2000 Handbook Assets","type":"dlc","prices":[[1798464252,2012,2875,30,1799085600]]},
 "3528100":{"name":"Nonograms - Pixel Art #15","type":"dlc","prices":[[1798464137,137,275,50,1799085600]]},
-"3538100":{"name":"Mouse","type":"game","prices":[[1798464109,315,315,0]]},
+"3538100":{"name":"Mouse","type":"game","prices":[[1798464109,315,315,0],[1798588532,157,315,50,1799172000]]},
 "3558100":{"name":"Eyes On Me","type":"game","prices":[[1798463896,0,0,0]]},
 "3578100":{"name":"smartPLANT","type":"game","prices":[[1798464299,0,0,0]]},
 "3638100":{"name":"Fantasy Grounds - D&D Classics: World Builder's Guidebook (2E)","type":"dlc","prices":[[1798463901,1799,2249,20,1799085600]]},
@@ -203,7 +203,7 @@
 "4218100":{"name":"Before Peace Demo","type":"demo","prices":[[1798463737,0,0,0]]},
 "4228100":{"name":"Space Adventures 2 in 1","type":"game","prices":[[1798464310,1572,1850,15,1799085600]]},
 "4238100":{"name":"Bliss Valley: After Dark Soundtrack","type":"music","prices":[[1798463747,209,1395,85,1799085600]]},
-"4268100":{"name":"Every Step Has a Sound","type":"game","prices":[[1798463890,454,909,50,1799085600]]},
+"4268100":{"name":"Every Step Has a Sound","type":"game","prices":[[1798463890,454,909,50,1799085600],[1798588288,545,909,40,1799085600]]},
 "4288100":{"name":"Shadow Corruption Unit Demo","type":"demo","prices":[[1798464279,0,0,0]]},
 "4298100":{"name":"Protocol Solari: Escape Room","type":"game","prices":[[1798464204,1079,1349,20,1799085600]]},
 "4338100":{"name":"Agro Simulator: Season 26","type":"game","prices":[[1798463696,1349,1349,0]]},
@@ -248,5 +248,6 @@
 "5628100":{"name":"Sorcerer Battle Club","type":"game","prices":[[1798464308,0,0,0]]},
 "5668100":{"name":"Steppesong","type":"game","prices":[[1798464331,929,1549,40,1798653643]]},
 "5788100":{"name":"Gloosh! Demo","type":"demo","prices":[[1798463953,0,0,0]]},
+"5808100":{"name":"Simple Life (Dad Edition)","type":"game","prices":[[1798588734,929,1549,40,1799172015]]},
 "5828100":{"name":"Cromania – Offensive Auto-Clicker","type":"dlc","prices":[[1798463815,1549,1549,0]]}
 }

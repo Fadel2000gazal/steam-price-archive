@@ -277,5 +277,7 @@
 "5543420":{"name":"Clara Wraiths 3","type":"game","prices":[[1798463793,299,299,0]]},
 "5603420":{"name":"Battle Pass – Y10S4 – FOR HONOR","type":"dlc","prices":[[1798463732,3799,3799,0]]},
 "5633420":{"name":"Conquest Tactics : Realm of Sin - Belladona Christmas Costume","type":"dlc","prices":[[1798463805,609,609,0]]},
-"5643420":{"name":"Blade Arena","type":"game","prices":[[1798463744,909,909,0]]}
+"5643420":{"name":"Blade Arena","type":"game","prices":[[1798463744,909,909,0]]},
+"5783420":{"name":"Tinta de Mana","type":"game","prices":[[1798588884,1686,2249,25,1799172058]]},
+"5893420":{"name":"See You at the Exit Demo","type":"demo","prices":[[1798588718,0,0,0]]}
 }

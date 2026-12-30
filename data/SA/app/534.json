@@ -246,9 +246,10 @@
 "5555340":{"name":"End State Demo","type":"demo","prices":[[1798463882,0,0,0]]},
 "5565340":{"name":"HOVER 2177: Halcyon Recharged Demo","type":"demo","prices":[[1798463993,0,0,0]]},
 "5605340":{"name":"Neon Turf Demo","type":"demo","prices":[[1798464127,0,0,0]]},
+"5665340":{"name":"Three Kingdoms: Officer Maker","type":"game","prices":[[1798588872,2799,3499,20,1799776813]]},
 "5685340":{"name":"CVLS: Cosmic Vessel Launch Simulator","type":"game","prices":[[1798463820,4504,5299,15,1799344855]]},
 "5705340":{"name":"仙门 Immortal Sect Demo","type":"demo","prices":[[1798464529,0,0,0]]},
-"5765340":{"name":"Krampus: A Christmas Horror","type":"game","prices":[[1798464038,2359,2949,20,1798567238]]},
+"5765340":{"name":"Krampus: A Christmas Horror","type":"game","prices":[[1798464038,2359,2949,20,1798567238],[1798588453,2949,2949,0]]},
 "5795340":{"name":"The Wee Pier: Supporter Pack","type":"dlc","prices":[[1798464404,909,909,0]]},
 "5865340":{"name":"LUCKLESS Demo","type":"demo","prices":[[1798464065,0,0,0]]}
 }

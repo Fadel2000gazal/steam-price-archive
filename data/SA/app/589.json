@@ -198,7 +198,7 @@
 "3575890":{"name":"Dynasty Protocol Demo","type":"demo","prices":[[1798463872,0,0,0]]},
 "3595890":{"name":"Warp Knights","type":"game","prices":[[1798464481,0,0,0]]},
 "3605890":{"name":"Frostbite Frenzy - Crown Hat","type":"dlc","prices":[[1798463935,745,745,0]]},
-"3625890":{"name":"SQUASER 7","type":"game","prices":[[1798464319,157,525,70,1798567200]]},
+"3625890":{"name":"SQUASER 7","type":"game","prices":[[1798464319,157,525,70,1798567200],[1798588770,525,525,0]]},
 "3645890":{"name":"GONE Fishing","type":"game","prices":[[1798463956,1506,2249,33,1799085600]]},
 "3655890":{"name":"The Saint Wife's Newlywed Trials","type":"game","prices":[[1798464395,2300,2875,20,1799085600]]},
 "3685890":{"name":"Shimmer's Quest - Way of the Whoop","type":"game","prices":[[1798464282,896,1195,25,1799085600]]},
@@ -215,7 +215,7 @@
 "3905890":{"name":"The Callers","type":"game","prices":[[1798464368,1395,1395,0]]},
 "4045890":{"name":"Caveman Caravan","type":"game","prices":[[1798463779,0,0,0]]},
 "4075890":{"name":"SporeWar: RotRising","type":"game","prices":[[1798464319,995,995,0]]},
-"4115890":{"name":"Color Splash: Mushrooms","type":"game","prices":[[1798463799,147,525,72,1798567200]]},
+"4115890":{"name":"Color Splash: Mushrooms","type":"game","prices":[[1798463799,147,525,72,1798567200],[1798588184,525,525,0]]},
 "4135890":{"name":"GLUE BLOCKS","type":"game","prices":[[1798463953,1006,3049,67,1799085600]]},
 "4145890":{"name":"Let Them Trade Soundtrack","type":"music","prices":[[1798464050,896,1195,25,1799085600]]},
 "4185890":{"name":"Fantasy Grounds - G.I. JOE Roleplaying Game Intercontinental Adventures: Factions in Action Vol. 2","type":"dlc","prices":[[1798463904,4919,6149,20,1799085600]]},
@@ -287,6 +287,7 @@
 "5765890":{"name":"Pigeon Agents - Supporter Pack","type":"dlc","prices":[[1798464175,2949,2949,0]]},
 "5785890":{"name":"It's here somewhere! Demo","type":"demo","prices":[[1798464017,0,0,0]]},
 "5795890":{"name":"Gamblash Demo","type":"demo","prices":[[1798463943,0,0,0]]},
+"5815890":{"name":"Fantasy Grounds - Planar Legacy (SD)","type":"dlc","prices":[[1798588305,1549,1549,0]]},
 "5855890":{"name":"SUPER FIGHTERS -LEGENDS- | Mirra - The Perfect Gift (EPIC)","type":"dlc","prices":[[1798464339,609,609,0]]},
 "5865890":{"name":"Overcore Demo","type":"demo","prices":[[1798464158,0,0,0]]}
 }

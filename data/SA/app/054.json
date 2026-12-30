@@ -260,5 +260,6 @@
 "5630540":{"name":"Token Defenders","type":"game","prices":[[1798464423,1316,1549,15,1798740039]]},
 "5670540":{"name":"Nancy Drew®: The Phantom of Venice Strategy Guide","type":"dlc","prices":[[1798464121,1199,1199,0]]},
 "5790540":{"name":"Museum Curator","type":"game","prices":[[1798464111,1619,1799,10,1798826453]]},
-"5800540":{"name":"Tormenta Demo","type":"demo","prices":[[1798464426,0,0,0]]}
+"5800540":{"name":"Tormenta Demo","type":"demo","prices":[[1798464426,0,0,0]]},
+"5850540":{"name":"The Earth Called Demo","type":"demo","prices":[[1798588832,0,0,0]]}
 }

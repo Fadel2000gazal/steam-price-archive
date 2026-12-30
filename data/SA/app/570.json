@@ -252,6 +252,8 @@
 "5655700":{"name":"Idle Gladiator: The Endless Arena","type":"game","prices":[[1798464544,365,609,40,1799172019]]},
 "5675700":{"name":"CoasterWorks - Desert & Frontier Scenery","type":"dlc","prices":[[1798463796,0,0,0]]},
 "5685700":{"name":"Little Kingdom Xiangqi Demo","type":"demo","prices":[[1798464057,0,0,0]]},
+"5815700":{"name":"Fantasy Grounds - Fifth Edition Fantasy #35: The Frozen Lair of the White Wyvern","type":"dlc","prices":[[1798588299,3249,3249,0]]},
 "5825700":{"name":"Loopborn Demo","type":"demo","prices":[[1798464062,0,0,0]]},
-"5875700":{"name":"A.M.B.E.R. PROTOCOL Demo","type":"demo","prices":[[1798463689,0,0,0]]}
+"5875700":{"name":"A.M.B.E.R. PROTOCOL Demo","type":"demo","prices":[[1798463689,0,0,0]]},
+"5905700":{"name":"A Manageable Infestation Demo","type":"demo","prices":[[1798588059,0,0,0]]}
 }

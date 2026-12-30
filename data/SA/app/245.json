@@ -225,7 +225,7 @@
 "5122450":{"name":"KleptoMagia Demo","type":"demo","prices":[[1798464035,0,0,0]]},
 "5152450":{"name":"Cutie Clicker","type":"game","prices":[[1798463820,691,864,20,1799085600]]},
 "5172450":{"name":"Dirt Spoon in Another World","type":"game","prices":[[1798463849,1287,2575,50,1799085600]]},
-"5202450":{"name":"No More Seats","type":"game","prices":[[1798464135,745,1242,40,1798567223]]},
+"5202450":{"name":"No More Seats","type":"game","prices":[[1798464135,745,1242,40,1798567223],[1798588560,1242,1242,0]]},
 "5222450":{"name":"Arcade City","type":"game","prices":[[1798463710,783,979,20,1799085600]]},
 "5262450":{"name":"Russpuppy Play & Learn","type":"game","prices":[[1798464258,2699,2699,0]]},
 "5272450":{"name":"Gaming DNA & ESTI Demo","type":"demo","prices":[[1798463943,0,0,0]]},
@@ -245,5 +245,6 @@
 "5672450":{"name":"Nonet Ensemble  - Soundtrack","type":"music","prices":[[1798464135,1549,1549,0]]},
 "5782450":{"name":"Idle Isle - Reef","type":"dlc","prices":[[1798464001,609,609,0]]},
 "5792450":{"name":"Strayed - Naughty List Skin Pack","type":"dlc","prices":[[1798464333,2399,2399,0]]},
-"5912450":{"name":"Congratulations, You Failed! Demo","type":"demo","prices":[[1798463805,0,0,0]]}
+"5912450":{"name":"Congratulations, You Failed! Demo","type":"demo","prices":[[1798463805,0,0,0]]},
+"5932450":{"name":"Emberia: Cozy Apocalypse Demo","type":"demo","prices":[[1798588273,0,0,0]]}
 }

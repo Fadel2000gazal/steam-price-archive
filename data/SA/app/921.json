@@ -253,5 +253,6 @@
 "5659210":{"name":"国序总署：调查部","type":"game","prices":[[1798464535,0,0,0]]},
 "5679210":{"name":"Overcharge Demo","type":"demo","prices":[[1798464158,0,0,0]]},
 "5789210":{"name":"Salvage Earth: The Custodians Demo","type":"demo","prices":[[1798464264,0,0,0]]},
-"5889210":{"name":"Spreadsheet Tower Defense Demo","type":"demo","prices":[[1798464319,0,0,0]]}
+"5889210":{"name":"Spreadsheet Tower Defense Demo","type":"demo","prices":[[1798464319,0,0,0]]},
+"5919210":{"name":"Server-Admin Simulator - Edge & 5G","type":"dlc","prices":[[1798588721,609,609,0]]}
 }

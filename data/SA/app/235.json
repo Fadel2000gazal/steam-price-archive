@@ -95,7 +95,7 @@
 "1652351":{"name":"X-Plane 11 - Add-on: Aerosoft - Airport Berlin Brandenburg V2","type":"dlc","prices":[[1798464505,6149,6149,0]]},
 "1662350":{"name":"World War 2 Operation Husky","type":"game","prices":[[1798464503,676,3380,80,1799085600]]},
 "1672350":{"name":"First Samurai","type":"game","prices":[[1798463919,1070,2675,60,1799085600]]},
-"1702350":{"name":"Mind Space","type":"game","prices":[[1798464092,795,795,0]]},
+"1702350":{"name":"Mind Space","type":"game","prices":[[1798464092,795,795,0],[1798588513,238,795,70,1799085600]]},
 "1712350":{"name":"Riven","type":"game","prices":[[1798464234,4858,8818,45,1799085600]]},
 "1722350":{"name":"武林志（Wushu Chronicles） Soundtrack","type":"music","prices":[[1798464550,420,525,20,1799085600]]},
 "1772350":{"name":"重装燎原","type":"game","prices":[[1798464564,395,395,0]]},
@@ -248,6 +248,7 @@
 "5582350":{"name":"ALDERIC","type":"game","prices":[[1798463698,1079,1799,40,1799431209]]},
 "5702350":{"name":"Enigma 谜","type":"game","prices":[[1798463882,2949,2949,0]]},
 "5782350":{"name":"Idle Isle - Rail","type":"dlc","prices":[[1798464001,609,609,0]]},
+"5802350":{"name":"Desktop God","type":"game","prices":[[1798588233,1803,2122,15,1799776854]]},
 "5882350":{"name":"Fire Toast Prototype Collection: Ops It Was Me","type":"dlc","prices":[[1798463919,0,0,0]]},
 "5902350":{"name":"WHAT THE BOOM AM I? - Supporter Pack","type":"dlc","prices":[[1798497942,757,757,0]]},
 "5922350":{"name":"Vault Town Demo","type":"demo","prices":[[1798464464,0,0,0]]}

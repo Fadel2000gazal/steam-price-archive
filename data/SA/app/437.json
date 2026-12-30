@@ -251,5 +251,6 @@
 "5684370":{"name":"The remaining us","type":"game","prices":[[1798464550,0,0,0]]},
 "5734370":{"name":"Chernobyl Trap Soundtrack","type":"music","prices":[[1798463784,179,299,40,1798740022]]},
 "5804370":{"name":"RETURN TO 1990 - Jaehyuk's Story 1: The Third Son","type":"dlc","prices":[[1798464229,1199,1199,0]]},
-"5874370":{"name":"Lomekwi Demo","type":"demo","prices":[[1798464059,0,0,0]]}
+"5874370":{"name":"Lomekwi Demo","type":"demo","prices":[[1798464059,0,0,0]]},
+"5924370":{"name":"Go & Bust Demo","type":"demo","prices":[[1798588356,0,0,0]]}
 }

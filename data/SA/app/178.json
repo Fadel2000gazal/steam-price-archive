@@ -229,7 +229,7 @@
 "4901780":{"name":"Golfcremental","type":"game","prices":[[1798463956,772,909,15,1799085600]]},
 "4911780":{"name":"SLYTHE","type":"game","prices":[[1798464299,1406,1875,25,1799085600]]},
 "4951780":{"name":"Code Rescue Demo","type":"demo","prices":[[1798463796,0,0,0]]},
-"4981780":{"name":"Harvest Together Demo","type":"demo","prices":[[1798463974,0,0,0]]},
+"4981780":{"name":"Harvest Together Demo","type":"demo","prices":[[1798463974,0,0,0],[1798589059,null]]},
 "4991780":{"name":"Lulu Dimensional Leaper Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "5011780":{"name":"Bolsheviktion 3D Soundtrack","type":"music","prices":[[1798463752,211,315,33,1799085600]]},
 "5031780":{"name":"Extraordinary","type":"game","prices":[[1798463896,315,315,0]]},
@@ -253,5 +253,6 @@
 "5551780":{"name":"Mercenary Galactic Demo","type":"demo","prices":[[1798464087,0,0,0]]},
 "5771780":{"name":"Santa's Plush Sorter","type":"game","prices":[[1798464264,1919,2399,20,1799344853]]},
 "5811780":{"name":"Ninja Nest Defense Demo","type":"demo","prices":[[1798464132,0,0,0]]},
-"5851780":{"name":"The legend of Kisaragi Station Demo","type":"demo","prices":[[1798464387,0,0,0]]}
+"5851780":{"name":"The legend of Kisaragi Station Demo","type":"demo","prices":[[1798464387,0,0,0]]},
+"6011780":{"name":"Six Shots to Sunday Demo","type":"demo","prices":[[1798588738,0,0,0]]}
 }

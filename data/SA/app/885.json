@@ -36,7 +36,7 @@
 "768855":{"name":"COLOR RETRO RACER : TRIALS MODE *3 Lifes*","type":"dlc","prices":[[1798463799,275,275,0]]},
 "768856":{"name":"COLOR RETRO RACER : TRIALS MODE *6 Lifes*","type":"dlc","prices":[[1798463799,525,525,0]]},
 "778850":{"name":"Please close the doors","type":"game","prices":[[1798464186,137,275,50,1799085600]]},
-"798850":{"name":"Achievement Lurker: Easiest Cosmetic Numbers","type":"game","prices":[[1798463691,525,525,0]]},
+"798850":{"name":"Achievement Lurker: Easiest Cosmetic Numbers","type":"game","prices":[[1798463691,525,525,0],[1798588064,315,525,40,1799085600]]},
 "838850":{"name":"The Platformer Gun - Original Soundtrack","type":"dlc","prices":[[1798464395,247,275,10,1799085600]]},
 "848850":{"name":"Don't Sink - OST","type":"dlc","prices":[[1798463856,1195,1195,0]]},
 "888850":{"name":"NTBSS: Master Character Training Pack - Jiraiya","type":"dlc","prices":[[1798464140,700,1400,50,1799085600]]},
@@ -259,6 +259,7 @@
 "5608850":{"name":"Fantasy Abyss","type":"game","prices":[[1798464524,7899,7899,0]]},
 "5628850":{"name":"The Misprint: One in a Million Words","type":"game","prices":[[1798464389,1239,1549,20,1798653602]]},
 "5768850":{"name":"InkQuest – Exporter for Android™","type":"dlc","prices":[[1798464009,2699,2699,0]]},
+"5798850":{"name":"Fantasy Grounds - Chaos Rising","type":"dlc","prices":[[1798588297,3749,3749,0]]},
 "5828850":{"name":"Jackpot Jam Demo","type":"demo","prices":[[1798464017,0,0,0]]},
 "5838850":{"name":"Tainted Grail: The Fall of Avalon - Tuathan Bonus Content","type":"dlc","prices":[[1798464354,0,0,0]]},
 "5848850":{"name":"Doomsday Hotel: Living Guests, Please Sign In Demo","type":"demo","prices":[[1798463856,0,0,0]]}

@@ -250,11 +250,13 @@
 "5492030":{"name":"Pinewood Inn Demo","type":"demo","prices":[[1798464180,0,0,0]]},
 "5502030":{"name":"Food Fight Online","type":"game","prices":[[1798463927,299,299,0]]},
 "5512030":{"name":"Towa Powa Demo","type":"demo","prices":[[1798464429,0,0,0]]},
+"5542030":{"name":"Sector Defense","type":"game","prices":[[1798588718,3441,4049,15,1799172025]]},
 "5602030":{"name":"Angel Legion-DLC Sea Breeze Heartbeat F","type":"dlc","prices":[[1798463705,0,0,0]]},
 "5632030":{"name":"House of Wheels Idle","type":"game","prices":[[1798463993,1199,1199,0]]},
 "5652030":{"name":"缸好有鱼 Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5682030":{"name":"Analog Bench Demo","type":"demo","prices":[[1798463703,0,0,0]]},
 "5792030":{"name":"Cyclops Rig Demo","type":"demo","prices":[[1798463822,0,0,0]]},
 "5852030":{"name":"LIVORA - Club Chair","type":"dlc","prices":[[1798464057,1079,1199,10,1798912850]]},
-"5862030":{"name":"Take My Money Demo","type":"demo","prices":[[1798464354,0,0,0]]}
+"5862030":{"name":"Take My Money Demo","type":"demo","prices":[[1798464354,0,0,0]]},
+"5882030":{"name":"Gravity overdrive - Trails Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]}
 }

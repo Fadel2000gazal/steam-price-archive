@@ -240,5 +240,6 @@
 "5783010":{"name":"Packet Empire Demo","type":"demo","prices":[[1798464160,0,0,0]]},
 "5843010":{"name":"溯时：灾疫起源 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5883010":{"name":"Wreck of the Orchid Demo","type":"demo","prices":[[1798464503,0,0,0]]},
-"5923010":{"name":"Fried Rice Apocalypse Demo","type":"demo","prices":[[1798463935,0,0,0]]}
+"5923010":{"name":"Fried Rice Apocalypse Demo","type":"demo","prices":[[1798463935,0,0,0]]},
+"5993010":{"name":"Liquidity Demo","type":"demo","prices":[[1798588472,0,0,0]]}
 }

@@ -21,7 +21,7 @@
 "668590":{"name":"Omen Exitio: Plague","type":"game","prices":[[1798464146,2195,2195,0]]},
 "698590":{"name":"DemonsTier","type":"game","prices":[[1798463840,439,2195,80,1799085600]]},
 "708590":{"name":"Battle Master","type":"game","prices":[[1798463732,1200,2400,50,1799085600]]},
-"718590":{"name":"Dark Devotion","type":"game","prices":[[1798463825,840,8400,90,1798567200]]},
+"718590":{"name":"Dark Devotion","type":"game","prices":[[1798463825,840,8400,90,1798567200],[1798588213,8400,8400,0]]},
 "738590":{"name":"Wars and Battles: October War","type":"game","prices":[[1798464481,1347,2695,50,1799085600]]},
 "758590":{"name":"League of Light: Silent Mountain Collector's Edition","type":"game","prices":[[1798464047,1433,4095,65,1799085600]]},
 "768590":{"name":"BOX align","type":"game","prices":[[1798463757,795,795,0]]},
@@ -241,5 +241,6 @@
 "5608590":{"name":"The Last Egg Demo","type":"demo","prices":[[1798464383,0,0,0]]},
 "5638590":{"name":"Hex & Hunters Demo","type":"demo","prices":[[1798463982,0,0,0]]},
 "5738590":{"name":"Popscraper Demo","type":"demo","prices":[[1798464192,0,0,0]]},
-"5798590":{"name":"Honey, We Have a Fish Problem Demo","type":"demo","prices":[[1798463990,0,0,0]]}
+"5798590":{"name":"Honey, We Have a Fish Problem Demo","type":"demo","prices":[[1798463990,0,0,0]]},
+"6008590":{"name":"Dubok Demo","type":"demo","prices":[[1798588259,0,0,0]]}
 }

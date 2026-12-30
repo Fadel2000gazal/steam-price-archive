@@ -233,7 +233,7 @@
 "4716100":{"name":"Let's Cook It! Demo","type":"demo","prices":[[1798464050,0,0,0]]},
 "4736100":{"name":"Sibir Demo","type":"demo","prices":[[1798464288,0,0,0]]},
 "4806100":{"name":"Drident","type":"game","prices":[[1798463864,287,1149,75,1799085600]]},
-"4826100":{"name":"Bakery Simulator Online","type":"game","prices":[[1798463728,2060,2575,20,1798567203]]},
+"4826100":{"name":"Bakery Simulator Online","type":"game","prices":[[1798463728,2060,2575,20,1798567203],[1798588104,2575,2575,0]]},
 "4836100":{"name":"Time Dilation Lab","type":"game","prices":[[1798464417,2320,2320,0]]},
 "4856100":{"name":"字里行间 Demo","type":"demo","prices":[[1798464538,0,0,0]]},
 "4866100":{"name":"Spellmasons - Runesmith","type":"dlc","prices":[[1798464316,1170,1300,10,1799085600]]},

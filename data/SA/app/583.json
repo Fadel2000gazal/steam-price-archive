@@ -224,5 +224,7 @@
 "5655830":{"name":"Caution K9 Demo","type":"demo","prices":[[1798463779,0,0,0]]},
 "5735830":{"name":"Stereosis Demo","type":"demo","prices":[[1798464331,0,0,0]]},
 "5785830":{"name":"Touchline Stadium Pack 1","type":"dlc","prices":[[1798464426,4299,4299,0]]},
-"5795830":{"name":"Roadworthy Demo","type":"demo","prices":[[1798464237,0,0,0]]}
+"5795830":{"name":"Roadworthy Demo","type":"demo","prices":[[1798464237,0,0,0]]},
+"5825830":{"name":"The Abyssal Diplomat Demo","type":"demo","prices":[[1798588822,0,0,0]]},
+"5875830":{"name":"HOOKLINGS Demo","type":"demo","prices":[[1798588399,0,0,0]]}
 }

@@ -213,7 +213,7 @@
 "4282980":{"name":"Machine Mind Digital Artbook","type":"dlc","prices":[[1798464067,477,795,40,1799085600]]},
 "4322980":{"name":"Last Epoch - Fractured Templar Supporter Pack","type":"dlc","prices":[[1798464044,6149,6149,0]]},
 "4342980":{"name":"RealFlight Evolution - E-flite Conscendo 2.0m","type":"dlc","prices":[[1798464220,2590,2590,0]]},
-"4382980":{"name":"演义三国","type":"game","prices":[[1798464552,1349,1349,0]]},
+"4382980":{"name":"演义三国","type":"game","prices":[[1798464552,1349,1349,0],[1798589037,299,299,0]]},
 "4412980":{"name":"GIFT from GOD","type":"game","prices":[[1798463951,2552,2552,0]]},
 "4492980":{"name":"Visual Novel Nodal Editor Demo","type":"demo","prices":[[1798464469,0,0,0]]},
 "4512980":{"name":"BRINE Demo","type":"demo","prices":[[1798463759,0,0,0]]},
@@ -259,7 +259,7 @@
 "5452980":{"name":"mirror","type":"game","prices":[[1798464095,299,299,0]]},
 "5462980":{"name":"Ragdoll Fighting Simulator Demo","type":"demo","prices":[[1798464215,0,0,0]]},
 "5472980":{"name":"Dark Hours: Anomalies - Supporter Pack","type":"dlc","prices":[[1798463825,1549,1549,0]]},
-"5562980":{"name":"You're Nuts! Soundtrack","type":"music","prices":[[1798464512,818,909,10,1798567256]]},
+"5562980":{"name":"You're Nuts! Soundtrack","type":"music","prices":[[1798464512,818,909,10,1798567256],[1798588988,909,909,0]]},
 "5612980":{"name":"Infinite Bookshelf","type":"game","prices":[[1798464009,299,299,0]]},
 "5642980":{"name":"VVid - Office Devices 3D Pack","type":"dlc","prices":[[1798464475,2149,2149,0]]},
 "5652980":{"name":"Oceans Empire: Twilight of Sail - The Unwritten Name","type":"dlc","prices":[[1798464143,299,299,0]]},
@@ -267,5 +267,6 @@
 "5732980":{"name":"Glacier Fishing Demo","type":"demo","prices":[[1798463951,0,0,0]]},
 "5872980":{"name":"Beacon Shore: A Desktop Lighthouse Demo","type":"demo","prices":[[1798463735,0,0,0]]},
 "5902980":{"name":"Silent Artery Demo","type":"demo","prices":[[1798464288,0,0,0]]},
+"5912980":{"name":"Bannervale - Harvest Finery","type":"dlc","prices":[[1798588107,609,609,0]]},
 "5932980":{"name":"OuterHold Demo","type":"demo","prices":[[1798464158,0,0,0]]}
 }

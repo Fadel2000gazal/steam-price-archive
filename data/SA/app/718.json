@@ -186,6 +186,7 @@
 "4487180":{"name":"Marshmallow Marvin: Timberfall","type":"game","prices":[[1798464078,597,1195,50,1799085600]]},
 "4497180":{"name":"[Revival] Santa's Helper Costume - Brad Wong","type":"dlc","prices":[[1798463683,525,525,0]]},
 "4527180":{"name":"Rift Diver","type":"game","prices":[[1798464231,795,795,0]]},
+"4567180":{"name":"Giant's Heart","type":"game","prices":[[1798588353,2924,3249,10,1799172056]]},
 "4577180":{"name":"At Night: Haunted Ride","type":"game","prices":[[1798463720,771,1575,51,1799085600]]},
 "4647180":{"name":"Idle Crush Factory Demo","type":"demo","prices":[[1798464001,0,0,0]]},
 "4677180":{"name":"Farm for you","type":"game","prices":[[1798464544,454,909,50,1799085600]]},
@@ -223,5 +224,6 @@
 "5737180":{"name":"Default Zombie Shooter Demo","type":"demo","prices":[[1798463838,0,0,0]]},
 "5767180":{"name":"Digital Bench","type":"game","prices":[[1798463849,3654,4299,15,1798912847]]},
 "5817180":{"name":"Summonforge: Battle Effects Pack","type":"dlc","prices":[[1798464339,2949,2949,0]]},
+"5937180":{"name":"Fantasy Grounds - Kingdoms Elven Interiors Map Pack","type":"dlc","prices":[[1798588299,2949,2949,0]]},
 "5997180":{"name":"A Dog's Dinner Demo","type":"demo","prices":[[1798463683,0,0,0]]}
 }

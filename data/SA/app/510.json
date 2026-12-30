@@ -282,7 +282,8 @@
 "5585100":{"name":"Once Upon a Shelf Demo","type":"demo","prices":[[1798464146,0,0,0]]},
 "5605100":{"name":"Słownikowa Wyspa Demo","type":"demo","prices":[[1798464351,0,0,0]]},
 "5675100":{"name":"Night Chain Demo","type":"demo","prices":[[1798464129,0,0,0]]},
-"5685100":{"name":"The Last Shop in Town","type":"game","prices":[[1798464387,2654,2949,10,1798567259]]},
+"5685100":{"name":"The Last Shop in Town","type":"game","prices":[[1798464387,2654,2949,10,1798567259],[1798588845,2949,2949,0]]},
+"5775100":{"name":"Depositional: A geology puzzle sim","type":"game","prices":[[1798588230,1549,1549,0]]},
 "5785100":{"name":"ONE MORE CARD Demo","type":"demo","prices":[[1798464149,0,0,0]]},
 "5845100":{"name":"Broken Pawn Demo","type":"demo","prices":[[1798463762,0,0,0]]}
 }

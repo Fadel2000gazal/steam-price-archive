@@ -286,7 +286,7 @@
 "5562400":{"name":"SCRAPSODY","type":"game","prices":[[1798464270,1349,1799,25,1798740049]]},
 "5572400":{"name":"Starwisp Hyperdrive Demo","type":"demo","prices":[[1798464325,0,0,0]]},
 "5592400":{"name":"DispatchControl Police","type":"dlc","prices":[[1798463851,0,0,0]]},
-"5622400":{"name":"XENOBLASTERS","type":"game","prices":[[1798464505,2024,2699,25,1798567227]]},
+"5622400":{"name":"XENOBLASTERS","type":"game","prices":[[1798464505,2024,2699,25,1798567227],[1798588985,2699,2699,0]]},
 "5732400":{"name":"Dead Friendly","type":"game","prices":[[1798463830,959,1199,20,1798999256]]},
 "5782400":{"name":"Idle Isle - Flight","type":"dlc","prices":[[1798464001,609,609,0]]}
 }

@@ -149,7 +149,7 @@
 "3029390":{"name":"Fantasy Grounds - Pathfinder 2 RPG - Howl of the Wild","type":"dlc","prices":[[1798463906,6576,9395,30,1799085600]]},
 "3039390":{"name":"Tank Chess - Simplified Realistic Tank Skins","type":"dlc","prices":[[1798464357,1650,1650,0]]},
 "3049390":{"name":"MK1: Takeda Takahashi","type":"dlc","prices":[[1798464098,1500,3000,50,1799085600]]},
-"3059390":{"name":"Hexagod","type":"game","prices":[[1798463982,1295,1850,30,1798552800]]},
+"3059390":{"name":"Hexagod","type":"game","prices":[[1798463982,1295,1850,30,1798552800],[1798588389,1850,1850,0]]},
 "3069390":{"name":"ultimate frolf chaos!","type":"game","prices":[[1798464452,137,275,50,1799085600]]},
 "3089390":{"name":"OUT OF BOUNDS","type":"game","prices":[[1798464155,0,0,0]]},
 "3109390":{"name":"Synchronous Demo","type":"demo","prices":[[1798464351,0,0,0]]},
@@ -250,6 +250,7 @@
 "5639390":{"name":"Pirates vs Aliens","type":"game","prices":[[1798464180,2624,2949,11,1798480807],[1798497593,2949,2949,0]]},
 "5679390":{"name":"WinDock","type":"software","prices":[[1798464494,750,750,0]]},
 "5779390":{"name":"Riftsmith: Idle ARPG Demo","type":"demo","prices":[[1798464231,0,0,0]]},
+"5799390":{"name":"Slagmarken: Hidden Ranks - Full Game","type":"dlc","prices":[[1798588741,2359,2949,20,1799085602]]},
 "5859390":{"name":"Server-Admin Simulator Soundtrack","type":"music","prices":[[1798464276,299,299,0]]},
 "6009390":{"name":"Diaper Squad Demo","type":"demo","prices":[[1798497215,0,0,0]]}
 }

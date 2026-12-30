@@ -250,7 +250,7 @@
 "4868290":{"name":"Ariadne's Tale Demo","type":"demo","prices":[[1798463713,0,0,0]]},
 "4888290":{"name":"Lion's Share Pack - Battlefield™ 6 and REDSEC","type":"dlc","prices":[[1798464057,7900,7900,0]]},
 "4908290":{"name":"Rouge Process","type":"game","prices":[[1798464247,517,1149,55,1799085600]]},
-"4968290":{"name":"疾风群侠传 Demo","type":"demo","prices":[[1798464556,0,0,0]]},
+"4968290":{"name":"疾风群侠传 Demo","type":"demo","prices":[[1798464556,0,0,0],[1798589059,null]]},
 "5018290":{"name":"Duty Guvnor","type":"game","prices":[[1798463872,1174,2349,50,1799085600]]},
 "5028290":{"name":"Catnigma","type":"game","prices":[[1798463779,510,785,35,1799085600]]},
 "5058290":{"name":"Cursed Waters: Idle RPG","type":"game","prices":[[1798463820,1124,2249,50,1799085600]]},

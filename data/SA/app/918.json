@@ -236,5 +236,6 @@
 "5539180":{"name":"Centauri B Demo","type":"demo","prices":[[1798463779,0,0,0]]},
 "5639180":{"name":"Toys vs. Monsters","type":"game","prices":[[1798464432,1084,1549,30,1799085643]]},
 "5689180":{"name":"Factory Life: Garage Prologue","type":"game","prices":[[1798463896,0,0,0]]},
-"5849180":{"name":"LupangTalk for Work","type":"game","prices":[[1798464067,0,0,0]]}
+"5849180":{"name":"LupangTalk for Work","type":"game","prices":[[1798464067,0,0,0]]},
+"5919180":{"name":"Server-Admin Simulator - Blue Team","type":"dlc","prices":[[1798588721,909,909,0]]}
 }

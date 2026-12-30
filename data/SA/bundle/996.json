@@ -49,12 +49,12 @@
 "99968":{"name":"Sort Coins Together & DIG","type":"bundle","prices":[[1798463846,3630,5263,31,1799085600]]},
 "99969":{"name":"Sort Coins Together & Drive With Friends","type":"bundle","prices":[[1798463864,1843,2608,29,1799085600]]},
 "109961":{"name":"Windrose + Assassin's Creed Black Flag Resynced","type":"bundle","prices":[[1798463718,20316,26009,22,1799085600]]},
-"109962":{"name":"TCG Football Card Shop & Wrap House","type":"bundle","prices":[[1798464359,3546,5619,37,1798567203]]},
-"109963":{"name":"TCG Football Card Shop & Recycling","type":"bundle","prices":[[1798464220,3561,6249,43,1798567203]]},
-"109964":{"name":"TCG Football Card Shop & Ore Factory","type":"bundle","prices":[[1798464155,4186,5601,25,1798567203]]},
-"109965":{"name":"TCG Football Card Shop on Laundry Day","type":"bundle","prices":[[1798464044,3013,5061,40,1798567203]]},
+"109962":{"name":"TCG Football Card Shop & Wrap House","type":"bundle","prices":[[1798464359,3546,5619,37,1798567203],[1798588813,4077,5619,27,1799085600]]},
+"109963":{"name":"TCG Football Card Shop & Recycling","type":"bundle","prices":[[1798464220,3561,6249,43,1798567203],[1798588658,4092,6249,35,1799085600]]},
+"109964":{"name":"TCG Football Card Shop & Ore Factory","type":"bundle","prices":[[1798464155,4186,5601,25,1798567203],[1798588583,4717,5601,16,1799085600]]},
+"109965":{"name":"TCG Football Card Shop on Laundry Day","type":"bundle","prices":[[1798464044,3013,5061,40,1798567203],[1798588460,3544,5061,30,1799085600]]},
 "109966":{"name":"Entertainment Tycoon","type":"bundle","prices":[[1798463789,4243,8908,52,1799085600]]},
-"109967":{"name":"TCG Football Card Shop in Military Base","type":"bundle","prices":[[1798464092,3168,4048,22,1798567203]]},
-"109968":{"name":"TCG Football Card Shop & Rocket Scrapyard","type":"bundle","prices":[[1798464237,3742,4273,12,1798567203]]},
-"109969":{"name":"TCG Football Card Shop & Liquor Store","type":"bundle","prices":[[1798464057,3167,5083,38,1798567203]]}
+"109967":{"name":"TCG Football Card Shop in Military Base","type":"bundle","prices":[[1798464092,3168,4048,22,1798567203],[1798588513,3699,4048,9,1799085600]]},
+"109968":{"name":"TCG Football Card Shop & Rocket Scrapyard","type":"bundle","prices":[[1798464237,3742,4273,12,1798567203],[1798588677,4273,4273,0]]},
+"109969":{"name":"TCG Football Card Shop & Liquor Store","type":"bundle","prices":[[1798464057,3167,5083,38,1798567203],[1798588472,3698,5083,27,1799085600]]}
 }

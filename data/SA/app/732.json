@@ -251,7 +251,7 @@
 "5367320":{"name":"AuxPipe","type":"software","prices":[[1798463723,449,599,25,1799085600]]},
 "5387320":{"name":"Ribbit Robber Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5397320":{"name":"未春节 Festival of Unborn Spring Demo","type":"demo","prices":[[1798464547,0,0,0]]},
-"5427320":{"name":"Dajimo Arena: Team Showdown Demo","type":"demo","prices":[[1798463825,0,0,0]]},
+"5427320":{"name":"Dajimo Arena: Team Showdown Demo","type":"demo","prices":[[1798463825,0,0,0],[1798589059,null]]},
 "5457320":{"name":"Ashen Testament Demo","type":"demo","prices":[[1798463718,0,0,0]]},
 "5467320":{"name":"Backwatt Demo","type":"demo","prices":[[1798463728,0,0,0]]},
 "5477320":{"name":"Rockburst","type":"game","prices":[[1798464237,1919,2399,20,1799085600]]},

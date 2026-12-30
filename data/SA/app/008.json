@@ -185,7 +185,7 @@
 "4140080":{"name":"Russian prison","type":"game","prices":[[1798464258,358,1195,70,1799085600]]},
 "4190080":{"name":"Battle Ground Battle Royale Demo","type":"demo","prices":[[1798463732,0,0,0]]},
 "4220080":{"name":"Samburger's oddballs","type":"game","prices":[[1798464264,0,0,0]]},
-"4230080":{"name":"Rise of Mutant Swarms","type":"game","prices":[[1798464234,1850,1850,0]]},
+"4230080":{"name":"Rise of Mutant Swarms","type":"game","prices":[[1798464234,1850,1850,0],[1798588670,1110,1850,40,1799085600]]},
 "4240080":{"name":"BONEREADER","type":"game","prices":[[1798463752,944,1349,30,1799085600]]},
 "4270080":{"name":"The Lucky Stray Cat - 招财猫 - Mèo Chiêu Tài","type":"game","prices":[[1798464389,309,1549,80,1799085600]]},
 "4310080":{"name":"Oxygen Not Included: The Aquatic Planet Pack","type":"dlc","prices":[[1798464158,1975,1975,0]]},
@@ -231,5 +231,6 @@
 "5480080":{"name":"Undrift Demo","type":"demo","prices":[[1798464455,0,0,0]]},
 "5580080":{"name":"Void Drive","type":"game","prices":[[1798464472,2150,2150,0]]},
 "5590080":{"name":"Cannon Keep Soundtrack","type":"music","prices":[[1798463769,1619,1799,10,1798826419]]},
+"5800080":{"name":"Hearthrealm Idle - Full Game","type":"dlc","prices":[[1798588383,2359,2949,20,1799085614]]},
 "5890080":{"name":"Typoet - Watercolor Theme Pack","type":"dlc","prices":[[1798464449,299,299,0]]}
 }

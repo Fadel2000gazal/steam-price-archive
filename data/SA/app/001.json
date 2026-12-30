@@ -242,6 +242,7 @@
 "5680010":{"name":"Milky On Air - Wardrobe Pack","type":"dlc","prices":[[1798464092,1199,1199,0]]},
 "5690010":{"name":"Coastal Companion Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5770010":{"name":"Depthminer Priotity Queue System","type":"dlc","prices":[[1798463840,4299,4299,0]]},
+"5810010":{"name":"CIRCLE","type":"game","prices":[[1798588175,269,299,10,1799172016]]},
 "5830010":{"name":"Particle Pet","type":"software","prices":[[1798464166,0,0,0]]},
 "5890010":{"name":"It's Fine - Supporter Pack","type":"dlc","prices":[[1798464017,1549,1549,0]]}
 }

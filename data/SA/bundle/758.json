@@ -35,10 +35,10 @@
 "87587":{"name":"NeuralBeat Studio: Deluxe Edition","type":"bundle","prices":[[1798464127,14484,15596,7,1799085600]]},
 "87588":{"name":"Between Adventures IDLE & Monster Battles","type":"bundle","prices":[[1798463740,2400,4854,51,1799085600]]},
 "87589":{"name":"Between Adventures IDLE & Joyquarium","type":"bundle","prices":[[1798463740,1824,3144,42,1799085600]]},
-"107580":{"name":"Last Call Market - Tobacco Shop Simulator","type":"bundle","prices":[[1798464040,2216,4026,45,1798567222]]},
+"107580":{"name":"Last Call Market - Tobacco Shop Simulator","type":"bundle","prices":[[1798464040,2216,4026,45,1798567222],[1798588460,2702,4026,33,1799085600]]},
 "107581":{"name":"Carry On Together X Last Pirates: Die Together","type":"bundle","prices":[[1798463774,3330,4048,18,1799085600]]},
-"107582":{"name":"Last Call Market - TV Archive Tidy Up Together","type":"bundle","prices":[[1798464040,1861,2833,34,1798567222]]},
-"107583":{"name":"Last Call Market - United Penguin Kingdom","type":"bundle","prices":[[1798464040,2022,4584,56,1798567222]]},
+"107582":{"name":"Last Call Market - TV Archive Tidy Up Together","type":"bundle","prices":[[1798464040,1861,2833,34,1798567222],[1798588460,2347,2833,17,1799085600]]},
+"107583":{"name":"Last Call Market - United Penguin Kingdom","type":"bundle","prices":[[1798464040,2022,4584,56,1798567222],[1798588460,2508,4584,45,1799085600]]},
 "107584":{"name":"Grandpa Loves Trains at the Rest Area","type":"bundle","prices":[[1798463958,3061,3756,19,1799085600]]},
 "107585":{"name":"Grandpa Loves Trains & Rock Band","type":"bundle","prices":[[1798463958,4813,4813,0]]},
 "107586":{"name":"Dune Mechanic : Survive The Steampunk Era - Fantasy Blacksmith","type":"bundle","prices":[[1798463866,3557,4940,28,1799085600]]},
@@ -46,5 +46,6 @@
 "107588":{"name":"Dune Mechanic : Survive The Steampunk Era - Winexy","type":"bundle","prices":[[1798464494,3137,4040,22,1799085600]]},
 "107589":{"name":"Grandpa Loves Trains & The Walking Trade","type":"bundle","prices":[[1798463958,2871,3643,21,1799085600]]},
 "117583":{"name":"Hacker The Dark Shadow × Black Box - Hacker Day One","type":"bundle","prices":[[1798463744,4416,5010,12,1799085600]]},
-"117586":{"name":"Brimstone Brawlers - Founder's","type":"bundle","prices":[[1798463759,5798,5798,0]]}
+"117586":{"name":"Brimstone Brawlers - Founder's","type":"bundle","prices":[[1798463759,5798,5798,0]]},
+"117589":{"name":"ASANA Visual Novel × Quantum Coffee Conundrum","type":"bundle","prices":[[1798588094,2508,2635,5,1799085600]]}
 }

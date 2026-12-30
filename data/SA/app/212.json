@@ -52,6 +52,7 @@
 "1122120":{"name":"STATIONflow","type":"game","prices":[[1798464328,2306,3295,30,1799085600]]},
 "1182120":{"name":"Strangers of the Power 2 - Forgotten Evil","type":"dlc","prices":[[1798464333,233,275,15,1799085600]]},
 "1202120":{"name":"Fateful End: True Case Files","type":"game","prices":[[1798463914,449,2249,80,1799085600]]},
+"1212120":{"name":"Just Shoot","type":"game","prices":[[1798588438,727,909,20,1799085613]]},
 "1222120":{"name":"Valentines Desire - Casino Slot Simulations","type":"game","prices":[[1798464461,2495,2495,0]]},
 "1232120":{"name":"Aether Field","type":"game","prices":[[1798463693,298,995,70,1799085600]]},
 "1252120":{"name":"Go Far Away","type":"game","prices":[[1798463953,525,525,0]]},
@@ -260,5 +261,6 @@
 "5672120":{"name":"Way","type":"game","prices":[[1798464484,299,299,0]]},
 "5692120":{"name":"hyperkidmorph2mr.gunner","type":"game","prices":[[1798463998,0,0,0]]},
 "5712120":{"name":"Hexbrew: Idle Witch RPG","type":"game","prices":[[1798463982,0,0,0]]},
+"5822120":{"name":"Wok Battle","type":"game","prices":[[1798588975,2359,2949,20,1799085643]]},
 "5832120":{"name":"Grayfall Demo","type":"demo","prices":[[1798463961,0,0,0]]}
 }

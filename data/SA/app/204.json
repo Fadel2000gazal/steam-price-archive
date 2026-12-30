@@ -255,7 +255,7 @@
 "5202040":{"name":"Monsters Can Cook","type":"game","prices":[[1798464103,2399,2399,0]]},
 "5212040":{"name":"Orbit Core Demo","type":"demo","prices":[[1798464152,0,0,0]]},
 "5252040":{"name":"15 Days Zombie Survivor","type":"game","prices":[[1798463677,909,909,0]]},
-"5262040":{"name":"Idler Coin Pusher - Third Feeder Pack","type":"dlc","prices":[[1798464003,446,558,20,1798567243]]},
+"5262040":{"name":"Idler Coin Pusher - Third Feeder Pack","type":"dlc","prices":[[1798464003,446,558,20,1798567243],[1798588414,558,558,0]]},
 "5272040":{"name":"OverDoze Demo","type":"demo","prices":[[1798464158,0,0,0]]},
 "5282040":{"name":"Myriad Auction","type":"game","prices":[[1798464117,1679,2399,30,1799085600]]},
 "5292040":{"name":"Terminal Depth Demo","type":"demo","prices":[[1798464362,0,0,0]]},
@@ -273,5 +273,6 @@
 "5642040":{"name":"BIDTOWN: The Tycoon Board Game","type":"game","prices":[[1798463742,1919,2399,20,1798740054]]},
 "5652040":{"name":"Arcane Caravan","type":"game","prices":[[1798463713,3224,4299,25,1798740009]]},
 "5702040":{"name":"错误预警：A Short List of Maybes Demo","type":"demo","prices":[[1798464564,0,0,0]]},
-"5852040":{"name":"LIVORA - New Shores","type":"dlc","prices":[[1798464057,1079,1199,10,1798912858]]}
+"5852040":{"name":"LIVORA - New Shores","type":"dlc","prices":[[1798464057,1079,1199,10,1798912858]]},
+"5882040":{"name":"Gravity overdrive - Level Editor Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]}
 }

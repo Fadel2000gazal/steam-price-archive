@@ -241,7 +241,7 @@
 "5395840":{"name":"MOO","type":"game","prices":[[1798464103,2188,2575,15,1799085600]]},
 "5445840":{"name":"Otakus vs Ninjas Cd 1: Arcade mode + Music Soundtrack","type":"dlc","prices":[[1798464155,609,609,0]]},
 "5455840":{"name":"SetPoint Volleyball Demo","type":"demo","prices":[[1798464276,0,0,0]]},
-"5475840":{"name":"Battlemental Demo","type":"demo","prices":[[1798463735,0,0,0]]},
+"5475840":{"name":"Battlemental Demo","type":"demo","prices":[[1798463735,0,0,0],[1798589059,null]]},
 "5485840":{"name":"New Eldarian","type":"game","prices":[[1798464129,0,0,0]]},
 "5515840":{"name":"Moments Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "5565840":{"name":"Vanta","type":"game","prices":[[1798464464,1799,1799,0]]},

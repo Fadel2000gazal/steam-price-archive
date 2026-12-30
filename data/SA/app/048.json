@@ -1,6 +1,6 @@
 {
 "220480":{"name":"Fairy Bloom Freesia Demo","type":"demo","prices":[[1798463898,0,0,0]]},
-"240480":{"name":"Sea Dogs: To Each His Own - The Caleuche","type":"dlc","prices":[[1798464270,700,1400,50,1799085600]]},
+"240480":{"name":"Sea Dogs: To Each His Own - The Caleuche","type":"dlc","prices":[[1798464270,700,1400,50,1799085600],[1798589059,null]]},
 "340480":{"name":"Project Green Beat","type":"game","prices":[[1798464201,1700,1700,0]]},
 "350480":{"name":"Tales of Cosmos","type":"game","prices":[[1798464354,2995,2995,0]]},
 "370480":{"name":"Pixel Galaxy","type":"game","prices":[[1798464183,317,935,66,1799085600]]},
@@ -83,7 +83,7 @@
 "1830480":{"name":"50","type":"game","prices":[[1798463681,0,0,0]]},
 "1840480":{"name":"Project Noah","type":"game","prices":[[1798464201,0,0,0]]},
 "1900480":{"name":"Vonbit","type":"game","prices":[[1798464472,0,0,0]]},
-"1920480":{"name":"River City Girls 2","type":"game","prices":[[1798464234,2997,5995,50,1798567200]]},
+"1920480":{"name":"River City Girls 2","type":"game","prices":[[1798464234,2997,5995,50,1798567200],[1798588674,5995,5995,0]]},
 "1930480":{"name":"Fantasy Grounds - Pathfinder RPG - Shattered Star AP 2: Curse of the Lady's Light","type":"dlc","prices":[[1798463906,1747,3495,50,1799085600]]},
 "1940480":{"name":"Fantasy Grounds - Legendary Sorcerers","type":"dlc","prices":[[1798463904,1197,2395,50,1799085600]]},
 "1950480":{"name":"HomeWind Premium Levels + Sandbox","type":"dlc","prices":[[1798463990,1595,1595,0]]},

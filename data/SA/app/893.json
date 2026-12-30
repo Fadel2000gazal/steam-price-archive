@@ -175,7 +175,7 @@
 "3398930":{"name":"Drones vs Tanks Demo","type":"demo","prices":[[1798463864,0,0,0]]},
 "3418930":{"name":"吞食天地之乱舞三国","type":"game","prices":[[1798464535,2166,3095,30,1799085600]]},
 "3428930":{"name":"Slime Attack: Survivor","type":"game","prices":[[1798464296,907,1650,45,1799085600]]},
-"3438930":{"name":"The (mis)adventures of Magical Girl Luna Trial version","type":"demo","prices":[[1798464365,0,0,0]]},
+"3438930":{"name":"The (mis)adventures of Magical Girl Luna Trial version","type":"demo","prices":[[1798464365,0,0,0],[1798589059,null]]},
 "3448930":{"name":"Untitled Hand Game: Titled Edition","type":"game","prices":[[1798464458,597,1195,50,1799085600]]},
 "3478930":{"name":"Architect Life - Architect's Home Office","type":"dlc","prices":[[1798463713,516,795,35,1799085600]]},
 "3498930":{"name":"Astravelis","type":"game","prices":[[1798463720,0,0,0]]},
@@ -274,5 +274,6 @@
 "5788930":{"name":"AVALON:XIII Demo","type":"demo","prices":[[1798464564,0,0,0]]},
 "5798930":{"name":"Draw Until Dead Demo","type":"demo","prices":[[1798463861,0,0,0]]},
 "5808930":{"name":"Climb to the King Demo","type":"demo","prices":[[1798463793,0,0,0]]},
-"5878930":{"name":"Eight Legs, Seven Nights - Soundtrack, Novella and Art","type":"dlc","prices":[[1798463877,772,909,15,1798826453]]}
+"5878930":{"name":"Eight Legs, Seven Nights - Soundtrack, Novella and Art","type":"dlc","prices":[[1798463877,772,909,15,1798826453]]},
+"5918930":{"name":"Server-Admin Simulator - Quantum Lab","type":"dlc","prices":[[1798588721,590,909,35,1799172046]]}
 }

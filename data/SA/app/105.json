@@ -200,7 +200,7 @@
 "4491050":{"name":"The Comyths","type":"game","prices":[[1798464371,0,0,0]]},
 "4501050":{"name":"LessPrep","type":"software","prices":[[1798464050,458,1349,66,1799085600]]},
 "4511050":{"name":"Dicetris Demo","type":"demo","prices":[[1798463846,0,0,0]]},
-"4531050":{"name":"LevelFighters Supporter Pack","type":"dlc","prices":[[1798464050,909,909,0]]},
+"4531050":{"name":"LevelFighters Supporter Pack","type":"dlc","prices":[[1798464050,909,909,0],[1798588466,299,909,67,1799776800]]},
 "4551050":{"name":"Void Daggers","type":"game","prices":[[1798464472,269,1349,80,1799085600]]},
 "4571050":{"name":"Agartha Survivors","type":"game","prices":[[1798463693,337,1349,75,1799085600]]},
 "4601050":{"name":"County of Fortune Demo","type":"demo","prices":[[1798463810,0,0,0]]},
@@ -248,5 +248,6 @@
 "5711050":{"name":"Architraps Demo","type":"demo","prices":[[1798463713,0,0,0]]},
 "5771050":{"name":"VR180 SyncPro - VR Video Library","type":"dlc","prices":[[1798464475,0,0,0]]},
 "5781050":{"name":"Glitch: Living Patch — Season 3: Neon Track","type":"dlc","prices":[[1798463951,1199,1199,0]]},
+"5811050":{"name":"Unheroic Pixels Demo","type":"demo","prices":[[1798588928,0,0,0]]},
 "5821050":{"name":"Anime Art Generator – Retro Cel AI Generator","type":"dlc","prices":[[1798463708,2654,2949,10,1798653626]]}
 }

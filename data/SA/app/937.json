@@ -83,7 +83,7 @@
 "1969370":{"name":"LEGO® Party!","type":"game","prices":[[1798464047,5397,8995,40,1799085600]]},
 "2019370":{"name":"Oh! Edo Towns","type":"game","prices":[[1798464143,718,1995,64,1799085600]]},
 "2079370":{"name":"Bicycle Challenge - Wastelands","type":"game","prices":[[1798463742,750,14998,95,1799085600]]},
-"2099370":{"name":"PIP","type":"game","prices":[[1798464180,157,525,70,1798567200]]},
+"2099370":{"name":"PIP","type":"game","prices":[[1798464180,157,525,70,1798567200],[1798588608,525,525,0]]},
 "2109370":{"name":"The Great War: Western Front™","type":"game","prices":[[1798464380,1304,8695,85,1799085600]]},
 "2119370":{"name":"Marine Hearts","type":"game","prices":[[1798464076,1195,1195,0]]},
 "2139370":{"name":"Court Sort VR","type":"game","prices":[[1798463810,1195,1195,0]]},
@@ -237,6 +237,7 @@
 "5539370":{"name":"Bankside","type":"game","prices":[[1798463730,1919,2399,20,1798999241]]},
 "5589370":{"name":"Gloomy Clues: Fall of Blackport","type":"dlc","prices":[[1798463953,179,299,40,1798740041]]},
 "5599370":{"name":"Tulpa - Supporter Pack","type":"dlc","prices":[[1798464446,1199,1199,0]]},
+"5619370":{"name":"Still Winter","type":"game","prices":[[1798588780,0,0,0]]},
 "5639370":{"name":"INFAZ Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "5659370":{"name":"Fishing Planet: Centaurus Soul Pack","type":"dlc","prices":[[1798463922,11199,11199,0]]},
 "5709370":{"name":"Papa Katsu: Seven Treasures","type":"game","prices":[[1798464163,0,0,0]]},
@@ -244,5 +245,6 @@
 "5859370":{"name":"Server-Admin Simulator - Hyperscale","type":"dlc","prices":[[1798464276,749,749,0]]},
 "5869370":{"name":"Forge & Fealty Demo","type":"demo","prices":[[1798463930,0,0,0]]},
 "5879370":{"name":"MENU MISSION Demo","type":"demo","prices":[[1798464087,0,0,0]]},
-"5889370":{"name":"Arctico Soundtrack","type":"music","prices":[[1798463713,299,299,0]]}
+"5889370":{"name":"Arctico Soundtrack","type":"music","prices":[[1798463713,299,299,0]]},
+"5949370":{"name":"Close the Sky - Early Access Ring Tower","type":"dlc","prices":[[1798588181,0,0,0]]}
 }

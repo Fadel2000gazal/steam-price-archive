@@ -196,6 +196,7 @@
 "3688440":{"name":"KI Lab — Neural Pipeline Simulator","type":"game","prices":[[1798464030,1349,1349,0]]},
 "3698440":{"name":"Half Dead: A Zombie Story Game","type":"game","prices":[[1798463969,1124,1499,25,1799085600]]},
 "3708440":{"name":"Legends of Savvarah: Flowers and Scorpions Soundtrack","type":"music","prices":[[1798464047,525,525,0]]},
+"3728440":{"name":"Chiklet's Human Products Demo","type":"demo","prices":[[1798588170,0,0,0]]},
 "3738440":{"name":"Breakout Season Demo","type":"demo","prices":[[1798463759,0,0,0]]},
 "3748440":{"name":"Boat, Snake & Salvage","type":"game","prices":[[1798463752,795,795,0]]},
 "3758440":{"name":"Maja Island","type":"game","prices":[[1798464073,1719,2149,20,1799085600]]},
@@ -208,7 +209,7 @@
 "3878440":{"name":"Solo Cultivation 独修","type":"game","prices":[[1798464305,1705,2274,25,1799085600]]},
 "3908440":{"name":"Play a game with me","type":"game","prices":[[1798464186,330,1650,80,1799085600]]},
 "3948440":{"name":"MagiClean","type":"game","prices":[[1798464070,752,1195,37,1799085600]]},
-"3968440":{"name":"ALLGO: The Prime Reset Demo","type":"demo","prices":[[1798463700,0,0,0]]},
+"3968440":{"name":"ALLGO: The Prime Reset Demo","type":"demo","prices":[[1798463700,0,0,0],[1798589059,null]]},
 "3978440":{"name":"Maltese's Fluffy Onsen - Bird DLC","type":"dlc","prices":[[1798464073,0,0,0]]},
 "4018440":{"name":"Treasure Drop: Open Sea DLC","type":"dlc","prices":[[1798464440,262,525,50,1799085600]]},
 "4028440":{"name":"Jump Space - Supporter Upgrade","type":"dlc","prices":[[1798464022,2249,2249,0]]},
@@ -247,7 +248,7 @@
 "4968440":{"name":"BAFF D","type":"game","prices":[[1798463728,609,609,0]]},
 "4988440":{"name":"GUGUGAGA: PEEKABOO","type":"game","prices":[[1798463966,0,0,0]]},
 "5018440":{"name":"Goldanniyatech Demo","type":"demo","prices":[[1798463956,0,0,0]]},
-"5038440":{"name":"The Gentleman's Rise","type":"game","prices":[[1798464377,2620,3275,20,1798567205]]},
+"5038440":{"name":"The Gentleman's Rise","type":"game","prices":[[1798464377,2620,3275,20,1798567205],[1798588838,3275,3275,0]]},
 "5058440":{"name":"Matryoshka","type":"game","prices":[[1798464081,646,646,0]]},
 "5088440":{"name":"Rip It! Card Collector","type":"game","prices":[[1798464234,1719,2149,20,1799085600]]},
 "5098440":{"name":"TerraNova Engine","type":"software","prices":[[1798464362,0,0,0]]},
@@ -275,5 +276,6 @@
 "5568440":{"name":"LockLine Demo","type":"demo","prices":[[1798464059,0,0,0]]},
 "5658440":{"name":"Echoes of Heaven Demo","type":"demo","prices":[[1798464538,0,0,0]]},
 "5678440":{"name":"Snowy Day","type":"game","prices":[[1798464302,1799,1799,0]]},
+"5848440":{"name":"Black Box Protocol Demo","type":"demo","prices":[[1798588124,0,0,0]]},
 "5958440":{"name":"琉星之缘 Demo","type":"demo","prices":[[1798464556,0,0,0]]}
 }

@@ -252,10 +252,11 @@
 "5432280":{"name":"Cursor Cult","type":"game","prices":[[1798463820,1239,1549,20,1799085600]]},
 "5442280":{"name":"Hope in the City Soundtrack","type":"music","prices":[[1798463990,1549,1549,0]]},
 "5522280":{"name":"Rise of the Merchants - Official Supporter","type":"dlc","prices":[[1798464234,0,0,0]]},
-"5532280":{"name":"Tree of Savior - Definitely Not Popolion Pack for NA Servers","type":"dlc","prices":[[1798464440,6999,9999,30,1798567240]]},
+"5532280":{"name":"Tree of Savior - Definitely Not Popolion Pack for NA Servers","type":"dlc","prices":[[1798464440,6999,9999,30,1798567240],[1798588911,9999,9999,0]]},
 "5552280":{"name":"Cardsair Demo","type":"demo","prices":[[1798463774,0,0,0]]},
 "5572280":{"name":"Pay Up, Piggy Demo","type":"demo","prices":[[1798464169,0,0,0]]},
 "5602280":{"name":"Songstride","type":"game","prices":[[1798464305,1394,1549,10,1798826435]]},
+"5702280":{"name":"Holmwind","type":"game","prices":[[1798588399,3009,4299,30,1799690430]]},
 "5822280":{"name":"This Is Where I Die Demo","type":"demo","prices":[[1798464407,0,0,0]]},
 "5852280":{"name":"Grid Grief Demo","type":"demo","prices":[[1798463964,0,0,0]]},
 "5862280":{"name":"Melt Antarctica Demo","type":"demo","prices":[[1798464084,0,0,0]]}

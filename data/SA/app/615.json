@@ -271,7 +271,7 @@
 "5076150":{"name":"世外桃源 Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "5096150":{"name":"The Witch's Bakery Digital Cookbook","type":"dlc","prices":[[1798464404,2949,2949,0]]},
 "5116150":{"name":"Brick by Brick","type":"game","prices":[[1798463759,1599,1599,0]]},
-"5136150":{"name":"Died in the Tower Again","type":"game","prices":[[1798463846,149,299,50,1798567200]]},
+"5136150":{"name":"Died in the Tower Again","type":"game","prices":[[1798463846,149,299,50,1798567200],[1798588238,299,299,0]]},
 "5166150":{"name":"Agents! Please?","type":"game","prices":[[1798463696,765,1093,30,1799085600]]},
 "5196150":{"name":"Beyond the Broken Veil","type":"game","prices":[[1798463740,1291,2349,45,1799085600]]},
 "5226150":{"name":"Carrier Battle 4 Guadalcanal - Operation Toenails","type":"dlc","prices":[[1798463774,1199,1199,0]]},
@@ -288,6 +288,7 @@
 "5566150":{"name":"Trainz 2022 DLC - VR C Locomotive - SSR Pack 2","type":"dlc","prices":[[1798464438,2949,2949,0]]},
 "5626150":{"name":"Oddguard Demo","type":"demo","prices":[[1798464143,0,0,0]]},
 "5636150":{"name":"Dart Career Manager","type":"game","prices":[[1798463827,2149,2149,0]]},
+"5656150":{"name":"A Brave New City","type":"game","prices":[[1798588056,3749,3749,0]]},
 "5676150":{"name":"Voxel City Demo","type":"demo","prices":[[1798464472,0,0,0]]},
 "5686150":{"name":"One Flip Ahead","type":"game","prices":[[1798464149,0,0,0]]},
 "5826150":{"name":"Break a Lance Demo","type":"demo","prices":[[1798463759,0,0,0]]}

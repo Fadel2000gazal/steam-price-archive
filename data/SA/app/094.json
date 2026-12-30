@@ -225,7 +225,7 @@
 "5100940":{"name":"Bad Pig House Demo","type":"demo","prices":[[1798463728,0,0,0]]},
 "5150940":{"name":"The Hundredth Gear Demo","type":"demo","prices":[[1798464380,0,0,0]]},
 "5200940":{"name":"Mushroom Nook - Supporter Pack [12 New Watering Can Styles]","type":"dlc","prices":[[1798464111,315,315,0]]},
-"5250940":{"name":"Astrovein","type":"game","prices":[[1798463720,2188,2575,15,1798567208]]},
+"5250940":{"name":"Astrovein","type":"game","prices":[[1798463720,2188,2575,15,1798567208],[1798588097,2575,2575,0]]},
 "5300940":{"name":"The Long Watch Demo","type":"demo","prices":[[1798464389,0,0,0]]},
 "5310940":{"name":"March Out! - Winter Workshop","type":"dlc","prices":[[1798464076,599,599,0]]},
 "5360940":{"name":"A Game About Breaking a Wall Demo","type":"demo","prices":[[1798463683,0,0,0]]},
@@ -235,6 +235,7 @@
 "5530940":{"name":"Powdertron Demo","type":"demo","prices":[[1798464195,0,0,0]]},
 "5610940":{"name":"SkillHouse: Football Circus","type":"game","prices":[[1798464293,0,0,0]]},
 "5640940":{"name":"Couch Pad — Controller as Mouse & Keyboard","type":"software","prices":[[1798463810,0,0,0]]},
+"5780940":{"name":"Creamy Ice Creams Demo","type":"demo","prices":[[1798588199,0,0,0]]},
 "5820940":{"name":"Cartridge Garden - CARDAKURI","type":"dlc","prices":[[1798463774,609,609,0]]},
 "5830940":{"name":"Scrap Runners Demo","type":"demo","prices":[[1798464270,0,0,0]]},
 "5880940":{"name":"Sunfield Hollow Demo","type":"demo","prices":[[1798464339,0,0,0]]}

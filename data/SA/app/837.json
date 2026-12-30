@@ -169,7 +169,7 @@
 "3858370":{"name":"Figure Shop Simulator: Prologue","type":"game","prices":[[1798463917,0,0,0]]},
 "3878370":{"name":"Exit Denied","type":"game","prices":[[1798463893,398,995,60,1799085600]]},
 "3888370":{"name":"Trails in the Sky 1st Chapter - Original Diner Costume Set Vol. 1","type":"dlc","prices":[[1798464432,1395,1395,0]]},
-"3928370":{"name":"Aquaidle","type":"game","prices":[[1798463710,1034,1149,10,1798567213]]},
+"3928370":{"name":"Aquaidle","type":"game","prices":[[1798463710,1034,1149,10,1798567213],[1798588086,1149,1149,0]]},
 "3988370":{"name":"Rise & Pop!","type":"game","prices":[[1798464234,776,995,22,1799085600]]},
 "3998370":{"name":"Coin Idle - Money printer #5","type":"dlc","prices":[[1798463799,525,525,0]]},
 "4008370":{"name":"Territorial Conquest","type":"game","prices":[[1798464362,597,1195,50,1799085600]]},
@@ -245,5 +245,6 @@
 "5668370":{"name":"GtFckd: Planet Survivors Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "5688370":{"name":"Road To Zero Demo","type":"demo","prices":[[1798464234,0,0,0]]},
 "5698370":{"name":"Epokborn: From Stone to the Stars Demo","type":"demo","prices":[[1798463885,0,0,0]]},
+"5808370":{"name":"梦江湖 高清资源包","type":"dlc","prices":[[1798589034,609,609,0]]},
 "5848370":{"name":"Junk Dunk Demo","type":"demo","prices":[[1798464025,0,0,0]]}
 }

@@ -216,7 +216,7 @@
 "4640190":{"name":"PAYDAY 3: Swedish Weapon Pack","type":"dlc","prices":[[1798464169,786,1049,25,1799085600]]},
 "4650190":{"name":"Break Snowman","type":"game","prices":[[1798464567,599,599,0]]},
 "4680190":{"name":"Train Sim World® 7: Pfälzische Ludwigsbahn: Mannheim - Kaiserslautern Route Add-On","type":"dlc","prices":[[1798464435,2174,8699,75,1799085600]]},
-"4740190":{"name":"Tome & Tile","type":"game","prices":[[1798464423,2575,2575,0]]},
+"4740190":{"name":"Tome & Tile","type":"game","prices":[[1798464423,2575,2575,0],[1798588891,1619,1799,10,1799085600]]},
 "4750190":{"name":"White Rooms - Unlimited Stress Relief (Hints & Solutions)","type":"dlc","prices":[[1798464491,636,909,30,1799085600]]},
 "4790190":{"name":"Verdant Requiem Demo","type":"demo","prices":[[1798464467,0,0,0]]},
 "4800190":{"name":"KAON : Fragmented Core Demo","type":"demo","prices":[[1798464027,0,0,0]]},
@@ -258,6 +258,7 @@
 "5670190":{"name":"Hatchback Havoc","type":"game","prices":[[1798463974,1199,1199,0]]},
 "5690190":{"name":"Druidholm","type":"game","prices":[[1798463866,2506,2949,15,1798826450]]},
 "5790190":{"name":"Planetarium","type":"game","prices":[[1798464186,1549,1549,0]]},
+"5800190":{"name":"Spectrum HEX","type":"game","prices":[[1798588763,1719,2149,20,1799172040]]},
 "5830190":{"name":"The Fox Exorcist wanted to be respected. - The Harang Observation Diary","type":"dlc","prices":[[1798464377,335,395,15,1799258402]]},
 "5860190":{"name":"Beyond the Gates: Guildmaster Demo","type":"demo","prices":[[1798463740,0,0,0]]},
 "5890190":{"name":"GREYS Demo","type":"demo","prices":[[1798463964,0,0,0]]}

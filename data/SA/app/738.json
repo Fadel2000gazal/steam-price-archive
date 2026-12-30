@@ -75,7 +75,7 @@
 "1527380":{"name":"引力魔方(Gravity rubik's cube)","type":"game","prices":[[1798464541,0,0,0]]},
 "1537380":{"name":"Lucid Cycle Demo","type":"demo","prices":[[1798464065,0,0,0]]},
 "1547380":{"name":"KINGDOM of the DEAD","type":"game","prices":[[1798464032,1574,6299,75,1799085600]]},
-"1567380":{"name":"Try To Remember","type":"game","prices":[[1798464446,363,909,60,1798567200]]},
+"1567380":{"name":"Try To Remember","type":"game","prices":[[1798464446,363,909,60,1798567200],[1798588914,909,909,0]]},
 "1577380":{"name":"Maze Workout - Lost Urban Exit Game - Trials2","type":"game","prices":[[1798464081,262,525,50,1799085600]]},
 "1587380":{"name":"Little Ghost","type":"game","prices":[[1798464057,2171,2555,15,1799085600]]},
 "1597380":{"name":"Mystery at Morgoth Demo","type":"demo","prices":[[1798464117,0,0,0]]},
@@ -258,5 +258,7 @@
 "5607380":{"name":"魔法少女雪琉璃 Demo","type":"demo","prices":[[1798464567,0,0,0]]},
 "5677380":{"name":"Tidy Up the Grocery Warehouse Demo","type":"demo","prices":[[1798464410,0,0,0]]},
 "5707380":{"name":"Australian Rules Football Manager 2027","type":"game","prices":[[1798463723,7049,9399,25,1799690442]]},
-"5837380":{"name":"Pixel Glitch Demo","type":"demo","prices":[[1798464183,0,0,0]]}
+"5837380":{"name":"Pixel Glitch Demo","type":"demo","prices":[[1798464183,0,0,0]]},
+"5897380":{"name":"Mushroom Trader","type":"game","prices":[[1798588538,0,0,0]]},
+"5927380":{"name":"Cinder Vigil - Lion Tuan","type":"dlc","prices":[[1798588175,609,609,0]]}
 }

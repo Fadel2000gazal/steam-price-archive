@@ -108,7 +108,7 @@
 "1975360":{"name":"DRAINUS","type":"game","prices":[[1798463861,1198,2995,60,1799085600]]},
 "1985360":{"name":"Cute Cats 3","type":"game","prices":[[1798463820,137,275,50,1799085600]]},
 "2015360":{"name":"Linked Worlds","type":"game","prices":[[1798464057,772,2575,70,1799085600]]},
-"2025360":{"name":"『絵話 -kaiwa-』 Soundtrack","type":"music","prices":[[1798464521,1195,1195,0]]},
+"2025360":{"name":"『絵話 -kaiwa-』 Soundtrack","type":"music","prices":[[1798464521,1195,1195,0],[1798589001,717,1195,40,1799085600]]},
 "2055360":{"name":"The Zebra-Man!","type":"game","prices":[[1798464404,2471,3295,25,1799085600]]},
 "2085360":{"name":"Insomnia: Theater in the Head","type":"game","prices":[[1798464011,430,663,35,1799085600]]},
 "2095360":{"name":"Trainz Plus DLC - Pro Train: TGV Duplex","type":"dlc","prices":[[1798464438,819,4095,80,1799085600]]},
@@ -212,7 +212,7 @@
 "4535360":{"name":"The Big Number Demo","type":"demo","prices":[[1798464368,0,0,0]]},
 "4555360":{"name":"Specter","type":"game","prices":[[1798464313,1349,1349,0]]},
 "4585360":{"name":"Starbase Starlight","type":"game","prices":[[1798464322,2060,2575,20,1799085600]]},
-"4605360":{"name":"Shadow Solitaire","type":"game","prices":[[1798464279,2349,2349,0]]},
+"4605360":{"name":"Shadow Solitaire","type":"game","prices":[[1798464279,2349,2349,0],[1798588721,1644,2349,30,1799085600]]},
 "4645360":{"name":"Titanic Escape Simulator™","type":"game","prices":[[1798464423,3021,4649,35,1799085600]]},
 "4655360":{"name":"My Murder","type":"game","prices":[[1798464117,909,909,0]]},
 "4695360":{"name":"Gods of Angling Launch Edition","type":"dlc","prices":[[1798463956,861,1149,25,1799085600]]},
@@ -247,6 +247,7 @@
 "5435360":{"name":"Candy Factory","type":"game","prices":[[1798463769,909,909,0]]},
 "5585360":{"name":"200 OK","type":"game","prices":[[1798463677,909,909,0]]},
 "5635360":{"name":"Digger","type":"game","prices":[[1798463849,1049,1049,0]]},
+"5795360":{"name":"Kynterra","type":"game","prices":[[1798588456,3249,3249,0]]},
 "5845360":{"name":"Warface - Armed and dangerous","type":"dlc","prices":[[1798464478,0,0,0]]},
 "5855360":{"name":"Bug Buster Demo","type":"demo","prices":[[1798463762,0,0,0]]}
 }

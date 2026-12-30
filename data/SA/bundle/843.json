@@ -24,7 +24,7 @@
 "68439":{"name":"Chickenauts + West Escape","type":"bundle","prices":[[1798463784,1282,2870,55,1799085600]]},
 "78431":{"name":"The Greenening x Slimeward","type":"bundle","prices":[[1798464296,1328,1717,23,1799085600]]},
 "78439":{"name":"《Alchemage》X《Border Town》","type":"bundle","prices":[[1798463754,2272,4940,54,1799085600]]},
-"88431":{"name":"Loot Frog + Crystalyn","type":"bundle","prices":[[1798463817,3553,3553,0]]},
+"88431":{"name":"Loot Frog + Crystalyn","type":"bundle","prices":[[1798463817,3553,3553,0],[1798588205,2797,3553,21,1799107500]]},
 "88432":{"name":"Pop! Pachinko & Gacha Capsule Shop Simulator - Akihabara","type":"bundle","prices":[[1798463940,5882,7537,22,1799085600]]},
 "88437":{"name":"Supporter's Edition","type":"bundle","prices":[[1798463732,3406,4588,26,1799085600]]},
 "88438":{"name":"SZKELETAL Support Pack (GAME + OST)","type":"bundle","prices":[[1798464351,2688,2688,0]]},
@@ -37,5 +37,5 @@
 "108436":{"name":"Goblin Smasher & One Million Coins","type":"bundle","prices":[[1798463953,1938,2075,7,1799085600]]},
 "108437":{"name":"developer","type":"bundle","prices":[[1798464022,971,1472,34,1799085600]]},
 "108438":{"name":"VHS & Ocean Mess","type":"bundle","prices":[[1798464371,2979,3319,10,1799085600]]},
-"108439":{"name":"Carrot Planet X Pave the Universe","type":"bundle","prices":[[1798463774,4251,4858,12,1798567238]]}
+"108439":{"name":"Carrot Planet X Pave the Universe","type":"bundle","prices":[[1798463774,4251,4858,12,1798567238],[1798588159,4858,4858,0]]}
 }

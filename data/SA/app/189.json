@@ -196,7 +196,7 @@
 "4041890":{"name":"The Last Elixir","type":"game","prices":[[1798464383,0,0,0]]},
 "4051890":{"name":"ARCFALL Demo","type":"demo","prices":[[1798463713,0,0,0]]},
 "4061890":{"name":"混沌入侵Chaos Invasion","type":"game","prices":[[1798464552,525,525,0]]},
-"4121890":{"name":"Pu-Tong Home","type":"game","prices":[[1798464544,599,599,0]]},
+"4121890":{"name":"Pu-Tong Home","type":"game","prices":[[1798464544,599,599,0],[1798589027,509,599,15,1799085600]]},
 "4131890":{"name":"Rebel Infernal Path","type":"game","prices":[[1798464220,2759,3449,20,1799085600]]},
 "4181890":{"name":"Idle Wizard - Gatherer Pack","type":"dlc","prices":[[1798464003,1461,2249,35,1799085600]]},
 "4201890":{"name":"Estória","type":"game","prices":[[1798463887,1195,1195,0]]},
@@ -246,5 +246,6 @@
 "5681890":{"name":"Lumi Demo","type":"demo","prices":[[1798464067,0,0,0]]},
 "5841890":{"name":"EXPERIMENT","type":"game","prices":[[1798463896,0,0,0]]},
 "5891890":{"name":"Cuberog Demo","type":"demo","prices":[[1798463817,0,0,0]]},
-"5931890":{"name":"Roll the Snowball Demo","type":"demo","prices":[[1798464243,0,0,0]]}
+"5931890":{"name":"Roll the Snowball Demo","type":"demo","prices":[[1798464243,0,0,0]]},
+"5981890":{"name":"HYAKKI: Hundred Candles Demo","type":"demo","prices":[[1798588408,0,0,0]]}
 }

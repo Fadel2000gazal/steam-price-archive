@@ -16,7 +16,7 @@
 "777460":{"name":"Motor Strike: Racing Rampage","type":"game","prices":[[1798464109,3195,3195,0]]},
 "787460":{"name":"Squash Kings VR","type":"game","prices":[[1798464319,2995,2995,0]]},
 "797460":{"name":"TheNightfall - Soundtrack","type":"dlc","prices":[[1798464407,1650,1650,0]]},
-"817460":{"name":"Sea Dogs: Caribbean Tales","type":"game","prices":[[1798464270,1247,2495,50,1799085600]]},
+"817460":{"name":"Sea Dogs: Caribbean Tales","type":"game","prices":[[1798464270,1247,2495,50,1799085600],[1798589059,null]]},
 "827460":{"name":"TETRA's Escape","type":"game","prices":[[1798464362,239,1195,80,1799085600]]},
 "837460":{"name":"Batbarian: Testament of the Primordials","type":"game","prices":[[1798463732,988,3295,70,1799085600]]},
 "847460":{"name":"Trapped","type":"game","prices":[[1798464440,525,525,0]]},
@@ -213,7 +213,7 @@
 "4667460":{"name":"汪里个狼 Wolf in Woof","type":"game","prices":[[1798464550,4499,4499,0]]},
 "4677460":{"name":"Stealth Operative Syn: Virtual Training Demo","type":"demo","prices":[[1798464328,0,0,0]]},
 "4697460":{"name":"The Path of Life","type":"game","prices":[[1798464529,1687,1875,10,1799085600]]},
-"4707460":{"name":"Dimension Defenders","type":"game","prices":[[1798463849,1349,1349,0]]},
+"4707460":{"name":"Dimension Defenders","type":"game","prices":[[1798463849,1349,1349,0],[1798588238,899,1199,25,1799085600]]},
 "4717460":{"name":"Kit’sune","type":"game","prices":[[1798464035,1349,1349,0]]},
 "4757460":{"name":"ThouSandSand","type":"game","prices":[[1798464407,1875,1875,0]]},
 "4777460":{"name":"Link Cameras Demo","type":"demo","prices":[[1798464057,0,0,0]]},
@@ -237,6 +237,7 @@
 "5247460":{"name":"水球啪啦Splash Party","type":"game","prices":[[1798464550,0,0,0]]},
 "5267460":{"name":"Manabit","type":"software","prices":[[1798464076,2789,4649,40,1798912832]]},
 "5277460":{"name":"PoetryDefense","type":"game","prices":[[1798464561,1875,1875,0]]},
+"5287460":{"name":"Minevester Demo","type":"demo","prices":[[1798588516,0,0,0]]},
 "5317460":{"name":"Worm In Winter","type":"game","prices":[[1798464503,157,315,50,1799085600]]},
 "5327460":{"name":"Rhodian Exodus Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5357460":{"name":"Cheat Koi-Koi","type":"game","prices":[[1798463782,2349,2349,0]]},
@@ -256,5 +257,6 @@
 "5677460":{"name":"Meme City Mayhem Gold Edition","type":"dlc","prices":[[1798464084,365,609,40,1798912824]]},
 "5697460":{"name":"ACE – Tennis is Life Demo","type":"demo","prices":[[1798463689,0,0,0]]},
 "5817460":{"name":"Azure Ironwing Demo","type":"demo","prices":[[1798464552,0,0,0]]},
-"5877460":{"name":"Present Company Excepted Demo","type":"demo","prices":[[1798464195,0,0,0]]}
+"5877460":{"name":"Present Company Excepted Demo","type":"demo","prices":[[1798464195,0,0,0]]},
+"6007460":{"name":"底牌 Demo","type":"demo","prices":[[1798589024,0,0,0]]}
 }

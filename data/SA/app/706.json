@@ -258,5 +258,7 @@
 "5767060":{"name":"Moon & Blade","type":"game","prices":[[1798464103,3869,4299,10,1798999200]]},
 "5777060":{"name":"Anomaly Apartment Demo","type":"demo","prices":[[1798463708,0,0,0]]},
 "5797060":{"name":"Fight Every Battle","type":"game","prices":[[1798463917,0,0,0]]},
-"5827060":{"name":"Trench Lord: Eastern Front - Supporter Pack I","type":"dlc","prices":[[1798464440,772,909,15,1798740034]]}
+"5827060":{"name":"Trench Lord: Eastern Front - Supporter Pack I","type":"dlc","prices":[[1798464440,772,909,15,1798740034]]},
+"5907060":{"name":"Melon-Gustard Demo","type":"demo","prices":[[1798588506,0,0,0]]},
+"5937060":{"name":"Frost Survival VR - Royal Court Pack","type":"dlc","prices":[[1798588338,2149,2149,0]]}
 }

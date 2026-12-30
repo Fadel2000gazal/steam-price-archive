@@ -216,7 +216,7 @@
 "4337930":{"name":"Experience & Orb EXP x2 - Akuma Rise","type":"dlc","prices":[[1798463896,1395,1395,0]]},
 "4347930":{"name":"Wingsuit: Romsdalen Demo","type":"demo","prices":[[1798464496,0,0,0]]},
 "4427930":{"name":"Cyberphobia: Prologue - Expansion Pass 16","type":"dlc","prices":[[1798463822,48999,48999,0]]},
-"4447930":{"name":"The Elevator Protocol Demo","type":"demo","prices":[[1798464374,0,0,0]]},
+"4447930":{"name":"The Elevator Protocol Demo","type":"demo","prices":[[1798464374,0,0,0],[1798589059,null]]},
 "4497930":{"name":"[Revival] Alluring Mandarin Dress - Momiji","type":"dlc","prices":[[1798463683,525,525,0]]},
 "4527930":{"name":"Idle Deepcore","type":"game","prices":[[1798464001,1312,1875,30,1799085600]]},
 "4547930":{"name":"Integrity Demo","type":"demo","prices":[[1798464011,0,0,0]]},

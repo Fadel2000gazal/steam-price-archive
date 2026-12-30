@@ -243,5 +243,6 @@
 "5550900":{"name":"The Perfect Race","type":"game","prices":[[1798464392,0,0,0]]},
 "5580900":{"name":"AfterRealm: Memories Demo","type":"demo","prices":[[1798463693,0,0,0]]},
 "5620900":{"name":"Early Quest - La Forgia","type":"dlc","prices":[[1798463872,609,609,0]]},
-"5630900":{"name":"LumaFrameVR","type":"software","prices":[[1798464067,179,299,40,1798480846],[1798497467,299,299,0]]}
+"5630900":{"name":"LumaFrameVR","type":"software","prices":[[1798464067,179,299,40,1798480846],[1798497467,299,299,0]]},
+"5670900":{"name":"Fantasy Grounds - Pathfinder 2 RPG - Vaultlines Adventure Path","type":"dlc","prices":[[1798588302,14499,14499,0]]}
 }

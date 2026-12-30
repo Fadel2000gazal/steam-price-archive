@@ -239,5 +239,7 @@
 "5616260":{"name":"Afterground: The Children","type":"game","prices":[[1798463693,2359,2949,20,1798653637]]},
 "5646260":{"name":"Tiny Winterville","type":"game","prices":[[1798464420,1239,1549,20,1799258401]]},
 "5676260":{"name":"Plushy Store Tidy Up - Chocolate Festival Store","type":"dlc","prices":[[1798464189,609,609,0]]},
-"5766260":{"name":"Even Clocks Lie Demo","type":"demo","prices":[[1798463890,0,0,0]]}
+"5766260":{"name":"Even Clocks Lie Demo","type":"demo","prices":[[1798463890,0,0,0]]},
+"5816260":{"name":"Fantasy Grounds - Planar Legacy (5E)","type":"dlc","prices":[[1798588305,1549,1549,0]]},
+"5926260":{"name":"Woody Wanders Demo","type":"demo","prices":[[1798588975,0,0,0]]}
 }

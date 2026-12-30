@@ -189,7 +189,7 @@
 "3956210":{"name":"FINAL FANTASY BRAVE EXVIUS Original Soundtrack","type":"music","prices":[[1798463917,3102,3447,10,1799085600]]},
 "3986210":{"name":"かみひより ～食騙り編～","type":"game","prices":[[1798464521,1494,1494,0]]},
 "3996210":{"name":"Chef Sin","type":"game","prices":[[1798464532,159,275,42,1799085600]]},
-"4006210":{"name":"Dream So Long","type":"game","prices":[[1798463861,959,1199,20,1799008937]]},
+"4006210":{"name":"Dream So Long","type":"game","prices":[[1798463861,959,1199,20,1799008937],[1798588253,839,1199,30,1799008937]]},
 "4016210":{"name":"Pairvo","type":"game","prices":[[1798464160,0,0,0]]},
 "4036210":{"name":"Catgirl Rage: Claws of Fury Demo","type":"demo","prices":[[1798463777,0,0,0]]},
 "4066210":{"name":"Skyborne Chronicles Demo","type":"demo","prices":[[1798464293,0,0,0]]},
@@ -261,5 +261,6 @@
 "5716210":{"name":"RubbleFront","type":"game","prices":[[1798464256,1549,1549,0]]},
 "5766210":{"name":"Tour - Chess Puzzles Demo","type":"demo","prices":[[1798464429,0,0,0]]},
 "5796210":{"name":"Cooltopia Survivors Demo","type":"demo","prices":[[1798463805,0,0,0]]},
-"5906210":{"name":"Gromopoli 2","type":"game","prices":[[1798497348,0,0,0]]}
+"5906210":{"name":"Gromopoli 2","type":"game","prices":[[1798497348,0,0,0]]},
+"5916210":{"name":"Fantasy Grounds - Pathfinder RPG - Council of Thieves Adventure Path (3 of 6) - What Lies in Dust","type":"dlc","prices":[[1798588302,5299,5299,0]]}
 }

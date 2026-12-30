@@ -32,7 +32,7 @@
 "776290":{"name":"Kamikazo VR","type":"game","prices":[[1798464027,995,995,0]]},
 "786290":{"name":"Undercover Agent","type":"game","prices":[[1798464455,717,1195,40,1799085600]]},
 "796290":{"name":"World of Tennis: Roaring ’20s","type":"game","prices":[[1798464503,0,0,0]]},
-"836290":{"name":"Achievement Lurker: Ballad of the Shimapan Warrior - King of Panties","type":"game","prices":[[1798463691,525,525,0]]},
+"836290":{"name":"Achievement Lurker: Ballad of the Shimapan Warrior - King of Panties","type":"game","prices":[[1798463691,525,525,0],[1798588064,315,525,40,1799085600]]},
 "846290":{"name":"Wheelchair Simulator VR Demo","type":"demo","prices":[[1798464488,0,0,0]]},
 "876290":{"name":"Let's Split Up (A Visual Novel)","type":"game","prices":[[1798464050,525,525,0]]},
 "886290":{"name":"Starfield Wars - 沙罗曼蛇 3D","type":"game","prices":[[1798464325,597,1195,50,1799085600]]},
@@ -251,5 +251,6 @@
 "5616290":{"name":"BotForge Demo","type":"demo","prices":[[1798463754,0,0,0]]},
 "5636290":{"name":"Task Overload Demo","type":"demo","prices":[[1798464357,0,0,0]]},
 "5736290":{"name":"Starfall Mesa: Cozy Focus, Chill & Campfire","type":"game","prices":[[1798464325,1529,1799,15,1798826439]]},
-"5776290":{"name":"ヒット&ブロー -ロジックパズル- 体験版","type":"demo","prices":[[1798464524,0,0,0]]}
+"5776290":{"name":"ヒット&ブロー -ロジックパズル- 体験版","type":"demo","prices":[[1798464524,0,0,0]]},
+"5796290":{"name":"Handle With Karma","type":"game","prices":[[1798588377,1109,1109,0]]}
 }

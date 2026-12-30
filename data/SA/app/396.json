@@ -58,7 +58,7 @@
 "1163960":{"name":"Paranormal Files: Hook Man's Legend Collector's Edition","type":"game","prices":[[1798464163,1433,4095,65,1799085600]]},
 "1183960":{"name":"Fantasy Grounds - Battle Runes 1 Spell Effect Tokens (Token Pack)","type":"dlc","prices":[[1798463901,2495,2495,0]]},
 "1203960":{"name":"Other Realms: Dwarves & more Dwarves","type":"game","prices":[[1798464155,1349,1349,0]]},
-"1223960":{"name":"Dark Devotion Soundtrack","type":"music","prices":[[1798463825,210,525,60,1798567200]]},
+"1223960":{"name":"Dark Devotion Soundtrack","type":"music","prices":[[1798463825,210,525,60,1798567200],[1798588213,525,525,0]]},
 "1233960":{"name":"Wayhaven Chronicles: Book Two Demo","type":"demo","prices":[[1798464484,0,0,0]]},
 "1243960":{"name":"Unspottable","type":"game","prices":[[1798464458,1012,2249,55,1799085600]]},
 "1273960":{"name":"Rainbows, toilets & unicorns - Influencerama","type":"dlc","prices":[[1798464215,262,525,50,1799085600]]},
@@ -232,7 +232,7 @@
 "4603960":{"name":"Banana Blood","type":"game","prices":[[1798463730,499,909,45,1799085600]]},
 "4633960":{"name":"OOZEBORNE","type":"game","prices":[[1798464152,404,1349,70,1799085600]]},
 "4643960":{"name":"Scriver Demo","type":"demo","prices":[[1798464270,0,0,0]]},
-"4673960":{"name":"Grim Dice","type":"game","prices":[[1798463964,2159,2399,10,1798567249]]},
+"4673960":{"name":"Grim Dice","type":"game","prices":[[1798463964,2159,2399,10,1798567249],[1798588368,2399,2399,0]]},
 "4683960":{"name":"Lost Soul Demo","type":"demo","prices":[[1798464065,0,0,0]]},
 "4693960":{"name":"Hunting Simulator 3 - Classic American Hunter Pack","type":"dlc","prices":[[1798463995,1214,1349,10,1799085600]]},
 "4703960":{"name":"Bravest! Side Story: KURIMOTO QUEST Demo","type":"demo","prices":[[1798463757,0,0,0]]},
@@ -271,5 +271,6 @@
 "5453960":{"name":"Echoes","type":"game","prices":[[1798463874,727,909,20,1799085600]]},
 "5573960":{"name":"TROLLHEIM: GNOMES Demo","type":"demo","prices":[[1798464444,0,0,0]]},
 "5843960":{"name":"arcnet","type":"game","prices":[[1798463713,0,0,0]]},
-"5883960":{"name":"Up For Treasure Demo","type":"demo","prices":[[1798464458,0,0,0]]}
+"5883960":{"name":"Up For Treasure Demo","type":"demo","prices":[[1798464458,0,0,0]]},
+"5933960":{"name":"Icepick Brigade Demo","type":"demo","prices":[[1798588412,0,0,0]]}
 }

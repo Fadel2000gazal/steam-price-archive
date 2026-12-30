@@ -90,7 +90,7 @@
 "2121940":{"name":"Knuckle Sandwich Demo","type":"demo","prices":[[1798464035,0,0,0]]},
 "2181940":{"name":"CivIdle","type":"game","prices":[[1798463789,0,0,0]]},
 "2201940":{"name":"Ship Graveyard Simulator 2","type":"game","prices":[[1798464285,2033,7178,72,1799085600]]},
-"2241940":{"name":"MMDEngine","type":"software","prices":[[1798464098,0,0,0]]},
+"2241940":{"name":"MMDEngine","type":"software","prices":[[1798464098,0,0,0],[1798589059,null]]},
 "2261940":{"name":"Dungeon Merchant","type":"game","prices":[[1798463869,1195,1195,0]]},
 "2271940":{"name":"Hug Survivor","type":"game","prices":[[1798464524,1868,2875,35,1799085600]]},
 "2281940":{"name":"The Mobius Machine","type":"game","prices":[[1798464389,2047,4095,50,1799085600]]},
@@ -263,5 +263,5 @@
 "5661940":{"name":"Type to Survive Demo","type":"demo","prices":[[1798464449,0,0,0]]},
 "5691940":{"name":"若诅咒以爱之名 - 支持者包","type":"dlc","prices":[[1798464558,609,609,0]]},
 "5701940":{"name":"Dont Stop Walking Demo","type":"demo","prices":[[1798463856,0,0,0]]},
-"5801940":{"name":"挂机三国志 Demo","type":"demo","prices":[[1798464544,0,0,0]]}
+"5801940":{"name":"挂机三国志 Demo","type":"demo","prices":[[1798464544,0,0,0],[1798589059,null]]}
 }

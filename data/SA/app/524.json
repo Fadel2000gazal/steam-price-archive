@@ -271,5 +271,6 @@
 "5825240":{"name":"Cambell's Oddity Box - Teebo Town","type":"dlc","prices":[[1798463769,0,0,0]]},
 "5855240":{"name":"Train Trek - Elemental Throwers Turret Pack","type":"dlc","prices":[[1798464435,1199,1199,0]]},
 "5865240":{"name":"Night of the Yokai Demo","type":"demo","prices":[[1798464129,0,0,0]]},
-"5885240":{"name":"Fighter's Quest Demo","type":"demo","prices":[[1798463917,0,0,0]]}
+"5885240":{"name":"Fighter's Quest Demo","type":"demo","prices":[[1798463917,0,0,0]]},
+"5895240":{"name":"The Long Drive GrassLand Demo","type":"demo","prices":[[1798588849,0,0,0]]}
 }

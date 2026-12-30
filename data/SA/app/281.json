@@ -229,6 +229,7 @@
 "5132810":{"name":"Sector Zero: Freedom","type":"game","prices":[[1798464273,1149,1149,0]]},
 "5142810":{"name":"Drawaoke: Sing, Scribble, Showdown!","type":"game","prices":[[1798463861,1011,1349,25,1799085600]]},
 "5162810":{"name":"Worm Capitalist Demo","type":"demo","prices":[[1798464503,0,0,0]]},
+"5192810":{"name":"Swervle","type":"game","prices":[[1798588799,1359,1599,15,1799776812]]},
 "5212810":{"name":"心镇图书馆 HeartLib Demo","type":"demo","prices":[[1798464541,0,0,0]]},
 "5242810":{"name":"Pixel Airport Tycoon 3D Demo","type":"demo","prices":[[1798464180,0,0,0]]},
 "5252810":{"name":"Pinion Demo","type":"demo","prices":[[1798464180,0,0,0]]},
@@ -245,7 +246,9 @@
 "5492810":{"name":"Smart Three Kingdoms : Rewrite History","type":"game","prices":[[1798464299,3499,3499,0]]},
 "5522810":{"name":"Mercenary Charter Demo","type":"demo","prices":[[1798464087,0,0,0]]},
 "5582810":{"name":"Delved Too Deep Demo","type":"demo","prices":[[1798463838,0,0,0]]},
+"5592810":{"name":"Greed, the dice game - Space Theme Pack","type":"dlc","prices":[[1798588368,299,299,0]]},
 "5642810":{"name":"Shark Dentist Demo","type":"demo","prices":[[1798464282,0,0,0]]},
+"5662810":{"name":"Sloth Sledding Extreme","type":"game","prices":[[1798588744,3579,3579,0]]},
 "5762810":{"name":"火力不足恐惧症 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5862810":{"name":"Glitchhunter Demo","type":"demo","prices":[[1798463951,0,0,0]]}
 }

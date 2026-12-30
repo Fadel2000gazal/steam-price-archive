@@ -218,7 +218,7 @@
 "4658790":{"name":"F.L.E.E.C.E Demo","type":"demo","prices":[[1798463896,0,0,0]]},
 "4708790":{"name":"Emoji Guess Party Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "4748790":{"name":"Love is a Demon Demo","type":"demo","prices":[[1798464065,0,0,0]]},
-"4778790":{"name":"KADYX","type":"software","prices":[[1798464025,1349,1349,0]]},
+"4778790":{"name":"KADYX","type":"software","prices":[[1798464025,1349,1349,0],[1798588441,472,1349,65,1799085600]]},
 "4788790":{"name":"DODGE-AND-RUN! Demo","type":"demo","prices":[[1798463853,0,0,0]]},
 "4798790":{"name":"李商隐：青袍玉珂传 Demo","type":"demo","prices":[[1798464550,0,0,0]]},
 "4808790":{"name":"Singularity Inc","type":"game","prices":[[1798464290,976,1149,15,1799085600]]},
@@ -238,6 +238,7 @@
 "5098790":{"name":"RPG Maker MZ - Musical Instruments And Band Performances Resource Pack","type":"dlc","prices":[[1798464252,3374,3749,10,1799085600]]},
 "5118790":{"name":"Alternatis - William the Conqueror - Demo","type":"demo","prices":[[1798463700,0,0,0]]},
 "5198790":{"name":"Fate Candle: Three Kingdoms - Chronicle Restored Demo","type":"demo","prices":[[1798463914,0,0,0]]},
+"5218790":{"name":"任意杂货铺","type":"game","prices":[[1798589010,2359,2949,20,1799776807]]},
 "5238790":{"name":"Everlasting Curse","type":"game","prices":[[1798463890,1549,1549,0]]},
 "5248790":{"name":"Kill the Thing Demo","type":"demo","prices":[[1798464030,0,0,0]]},
 "5288790":{"name":"Instant Auction","type":"game","prices":[[1798464011,2399,2399,0]]},
@@ -254,8 +255,9 @@
 "5538790":{"name":"War Master: World Conquest","type":"game","prices":[[1798464478,2211,2949,25,1799085600]]},
 "5588790":{"name":"Where Giants Fall Demo","type":"demo","prices":[[1798464491,0,0,0]]},
 "5608790":{"name":"Saucer Rumble Showdown Demo","type":"demo","prices":[[1798464267,0,0,0]]},
-"5678790":{"name":"Open Or Not","type":"game","prices":[[1798464152,1316,1549,15,1798567228]]},
+"5678790":{"name":"Open Or Not","type":"game","prices":[[1798464152,1316,1549,15,1798567228],[1798588579,1549,1549,0]]},
 "5788790":{"name":"Dig Me Out","type":"game","prices":[[1798463849,1349,1799,25,1799431228]]},
+"5858790":{"name":"Police Doctrine Demo","type":"demo","prices":[[1798588620,0,0,0]]},
 "5868790":{"name":"Waffle Truck Simulator Demo","type":"demo","prices":[[1798464475,0,0,0]]},
 "5898790":{"name":"Paleosaic Demo","type":"demo","prices":[[1798464160,0,0,0]]}
 }
