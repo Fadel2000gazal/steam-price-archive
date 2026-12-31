@@ -100,7 +100,7 @@
 "1691170":{"name":"Virus ON","type":"game","prices":[[1798464469,195,1149,83,1799085600]]},
 "1701170":{"name":"TurBot Soundtrack","type":"music","prices":[[1798464446,1595,1595,0]]},
 "1721170":{"name":"What Lies in the Multiverse","type":"game","prices":[[1798464488,494,3295,85,1799085600]]},
-"1731170":{"name":"Space Defender: Frontier Squadron","type":"game","prices":[[1798464310,2429,4049,40,1799085600]]},
+"1731170":{"name":"Space Defender: Frontier Squadron","type":"game","prices":[[1798464310,2429,4049,40,1799085600],[1798675171,2091,4719,56,1799085600]]},
 "1761170":{"name":"Alien Dawn Demo","type":"demo","prices":[[1798463698,0,0,0]]},
 "1781170":{"name":"The Flow Experience","type":"game","prices":[[1798464377,0,0,0]]},
 "1791170":{"name":"RPG Maker MZ - Cursed Kingdoms Music Pack","type":"dlc","prices":[[1798464252,1318,3295,60,1799085600]]},
@@ -274,5 +274,6 @@
 "5641170":{"name":"Idle Isle","type":"game","prices":[[1798464001,727,909,20,1798567244],[1798588414,909,909,0]]},
 "5671170":{"name":"Buggos 2 - Return of the Buggos!","type":"dlc","prices":[[1798463762,2399,2399,0]]},
 "5731170":{"name":"Hi Sudoku：经典数独 Demo","type":"demo","prices":[[1798463985,0,0,0]]},
-"5901170":{"name":"Cylinder Shuffle Demo","type":"demo","prices":[[1798463822,0,0,0]]}
+"5901170":{"name":"Cylinder Shuffle Demo","type":"demo","prices":[[1798463822,0,0,0]]},
+"5991170":{"name":"Stormtide Skies Demo","type":"demo","prices":[[1798675192,0,0,0]]}
 }

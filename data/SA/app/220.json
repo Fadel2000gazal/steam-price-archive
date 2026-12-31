@@ -279,10 +279,11 @@
 "5502200":{"name":"Femme Fatality Soundtrack","type":"music","prices":[[1798463914,1199,1199,0]]},
 "5582200":{"name":"Hollow Sun","type":"game","prices":[[1798463987,4299,4299,0]]},
 "5622200":{"name":"Sorting Waifu Figures!","type":"game","prices":[[1798464308,1439,1799,20,1798740050]]},
-"5642200":{"name":"Odd Rune Out","type":"game","prices":[[1798464143,1079,1199,10,1798653648]]},
+"5642200":{"name":"Odd Rune Out","type":"game","prices":[[1798464143,1079,1199,10,1798653648],[1798674989,1199,1199,0]]},
 "5702200":{"name":"Paunchy Pets TD Demo","type":"demo","prices":[[1798464166,0,0,0]]},
 "5732200":{"name":"Cube City Demo","type":"demo","prices":[[1798463817,0,0,0]]},
 "5772200":{"name":"ClockRoom Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5812200":{"name":"Shelves In Scifi Demo","type":"demo","prices":[[1798464282,0,0,0]]},
-"5822200":{"name":"Viral Creator Tycoon Demo","type":"demo","prices":[[1798464469,0,0,0]]}
+"5822200":{"name":"Viral Creator Tycoon Demo","type":"demo","prices":[[1798464469,0,0,0]]},
+"5962200":{"name":"LingoCrew - AMD ROCm Acceleration Pack","type":"dlc","prices":[[1798674896,0,0,0]]}
 }

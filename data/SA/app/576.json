@@ -194,7 +194,7 @@
 "4275760":{"name":"Grand Valor Demo","type":"demo","prices":[[1798463958,0,0,0]]},
 "4305760":{"name":"ShootOut Demo","type":"demo","prices":[[1798464285,0,0,0]]},
 "4315760":{"name":"The Portal Pirate Demo","type":"demo","prices":[[1798464044,0,0,0]]},
-"4325760":{"name":"Night on Bald Mountain","type":"game","prices":[[1798464129,609,609,0]]},
+"4325760":{"name":"Night on Bald Mountain","type":"game","prices":[[1798464129,609,609,0],[1798674977,207,609,66,1799226000]]},
 "4395760":{"name":"Relm","type":"game","prices":[[1798464226,0,0,0]]},
 "4405760":{"name":"Wish Demo","type":"demo","prices":[[1798464544,0,0,0]]},
 "4415760":{"name":"太平天国之翼王石达开","type":"dlc","prices":[[1798464538,636,795,20,1799085600]]},
@@ -244,6 +244,6 @@
 "5595760":{"name":"Crown & Courtiers Demo","type":"demo","prices":[[1798463815,0,0,0]]},
 "5655760":{"name":"Gustav Mlha: Záhada Krkonoš Demo","type":"demo","prices":[[1798463969,0,0,0]]},
 "5675760":{"name":"Every Animal in Its Place: A Miniature Zoo Demo","type":"demo","prices":[[1798463890,0,0,0]]},
-"5715760":{"name":"LittleJelly","type":"game","prices":[[1798464057,989,1099,10,1798653609]]},
+"5715760":{"name":"LittleJelly","type":"game","prices":[[1798464057,989,1099,10,1798653609],[1798674899,1099,1099,0]]},
 "5835760":{"name":"超控行者 Soundtrack","type":"music","prices":[[1798464561,1549,1549,0]]}
 }

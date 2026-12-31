@@ -247,7 +247,7 @@
 "4856230":{"name":"Solo Chudding","type":"game","prices":[[1798464305,809,1349,40,1798740050]]},
 "4866230":{"name":"JokerJack","type":"game","prices":[[1798464022,1599,1599,0]]},
 "4876230":{"name":"Dotty Bead: Mysteries of Ancient Egypt","type":"dlc","prices":[[1798463859,245,315,22,1799085600]]},
-"4896230":{"name":"Petri Panic","type":"game","prices":[[1798464172,599,599,0]]},
+"4896230":{"name":"Petri Panic","type":"game","prices":[[1798464172,599,599,0],[1798675022,389,599,35,1799085600]]},
 "4906230":{"name":"DOA6LR NiCO Scientist on Holiday: The Wavelengths of Cat Tails","type":"dlc","prices":[[1798463853,2500,2500,0]]},
 "4966230":{"name":"Pulse of Y","type":"game","prices":[[1798464204,257,2575,90,1799085600]]},
 "4976230":{"name":"IncrementalMagic Demo","type":"demo","prices":[[1798464006,0,0,0]]},
@@ -280,6 +280,7 @@
 "5576230":{"name":"Skeletal Heroes: Attack of the Slimes","type":"game","prices":[[1798464293,2949,2949,0]]},
 "5586230":{"name":"Death Draft Demo","type":"demo","prices":[[1798463832,0,0,0]]},
 "5656230":{"name":"Monsters Eat Spores Demo","type":"demo","prices":[[1798464103,0,0,0]]},
+"5676230":{"name":"Ore Ascension","type":"game","prices":[[1798675001,1084,1549,30,1799776829]]},
 "5856230":{"name":"Final Nope Demo","type":"demo","prices":[[1798463917,0,0,0]]},
 "5896230":{"name":"C’mon, One More — Inside the Painting Demo","type":"demo","prices":[[1798463822,0,0,0]]}
 }

@@ -148,7 +148,7 @@
 "2674200":{"name":"Mills of Morris","type":"game","prices":[[1798464092,795,795,0]]},
 "2684200":{"name":"Splat Arena","type":"game","prices":[[1798464319,183,525,65,1799085600]]},
 "2764200":{"name":"Chronicles Of Crystal: Turn-Basde Epoch","type":"game","prices":[[1798464550,1395,1395,0]]},
-"2774200":{"name":"Spiritoké Demo","type":"demo","prices":[[1798464316,0,0,0]]},
+"2774200":{"name":"Spiritoké Demo","type":"demo","prices":[[1798464316,0,0,0],[1798675482,null]]},
 "2824200":{"name":"Five Hundred","type":"game","prices":[[1798463922,318,795,60,1799085600]]},
 "2844200":{"name":"RPG Maker MZ - KR Luxury Hotel and Casino Tileset","type":"dlc","prices":[[1798464252,1435,2050,30,1799085600]]},
 "2864200":{"name":"Super Math Saga","type":"game","prices":[[1798464342,1850,1850,0]]},
@@ -268,7 +268,7 @@
 "5234200":{"name":"4 SCREENS, 1 SHOT Demo","type":"demo","prices":[[1798463681,0,0,0]]},
 "5244200":{"name":"KIRR","type":"game","prices":[[1798464032,818,909,10,1799085600]]},
 "5254200":{"name":"Immerse Gamepack FINAL FANTASY™ XIV Online Edition Demo","type":"demo","prices":[[1798464003,0,0,0]]},
-"5284200":{"name":"Revenant Reclamation","type":"game","prices":[[1798464229,909,909,0]]},
+"5284200":{"name":"The Ballad of Sour Louy","type":"game","prices":[[1798464229,909,909,0]]},
 "5294200":{"name":"The Usual Table: Texas Hold’em","type":"game","prices":[[1798464401,479,599,20,1799085600]]},
 "5314200":{"name":"Real Puzzles - Fairy Tale Houses","type":"dlc","prices":[[1798464521,976,1149,15,1799085600]]},
 "5324200":{"name":"Run, Jesus, Run! - Creator Live Icon Pack","type":"dlc","prices":[[1798464258,315,315,0]]},
@@ -286,5 +286,6 @@
 "5714200":{"name":"Girlfriend Simulator Demo","type":"demo","prices":[[1798463951,0,0,0]]},
 "5734200":{"name":"WORK OR DIE Demo","type":"demo","prices":[[1798464500,0,0,0]]},
 "5764200":{"name":"HushFall Demo","type":"demo","prices":[[1798463995,0,0,0]]},
-"5794200":{"name":"Horde Rider","type":"game","prices":[[1798463990,1259,1799,30,1799085648]]}
+"5794200":{"name":"Horde Rider","type":"game","prices":[[1798463990,1259,1799,30,1799085648]]},
+"5914200":{"name":"Fix the Bugs Demo","type":"demo","prices":[[1798674750,0,0,0]]}
 }

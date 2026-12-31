@@ -217,6 +217,7 @@
 "4465130":{"name":"MARVEL SNAP - Steam Special: Entry Pack","type":"dlc","prices":[[1798464078,2099,2099,0]]},
 "4475130":{"name":"Jolly Junction: Risky Rebellion","type":"game","prices":[[1798464022,397,795,50,1799085600]]},
 "4495130":{"name":"Gust Mashup Costume Set","type":"dlc","prices":[[1798463969,5395,5395,0]]},
+"4555130":{"name":"Fireworks Designer","type":"game","prices":[[1798674750,0,0,0]]},
 "4595130":{"name":"Type To Kill: Full-Motion Vengeance Soundtrack","type":"music","prices":[[1798464449,1079,1349,20,1799085600]]},
 "4625130":{"name":"Rainbow Tower Defense Demo","type":"demo","prices":[[1798464215,0,0,0]]},
 "4635130":{"name":"Caeldovar Online","type":"game","prices":[[1798463767,0,0,0]]},
@@ -259,5 +260,6 @@
 "5665130":{"name":"Pickaxe to Oblivion Demo","type":"demo","prices":[[1798464175,0,0,0]]},
 "5775130":{"name":"Rare Roots","type":"game","prices":[[1798588651,929,1549,40,1799172006]]},
 "5805130":{"name":"Mamono Musubi","type":"game","prices":[[1798464073,0,0,0]]},
-"5885130":{"name":"Neon Fracture: Shattered Nexus Demo","type":"demo","prices":[[1798464127,0,0,0]]}
+"5885130":{"name":"Neon Fracture: Shattered Nexus Demo","type":"demo","prices":[[1798464127,0,0,0]]},
+"5895130":{"name":"DFC : Desktop Football Club - Storage Expansion","type":"dlc","prices":[[1798674668,1199,1199,0]]}
 }

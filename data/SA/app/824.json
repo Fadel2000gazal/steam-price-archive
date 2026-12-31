@@ -133,7 +133,7 @@
 "2438240":{"name":"Demonic Episode","type":"game","prices":[[1798463840,1872,2675,30,1799085600]]},
 "2468240":{"name":"Friendly Facade Demo","type":"demo","prices":[[1798463935,0,0,0]]},
 "2488240":{"name":"Light City District","type":"game","prices":[[1798464054,1165,1165,0]]},
-"2498240":{"name":"Boosteroids","type":"game","prices":[[1798463754,772,909,15,1798653622]]},
+"2498240":{"name":"Boosteroids","type":"game","prices":[[1798463754,772,909,15,1798653622],[1798674572,909,909,0]]},
 "2508240":{"name":"Gnome Enchanted Jigsaw Puzzles - Expansion Pack 1","type":"dlc","prices":[[1798463953,157,315,50,1799085600]]},
 "2518240":{"name":"Thief Simulator - Shopping Center DLC","type":"dlc","prices":[[1798464407,495,1650,70,1799085600]]},
 "2558240":{"name":"Warlock The Bounty Hunter","type":"game","prices":[[1798464481,0,0,0]]},
@@ -264,5 +264,6 @@
 "5678240":{"name":"KILOZOMBIE Demo","type":"demo","prices":[[1798464032,0,0,0]]},
 "5768240":{"name":"Sawedoffmysteries for Kids: Paws in the Snow","type":"game","prices":[[1798497692,545,909,40,1799085618]]},
 "5808240":{"name":"Kaotico","type":"game","prices":[[1798464027,0,0,0]]},
+"5828240":{"name":"Those damn HEROES!","type":"game","prices":[[1798675277,2359,2949,20,1799258434]]},
 "5908240":{"name":"Eau de Tycoon Demo","type":"demo","prices":[[1798463874,0,0,0]]}
 }

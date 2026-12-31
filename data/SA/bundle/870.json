@@ -26,7 +26,7 @@
 "58707":{"name":"American Truck Simulator Ultimate Edition","type":"bundle","prices":[[1798463703,15701,33048,52,1799085600]]},
 "58709":{"name":"RODENTS","type":"bundle","prices":[[1798463728,1406,3117,55,1799085600]]},
 "68700":{"name":"Rogue Point + Hell Let Loose","type":"bundle","prices":[[1798463980,4031,18989,79,1799085600]]},
-"68703":{"name":"Tin Lord + Soundtrack","type":"bundle","prices":[[1798464420,1656,1656,0]]},
+"68703":{"name":"Tin Lord + Soundtrack","type":"bundle","prices":[[1798464420,1656,1656,0],[1798675294,827,1656,50,1799085600]]},
 "68704":{"name":"Kritter: Defend Together & Swarm Grinder","type":"bundle","prices":[[1798464038,1508,3441,56,1799085600]]},
 "68705":{"name":"Konfronto and Evolve Lab","type":"bundle","prices":[[1798463893,4447,5930,25,1799085600]]},
 "68707":{"name":"Woofy & Backrooms: Hide Together","type":"bundle","prices":[[1798463728,620,2072,70,1799085600]]},
@@ -48,10 +48,11 @@
 "98707":{"name":"WheelMates x POPUCOM","type":"bundle","prices":[[1798464192,5769,8184,30,1799085600]]},
 "98708":{"name":"Brick by Brick × FAKE ME","type":"bundle","prices":[[1798463759,2061,3373,39,1799085600]]},
 "98709":{"name":"Fantasy Aquarium & Tiny Birdtopia","type":"bundle","prices":[[1798463742,1446,3599,60,1799085600]]},
+"108700":{"name":"Idle Deepcore x Desert Cleaner","type":"bundle","prices":[[1798674663,2530,3036,17,1799085600]]},
 "108701":{"name":"Shelf-Made Tycoon + Please Remain Calm","type":"bundle","prices":[[1798464186,4395,6928,37,1799085600]]},
 "108702":{"name":"Handymen Together and Offroad Mechanic Simulator","type":"bundle","prices":[[1798463972,2259,6002,62,1798480840],[1798497357,2722,6002,55,1799085600]]},
 "108704":{"name":"Wardrum X Prelude Dark Pain","type":"bundle","prices":[[1798464195,5686,8863,36,1799085600]]},
-"108705":{"name":"Khoffee Beans Pack","type":"bundle","prices":[[1798464365,1504,2006,25,1798653632]]},
-"108706":{"name":"LARVIS + Soundtrack","type":"bundle","prices":[[1798464040,1455,1773,18,1799085600]]},
+"108705":{"name":"Khoffee Beans Pack","type":"bundle","prices":[[1798464365,1504,2006,25,1798653632],[1798675232,1824,2006,9,1798826402]]},
+"108706":{"name":"LARVIS + Soundtrack","type":"bundle","prices":[[1798464040,1455,1773,18,1799085600],[1798674885,1330,1773,25,1799085600]]},
 "108709":{"name":"HorriDrill","type":"bundle","prices":[[1798463789,3826,4409,13,1799085600]]}
 }

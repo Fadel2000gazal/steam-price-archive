@@ -208,7 +208,7 @@
 "5009420":{"name":"古咒迷途2渊海 lost curse 2 abyssal Demo","type":"demo","prices":[[1798464532,0,0,0]]},
 "5049420":{"name":"Escape Matrix","type":"game","prices":[[1798463887,1349,1349,0]]},
 "5089420":{"name":"Painted Legend: Knights of Ink & Paper Demo","type":"demo","prices":[[1798464160,0,0,0]]},
-"5099420":{"name":"THE FIRST ZOMBIE","type":"game","prices":[[1798464377,2799,3499,20,1798653639]]},
+"5099420":{"name":"THE FIRST ZOMBIE","type":"game","prices":[[1798464377,2799,3499,20,1798653639],[1798675245,3499,3499,0]]},
 "5109420":{"name":"The Black King","type":"game","prices":[[1798464368,1349,1349,0]]},
 "5119420":{"name":"HamYam Demo","type":"demo","prices":[[1798463972,0,0,0]]},
 "5139420":{"name":"Orebits - Employee of the Month Edition","type":"dlc","prices":[[1798464155,1149,1149,0]]},
@@ -228,8 +228,9 @@
 "5539420":{"name":"Raisin Universe","type":"game","prices":[[1798464215,2399,2399,0]]},
 "5589420":{"name":"Mini Crime City - Frog Pack","type":"dlc","prices":[[1798464095,609,609,0]]},
 "5629420":{"name":"FYOF: I Swear I Didn't Download That: Delete Please","type":"dlc","prices":[[1798463940,0,0,0]]},
-"5659420":{"name":"ABYSSAL OVERLOAD","type":"game","prices":[[1798463689,727,909,20,1798653651]]},
+"5659420":{"name":"ABYSSAL OVERLOAD","type":"game","prices":[[1798463689,727,909,20,1798653651],[1798674498,909,909,0]]},
 "5669420":{"name":"BENEATH PARADISE Demo","type":"demo","prices":[[1798463740,0,0,0]]},
 "5689420":{"name":"Elemental Shifter Demo","type":"demo","prices":[[1798463880,0,0,0]]},
-"5789420":{"name":"Pocket Post. Demo","type":"demo","prices":[[1798464189,0,0,0]]}
+"5789420":{"name":"Pocket Post. Demo","type":"demo","prices":[[1798464189,0,0,0]]},
+"5999420":{"name":"Technically Heroes Demo","type":"demo","prices":[[1798675225,0,0,0]]}
 }

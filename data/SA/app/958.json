@@ -202,6 +202,7 @@
 "4159580":{"name":"Calendar Puzzle","type":"game","prices":[[1798463767,925,1850,50,1799085600]]},
 "4189580":{"name":"Ultra Mega Dungeon 64","type":"game","prices":[[1798464452,1075,1195,10,1799085600]]},
 "4239580":{"name":"逐鹿汉末-背景音乐拓展包1","type":"dlc","prices":[[1798464564,0,0,0]]},
+"4289580":{"name":"Gear of Glass: Marionette of Time","type":"game","prices":[[1798674776,2949,2949,0]]},
 "4299580":{"name":"NEODRIVE Demo","type":"demo","prices":[[1798464123,0,0,0]]},
 "4379580":{"name":"Dungeons of DUSK Demo","type":"demo","prices":[[1798463869,0,0,0]]},
 "4399580":{"name":"Fruitimo! Juicy Night Ride","type":"game","prices":[[1798464526,976,1395,30,1799085600]]},
@@ -225,8 +226,9 @@
 "4769580":{"name":"The Ferryman's Trial","type":"game","prices":[[1798464377,220,315,30,1799085600]]},
 "4779580":{"name":"Indian Street Food Simulator Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "4789580":{"name":"RPG Maker MZ - MEGA FANTASY SV Actors","type":"dlc","prices":[[1798464252,2744,3049,10,1799085600]]},
+"4799580":{"name":"Media AGENCY Simulator Demo","type":"demo","prices":[[1798674925,0,0,0]]},
 "4809580":{"name":"Behind Glass: Aquarium Simulator - Decoration Pack","type":"dlc","prices":[[1798463737,1349,1349,0]]},
-"4819580":{"name":"Case Analyst","type":"game","prices":[[1798463774,2575,2575,0]]},
+"4819580":{"name":"Case Analyst","type":"game","prices":[[1798463774,2575,2575,0],[1798674593,1802,2575,30,1799085600]]},
 "4829580":{"name":"Beyond The Event Horizon -Void Pachinko Original Soundtrack-","type":"music","prices":[[1798463740,509,599,15,1799085600]]},
 "4909580":{"name":"Disgaea Mayhem - Hellscape Original Soundtrack","type":"music","prices":[[1798463851,1931,2575,25,1799085600]]},
 "4919580":{"name":"Brikkle","type":"game","prices":[[1798463759,315,315,0]]},
@@ -256,5 +258,6 @@
 "5629580":{"name":"Lumenflow","type":"game","prices":[[1798464067,299,299,0]]},
 "5649580":{"name":"PAC - Parallel Access Computer","type":"game","prices":[[1798464160,1239,1549,20,1798740057]]},
 "5769580":{"name":"Warshells","type":"game","prices":[[1798464481,2399,2399,0]]},
+"5829580":{"name":"預包裝食品工業 Prepackaged Food Industry - 山野運輸線 - 原聲帶 Soundtrack","type":"music","prices":[[1798675471,609,609,0]]},
 "5869580":{"name":"Little Cooks Demo","type":"demo","prices":[[1798464057,0,0,0]]}
 }

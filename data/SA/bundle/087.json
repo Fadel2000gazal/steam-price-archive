@@ -42,8 +42,8 @@
 "100872":{"name":"Incompetent workplace","type":"bundle","prices":[[1798463866,2945,2945,0]]},
 "100873":{"name":"The Last Gas Station + Winter Resort","type":"bundle","prices":[[1798464383,3076,4993,38,1799085600]]},
 "100875":{"name":"Quite OK Bundle","type":"bundle","prices":[[1798464044,4058,6118,34,1799085600]]},
-"100876":{"name":"Sludgineers x Fakutori","type":"bundle","prices":[[1798463898,4242,5398,21,1798653619]]},
-"100877":{"name":"Dream Garden x Fakutori","type":"bundle","prices":[[1798463861,4177,5534,25,1798653619]]},
-"100878":{"name":"Block Factory x Fakutori","type":"bundle","prices":[[1798463747,4642,7738,40,1798653619]]},
-"100879":{"name":"Forage Wizard x Fakutori","type":"bundle","prices":[[1798463898,4377,5578,22,1798653619]]}
+"100876":{"name":"Sludgineers x Fakutori","type":"bundle","prices":[[1798463898,4242,5398,21,1798653619],[1798674722,5016,5398,7,1799085600]]},
+"100877":{"name":"Dream Garden x Fakutori","type":"bundle","prices":[[1798463861,4177,5534,25,1798653619],[1798674687,4951,5534,11,1799085600]]},
+"100878":{"name":"Block Factory x Fakutori","type":"bundle","prices":[[1798463747,4642,7738,40,1798653619],[1798674564,5416,7738,30,1799085600]]},
+"100879":{"name":"Forage Wizard x Fakutori","type":"bundle","prices":[[1798463898,4377,5578,22,1798653619],[1798674722,5151,5578,8,1799085600]]}
 }

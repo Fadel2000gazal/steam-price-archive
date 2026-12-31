@@ -238,7 +238,7 @@
 "5282460":{"name":"Vampus the Space Vampire Demo","type":"demo","prices":[[1798464464,0,0,0]]},
 "5292460":{"name":"Follow These Steps Demo","type":"demo","prices":[[1798463927,0,0,0]]},
 "5302460":{"name":"Evertrail Demo","type":"demo","prices":[[1798463890,0,0,0]]},
-"5312460":{"name":"The Lost Future","type":"game","prices":[[1798464389,909,909,0]]},
+"5312460":{"name":"The Lost Future","type":"game","prices":[[1798464389,909,909,0],[1798675258,545,909,40,1799258400]]},
 "5322460":{"name":"AudioCat","type":"software","prices":[[1798463723,1149,1149,0]]},
 "5332460":{"name":"Ridiculous Space Battles Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5352460":{"name":"Soul Expire Demo","type":"demo","prices":[[1798464308,0,0,0]]},
@@ -250,6 +250,7 @@
 "5502460":{"name":"Doomfield:The Maze","type":"game","prices":[[1798463856,0,0,0]]},
 "5562460":{"name":"Coldfront – The Escalation Corridor Demo","type":"demo","prices":[[1798463799,0,0,0]]},
 "5632460":{"name":"DeadPoly Desert Curved Sword","type":"dlc","prices":[[1798463832,4499,4499,0]]},
+"5642460":{"name":"Mystery Box Mania","type":"game","prices":[[1798674964,719,1199,40,1799172026]]},
 "5832460":{"name":"Mountain Legends 5 Demo","type":"demo","prices":[[1798464109,0,0,0]]},
 "5852460":{"name":"Freehand Golf Demo","type":"demo","prices":[[1798463935,0,0,0]]},
 "5872460":{"name":"DiceTop - Christmas Dice Set","type":"dlc","prices":[[1798463846,0,0,0]]}

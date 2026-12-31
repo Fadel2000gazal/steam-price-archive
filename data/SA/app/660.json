@@ -218,7 +218,7 @@
 "5056600":{"name":"Infinitevania Soundtrack","type":"music","prices":[[1798464009,785,785,0]]},
 "5066600":{"name":"Plum Demo","type":"demo","prices":[[1798464189,0,0,0]]},
 "5146600":{"name":"Deep Sea Survivor","type":"game","prices":[[1798463835,0,0,0]]},
-"5186600":{"name":"Thump: Tiny Heart Flutters Demo","type":"demo","prices":[[1798464410,0,0,0]]},
+"5186600":{"name":"Thump: Tiny Heart Flutters Demo","type":"demo","prices":[[1798464410,0,0,0],[1798675482,null]]},
 "5216600":{"name":"MPE Keys","type":"software","prices":[[1798464109,2811,3749,25,1799085600]]},
 "5236600":{"name":"How should I keep a house squeaky clean, with a filthy little neighbour ghost? - Artbook","type":"dlc","prices":[[1798463993,909,909,0]]},
 "5256600":{"name":"King's : The Eight Tribes","type":"game","prices":[[1798464032,0,0,0]]},
@@ -241,6 +241,7 @@
 "5546600":{"name":"Dark Route Demo","type":"demo","prices":[[1798463827,0,0,0]]},
 "5576600":{"name":"A Wizard-Chess Tournament Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "5616600":{"name":"Strange Country Demo","type":"demo","prices":[[1798464333,0,0,0]]},
+"5736600":{"name":"Wake Rush","type":"game","prices":[[1798675365,2654,2949,10,1799258427]]},
 "5806600":{"name":"JOIN tiles - Original Soundtrack","type":"music","prices":[[1798464022,369,369,0]]},
 "5936600":{"name":"One Million Monkeys Demo","type":"demo","prices":[[1798464149,0,0,0]]}
 }

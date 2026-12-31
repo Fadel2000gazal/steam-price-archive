@@ -264,11 +264,12 @@
 "5421850":{"name":"Those We Serve Demo","type":"demo","prices":[[1798464407,0,0,0]]},
 "5501850":{"name":"Hello Doctor","type":"game","prices":[[1798463980,2624,3749,30,1799604000]]},
 "5511850":{"name":"Save the Sandcastle","type":"game","prices":[[1798464267,529,529,0]]},
-"5521850":{"name":"Porchlight","type":"game","prices":[[1798464192,5299,5299,0]]},
+"5521850":{"name":"Porchlight","type":"game","prices":[[1798464192,5299,5299,0],[1798675040,3709,5299,30,1799431200]]},
 "5541850":{"name":"Dragon Joust","type":"game","prices":[[1798463859,2149,2149,0]]},
 "5561850":{"name":"NEONOVA Puzzle: Red","type":"game","prices":[[1798464127,909,909,0]]},
 "5581850":{"name":"The Last Duck","type":"game","prices":[[1798464383,909,909,0]]},
 "5591850":{"name":"PitchMates 3D","type":"game","prices":[[1798464180,0,0,0]]},
 "5611850":{"name":"Newbie Dentist Simulator","type":"game","prices":[[1798464129,909,909,0]]},
-"5621850":{"name":"Bubble Boom 2000","type":"game","prices":[[1798463762,0,0,0]]}
+"5621850":{"name":"Bubble Boom 2000","type":"game","prices":[[1798463762,0,0,0]]},
+"6001850":{"name":"Zone 23: Battle Royale Demo","type":"demo","prices":[[1798675417,0,0,0]]}
 }

@@ -133,6 +133,7 @@
 "2692030":{"name":"Valkyrie Squad: Siege Breakers","type":"game","prices":[[1798464461,976,1395,30,1799085600]]},
 "2702030":{"name":"Demons are coming!","type":"game","prices":[[1798463840,1195,1195,0]]},
 "2722030":{"name":"Chew Chew Mimic","type":"game","prices":[[1798463784,1650,1650,0]]},
+"2752030":{"name":"Sanctuary of Beasts","type":"game","prices":[[1798675121,2159,2699,20,1799863242]]},
 "2782030":{"name":"Knights of Conquest: Feudal Shenanigans Galore","type":"game","prices":[[1798464035,2675,2675,0]]},
 "2802030":{"name":"Bad Guys Good Boys Demo","type":"demo","prices":[[1798463728,0,0,0]]},
 "2812030":{"name":"The Grave Digger Demo","type":"demo","prices":[[1798464380,0,0,0]]},
@@ -258,5 +259,6 @@
 "5792030":{"name":"Cyclops Rig Demo","type":"demo","prices":[[1798463822,0,0,0]]},
 "5852030":{"name":"LIVORA - Club Chair","type":"dlc","prices":[[1798464057,1079,1199,10,1798912850]]},
 "5862030":{"name":"Take My Money Demo","type":"demo","prices":[[1798464354,0,0,0]]},
-"5882030":{"name":"Gravity overdrive - Trails Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]}
+"5882030":{"name":"Gravity overdrive - Trails Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]},
+"5912030":{"name":"SMYRNA","type":"game","prices":[[1798675159,0,0,0]]}
 }

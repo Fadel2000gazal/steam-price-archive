@@ -203,6 +203,7 @@
 "4495270":{"name":"Gust Mashup - Honoka & Rorona","type":"dlc","prices":[[1798463969,795,795,0]]},
 "4555270":{"name":"Vanisha","type":"game","prices":[[1798464464,1545,2575,40,1799085600]]},
 "4575270":{"name":"Deep Enough","type":"game","prices":[[1798463835,0,0,0]]},
+"4595270":{"name":"Tactical Commanders R","type":"game","prices":[[1798675215,6749,7499,10,1799258413]]},
 "4605270":{"name":"Total War: WARHAMMER - Original Soundtrack","type":"music","prices":[[1798464426,4200,4200,0]]},
 "4615270":{"name":"Interstitial Demo","type":"demo","prices":[[1798464011,0,0,0]]},
 "4625270":{"name":"Memory of Memorie : A Chill Story Demo","type":"demo","prices":[[1798464087,0,0,0]]},
@@ -248,5 +249,6 @@
 "5645270":{"name":"Death By Robot Demo","type":"demo","prices":[[1798463832,0,0,0]]},
 "5825270":{"name":"Vacuum a Million Cubes","type":"game","prices":[[1798464461,0,0,0]]},
 "5855270":{"name":"Train Trek - Escalation II: Dreadnoughts (Tiers 6-7)","type":"dlc","prices":[[1798464435,1549,1549,0]]},
+"5885270":{"name":"Leap Battler: Prototype Exhibition","type":"game","prices":[[1798674888,0,0,0]]},
 "5945270":{"name":"Everlords Demo","type":"demo","prices":[[1798463890,0,0,0]]}
 }

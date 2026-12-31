@@ -273,8 +273,9 @@
 "5516840":{"name":"Saga Allstars","type":"game","prices":[[1798464261,0,0,0]]},
 "5556840":{"name":"Little Cooks - Supporter Pack","type":"dlc","prices":[[1798464057,909,909,0]]},
 "5636840":{"name":"Cambell's Oddity Box - NuClear","type":"dlc","prices":[[1798463769,0,0,0]]},
-"5656840":{"name":"Laruaville 18 Collector's Edition","type":"game","prices":[[1798464040,3709,5299,30,1798653623]]},
+"5656840":{"name":"Laruaville 18 Collector's Edition","type":"game","prices":[[1798464040,3709,5299,30,1798653623],[1798674885,5299,5299,0]]},
 "5686840":{"name":"The Witch's Bakery Digital Wallpapers","type":"dlc","prices":[[1798464404,609,609,0]]},
 "5786840":{"name":"Heroes Die Here: Incremental Tower Defense Demo","type":"demo","prices":[[1798463982,0,0,0]]},
-"5856840":{"name":"Ramalot Demo","type":"demo","prices":[[1798464215,0,0,0]]}
+"5856840":{"name":"Ramalot Demo","type":"demo","prices":[[1798464215,0,0,0]]},
+"5926840":{"name":"Founder's Pack","type":"dlc","prices":[[1798674761,1276,1502,15,1799776818]]}
 }

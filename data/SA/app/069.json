@@ -261,7 +261,7 @@
 "5030690":{"name":"Crooked Crumbs","type":"game","prices":[[1798463815,0,0,0]]},
 "5040690":{"name":"GridEnergy","type":"game","prices":[[1798463964,609,909,33,1799085600]]},
 "5050690":{"name":"Five Nights with Dino","type":"game","prices":[[1798463922,189,315,40,1799085600]]},
-"5070690":{"name":"Space Circle Demo","type":"demo","prices":[[1798464310,0,0,0]]},
+"5070690":{"name":"Space Circle Demo","type":"demo","prices":[[1798464310,0,0,0],[1798675482,null]]},
 "5090690":{"name":"How to Turn Zombie Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "5100690":{"name":"Battle For the Bridge","type":"game","prices":[[1798464538,315,315,0]]},
 "5170690":{"name":"Techfront","type":"game","prices":[[1798464359,2099,2099,0]]},

@@ -231,7 +231,7 @@
 "4839870":{"name":"Pact Warden Demo","type":"demo","prices":[[1798464160,0,0,0]]},
 "4949870":{"name":"Puzzles Mountain Soundtrack","type":"music","prices":[[1798464209,822,1370,40,1799085600]]},
 "4969870":{"name":"Super Jigsaw Puzzle: Generations - Dominican Republic","type":"dlc","prices":[[1798464342,1644,2349,30,1799085600]]},
-"4999870":{"name":"Climb, Cube, Climb!","type":"game","prices":[[1798463793,909,909,0]]},
+"4999870":{"name":"Climb, Cube, Climb!","type":"game","prices":[[1798463793,909,909,0],[1798674615,781,909,14,1799258400]]},
 "5009870":{"name":"Daily Botanica - Room to Bloom","type":"dlc","prices":[[1798463825,509,599,15,1799085600]]},
 "5019870":{"name":"FatCat Nexus Demo","type":"demo","prices":[[1798463914,0,0,0]]},
 "5039870":{"name":"Stack Factory Demo","type":"demo","prices":[[1798464322,0,0,0]]},
@@ -259,5 +259,6 @@
 "5619870":{"name":"Sleepwalkers Demo","type":"demo","prices":[[1798464296,0,0,0]]},
 "5729870":{"name":"PUNG! Demo","type":"demo","prices":[[1798464207,0,0,0]]},
 "5849870":{"name":"Blackfield Demo","type":"demo","prices":[[1798463744,0,0,0]]},
-"5869870":{"name":"Zenith's Edge Demo","type":"demo","prices":[[1798464515,0,0,0]]}
+"5869870":{"name":"Zenith's Edge Demo","type":"demo","prices":[[1798464515,0,0,0]]},
+"5909870":{"name":"ZOMBIEEARTH - Construction Pack","type":"dlc","prices":[[1798675417,0,0,0]]}
 }

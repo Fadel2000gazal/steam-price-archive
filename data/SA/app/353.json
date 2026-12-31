@@ -266,13 +266,14 @@
 "5213530":{"name":"DRIFTIT","type":"game","prices":[[1798463864,944,1349,30,1799085600]]},
 "5223530":{"name":"Three Kingdoms:BOND - Gunshi Sima Yi Time-Saver Pack -","type":"dlc","prices":[[1798464526,899,999,10,1799085600]]},
 "5263530":{"name":"Triviatro Demo","type":"demo","prices":[[1798464444,0,0,0]]},
-"5343530":{"name":"Mission Situational Awareness","type":"software","prices":[[1798464098,2399,2399,0]]},
+"5343530":{"name":"Mission Situational Awareness","type":"software","prices":[[1798464098,2399,2399,0],[1798674940,1549,1549,0]]},
 "5373530":{"name":"Robot Fisher","type":"game","prices":[[1798464237,157,315,50,1799085600]]},
 "5393530":{"name":"Javelin Demo","type":"demo","prices":[[1798464019,0,0,0]]},
 "5433530":{"name":"System 95","type":"game","prices":[[1798464351,2149,2149,0]]},
 "5463530":{"name":"MechDrachen: Elite Cosmetic Pack","type":"dlc","prices":[[1798464084,1549,1549,0]]},
 "5513530":{"name":"Stripes & Solids & Straights Demo","type":"demo","prices":[[1798464333,0,0,0]]},
 "5523530":{"name":"Touhou Taxi Reporter Demo","type":"demo","prices":[[1798464429,0,0,0]]},
+"5533530":{"name":"Clack Clack Band: Idle Taskbar Jam","type":"game","prices":[[1798674613,818,909,10,1799776830]]},
 "5563530":{"name":"Take One Down Demo","type":"demo","prices":[[1798464354,0,0,0]]},
 "5593530":{"name":"Choking Hazard Demo","type":"demo","prices":[[1798463787,0,0,0]]},
 "5613530":{"name":"Tiny Mouse Mining Co. Demo","type":"demo","prices":[[1798464420,0,0,0]]},
@@ -281,5 +282,6 @@
 "5763530":{"name":"Where I am Not Demo","type":"demo","prices":[[1798464491,0,0,0]]},
 "5853530":{"name":"Battle at the End of the World Demo","type":"demo","prices":[[1798463732,0,0,0]]},
 "5873530":{"name":"Sort the Ball Hall Demo","type":"demo","prices":[[1798464308,0,0,0]]},
+"5883530":{"name":"StreamLay Demo","type":"demo","prices":[[1798675195,0,0,0]]},
 "5923530":{"name":"Rewilding Demo","type":"demo","prices":[[1798497652,0,0,0]]}
 }

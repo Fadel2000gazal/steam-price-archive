@@ -271,5 +271,6 @@
 "5707110":{"name":"PAYDAY: Aces High - Weapon: HE Bedbug 83P and variant","type":"dlc","prices":[[1798464169,609,609,0]]},
 "5717110":{"name":"DELO №17","type":"game","prices":[[1798463838,2039,2399,15,1799344814]]},
 "5737110":{"name":"RPG Maker MV - Three Kingdoms - Liubei's House Tileset","type":"dlc","prices":[[1798464249,1799,1799,0]]},
-"5927110":{"name":"Aresfront Demo","type":"demo","prices":[[1798463713,0,0,0]]}
+"5927110":{"name":"Aresfront Demo","type":"demo","prices":[[1798463713,0,0,0]]},
+"5977110":{"name":"東方棄珠録 Demo","type":"demo","prices":[[1798675455,0,0,0]]}
 }

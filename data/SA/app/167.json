@@ -277,5 +277,6 @@
 "5671670":{"name":"Idle Reef - Guides","type":"dlc","prices":[[1798464003,299,299,0]]},
 "5681670":{"name":"Delvebound Demo","type":"demo","prices":[[1798463838,0,0,0]]},
 "5711670":{"name":"Drawing Impostor Demo","type":"demo","prices":[[1798463861,0,0,0]]},
-"5871670":{"name":"Sika Mine Demo","type":"demo","prices":[[1798464288,0,0,0]]}
+"5871670":{"name":"Sika Mine Demo","type":"demo","prices":[[1798464288,0,0,0]]},
+"5921670":{"name":"Swim or Die Demo","type":"demo","prices":[[1798675212,0,0,0]]}
 }

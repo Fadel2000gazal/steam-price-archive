@@ -204,7 +204,7 @@
 "4177050":{"name":"TallTale Online","type":"game","prices":[[1798464357,0,0,0]]},
 "4247050":{"name":"9.8","type":"game","prices":[[1798463683,2624,3749,30,1798567232],[1798588056,3749,3749,0]]},
 "4287050":{"name":"MetalMuters","type":"game","prices":[[1798464089,861,1149,25,1799085600]]},
-"4297050":{"name":"VacBot Simulator","type":"game","prices":[[1798464461,2899,2899,0]]},
+"4297050":{"name":"VacBot Simulator","type":"game","prices":[[1798464461,2899,2899,0],[1798675347,2319,2899,20,1799863200]]},
 "4327050":{"name":"LaFandel","type":"game","prices":[[1798464040,0,0,0]]},
 "4357050":{"name":"WWE 2K26 Superstar Mega-Boost","type":"dlc","prices":[[1798464505,7150,11000,35,1799085600]]},
 "4367050":{"name":"Idle Squire Demo","type":"demo","prices":[[1798464003,0,0,0]]},
@@ -251,5 +251,6 @@
 "5647050":{"name":"XENOBLASTERS Demo","type":"demo","prices":[[1798464505,0,0,0]]},
 "5817050":{"name":"Smear of Y","type":"game","prices":[[1798497726,1549,1549,0]]},
 "5837050":{"name":"Letters of the tide Demo","type":"demo","prices":[[1798464050,0,0,0]]},
-"5887050":{"name":"Tower Maintenance Simulator Demo","type":"demo","prices":[[1798464429,0,0,0]]}
+"5887050":{"name":"Tower Maintenance Simulator Demo","type":"demo","prices":[[1798464429,0,0,0]]},
+"5907050":{"name":"Cult Compound Demo","type":"demo","prices":[[1798674641,0,0,0]]}
 }

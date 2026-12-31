@@ -221,6 +221,7 @@
 "4821590":{"name":"Solbreak Skirmish","type":"game","prices":[[1798464305,0,0,0]]},
 "4831590":{"name":"CrueArcade Alive","type":"game","prices":[[1798463815,419,599,30,1799085600]]},
 "4841590":{"name":"Dungebra","type":"game","prices":[[1798463866,599,1199,50,1799085600]]},
+"4851590":{"name":"Veritas Ultra","type":"game","prices":[[1798675354,3079,4399,30,1799863254]]},
 "4861590":{"name":"Star Trek: Voyager - Across the Unknown - Year of Hell DLC","type":"dlc","prices":[[1798464322,5195,5195,0]]},
 "4881590":{"name":"Three Kingdoms:BOND - Wu Time-Saver Pack -","type":"dlc","prices":[[1798464526,899,999,10,1799085600]]},
 "4901590":{"name":"Chicken_Run","type":"game","prices":[[1798463784,0,0,0]]},
@@ -259,10 +260,12 @@
 "5551590":{"name":"Luna Plena Demo","type":"demo","prices":[[1798464067,0,0,0]]},
 "5561590":{"name":"MiTi","type":"game","prices":[[1798464561,793,793,0]]},
 "5571590":{"name":"Alien Dating Simulator Demo","type":"demo","prices":[[1798463698,0,0,0]]},
+"5641590":{"name":"Wattcraft","type":"game","prices":[[1798675376,1019,1199,15,1799863253]]},
 "5671590":{"name":"Tiny Damned","type":"game","prices":[[1798464420,1084,1549,30,1799258453]]},
 "5691590":{"name":"SNITCH Demo","type":"demo","prices":[[1798464302,0,0,0]]},
 "5761590":{"name":"Juicy World Demo","type":"demo","prices":[[1798464022,0,0,0]]},
 "5781590":{"name":"Lost Wallet Demo","type":"demo","prices":[[1798464065,0,0,0]]},
 "5791590":{"name":"Nut Clicker Demo","type":"demo","prices":[[1798464140,0,0,0]]},
+"5851590":{"name":"Game Chat Translator - Ultra Translation (32 GB VRAM)","type":"dlc","prices":[[1798674772,0,0,0]]},
 "5861590":{"name":"Pilgrim of the Abyss - 1,575 Pet Summon Tickets","type":"dlc","prices":[[1798464175,7999,7999,0]]}
 }

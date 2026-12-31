@@ -234,7 +234,7 @@
 "5071940":{"name":"King Assassination","type":"game","prices":[[1798464032,590,909,35,1799085600]]},
 "5081940":{"name":"Das Hexencafé am Zürichsee: Der letzte Eintrag","type":"game","prices":[[1798463827,1287,2575,50,1799085600]]},
 "5091940":{"name":"Floating Tavern Demo","type":"demo","prices":[[1798463925,0,0,0]]},
-"5121940":{"name":"崇祯模拟器 Demo","type":"demo","prices":[[1798464541,0,0,0]]},
+"5121940":{"name":"崇祯模拟器 Demo","type":"demo","prices":[[1798464541,0,0,0],[1798675482,null]]},
 "5131940":{"name":"Harvest Exit Plan","type":"game","prices":[[1798463974,927,1325,30,1799085600]]},
 "5211940":{"name":"Nine Provinces","type":"game","prices":[[1798464529,3275,3275,0]]},
 "5231940":{"name":"BBQ Rush Demo","type":"demo","prices":[[1798463735,0,0,0]]},

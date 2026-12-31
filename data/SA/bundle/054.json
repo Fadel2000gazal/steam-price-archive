@@ -48,6 +48,6 @@
 "90548":{"name":"Stream Train X Pratfall","type":"bundle","prices":[[1798464195,2430,3463,30,1799085600]]},
 "90549":{"name":"Stream Train X The Headliners","type":"bundle","prices":[[1798464333,2080,3329,38,1799085600]]},
 "100540":{"name":"Whisked into Winter","type":"bundle","prices":[[1798464496,3269,5010,35,1799085600]]},
-"110547":{"name":"Kaiju Princess: Super Survivor NSFW Deluxe Edition","type":"bundle","prices":[[1798464025,3198,3553,10,1798653629]]},
-"110549":{"name":"Kaiju Princess: Super Survivor SFW Deluxe Edition","type":"bundle","prices":[[1798464025,4453,4947,10,1798653629]]}
+"110547":{"name":"Kaiju Princess: Super Survivor NSFW Deluxe Edition","type":"bundle","prices":[[1798464025,3198,3553,10,1798653629],[1798674868,3553,3553,0]]},
+"110549":{"name":"Kaiju Princess: Super Survivor SFW Deluxe Edition","type":"bundle","prices":[[1798464025,4453,4947,10,1798653629],[1798674868,4947,4947,0]]}
 }

@@ -225,5 +225,6 @@
 "5509920":{"name":"Clock-Out Crew: Taskbar Idle RPG","type":"game","prices":[[1798463796,1199,1199,0]]},
 "5609920":{"name":"Up, Up! Neon Stairs: Excalibur Supporter Pack","type":"dlc","prices":[[1798464458,1502,1502,0]]},
 "5629920":{"name":"The Roach Hotel - Chapter 2 Demo","type":"demo","prices":[[1798464395,0,0,0]]},
-"5669920":{"name":"Upstellar Demo","type":"demo","prices":[[1798464461,0,0,0]]}
+"5669920":{"name":"Upstellar Demo","type":"demo","prices":[[1798464461,0,0,0]]},
+"5719920":{"name":"Neonglow Express Demo","type":"demo","prices":[[1798674971,0,0,0]]}
 }

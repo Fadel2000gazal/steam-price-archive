@@ -195,7 +195,7 @@
 "3928540":{"name":"Overspelled Demo","type":"demo","prices":[[1798464158,0,0,0]]},
 "3988540":{"name":"The Last Zone","type":"game","prices":[[1798464387,2249,2249,0]]},
 "4038540":{"name":"FrenchConnection - Artbook","type":"dlc","prices":[[1798463935,1155,1650,30,1799085600]]},
-"4048540":{"name":"Victor Space Program","type":"game","prices":[[1798464467,772,2575,70,1798653600]]},
+"4048540":{"name":"Victor Space Program","type":"game","prices":[[1798464467,772,2575,70,1798653600],[1798675354,2251,3016,25,1799258400]]},
 "4098540":{"name":"Ethernia Demo","type":"demo","prices":[[1798463890,0,0,0]]},
 "4108540":{"name":"Demon Stick","type":"game","prices":[[1798463840,412,1375,70,1799085600]]},
 "4118540":{"name":"Pereelous Demo","type":"demo","prices":[[1798464172,0,0,0]]},
@@ -248,5 +248,6 @@
 "5678540":{"name":"BlackHole Defence Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5788540":{"name":"FightNex","type":"game","prices":[[1798463917,0,0,0]]},
 "5798540":{"name":"Red Smoke","type":"game","prices":[[1798464223,0,0,0]]},
-"5858540":{"name":"Rotmart Demo","type":"demo","prices":[[1798464247,0,0,0]]}
+"5858540":{"name":"Rotmart Demo","type":"demo","prices":[[1798464247,0,0,0]]},
+"5968540":{"name":"We Need A Little More Power Demo","type":"demo","prices":[[1798675376,0,0,0]]}
 }

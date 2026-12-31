@@ -108,7 +108,7 @@
 "1933420":{"name":"Fantasy Grounds - Horror on the Orient Express","type":"dlc","prices":[[1798463904,2997,5995,50,1799085600]]},
 "1943420":{"name":"I doesn't exist - a modern text adventure","type":"game","prices":[[1798463998,718,2875,75,1799085600]]},
 "1963420":{"name":"Hispania","type":"game","prices":[[1798463987,3074,6149,50,1799085600]]},
-"1983420":{"name":"LoFi Hotel","type":"game","prices":[[1798464059,995,995,0]]},
+"1983420":{"name":"LoFi Hotel","type":"game","prices":[[1798464059,995,995,0],[1798674899,348,995,65,1799085600]]},
 "2003420":{"name":"Bonk'd Audio Visualizer","type":"game","prices":[[1798463754,525,525,0]]},
 "2063420":{"name":"CozyTyper","type":"game","prices":[[1798463810,597,1195,50,1799085600]]},
 "2073420":{"name":"Paresis®","type":"game","prices":[[1798464163,1195,1195,0]]},
@@ -253,7 +253,7 @@
 "4963420":{"name":"Gods of the Grid Demo","type":"demo","prices":[[1798463956,0,0,0]]},
 "4973420":{"name":"Headache: Altered States Soundtrack","type":"music","prices":[[1798463977,220,315,30,1799085600]]},
 "5003420":{"name":"Zodiac Tale Demo","type":"demo","prices":[[1798464515,0,0,0]]},
-"5023420":{"name":"100 Raft Cats Soundtrack","type":"music","prices":[[1798463675,1214,1349,10,1798653617]]},
+"5023420":{"name":"100 Raft Cats Soundtrack","type":"music","prices":[[1798463675,1214,1349,10,1798653617],[1798674482,1349,1349,0]]},
 "5033420":{"name":"Fantasy Grounds - D&D Classics: Priest's Spell Compendium Volume 1","type":"dlc","prices":[[1798463901,1349,1349,0]]},
 "5043420":{"name":"8bit Salvage Demo","type":"demo","prices":[[1798463681,0,0,0]]},
 "5053420":{"name":"Seven Blasphemies Demo","type":"demo","prices":[[1798464276,0,0,0]]},
@@ -278,6 +278,6 @@
 "5603420":{"name":"Battle Pass – Y10S4 – FOR HONOR","type":"dlc","prices":[[1798463732,3799,3799,0]]},
 "5633420":{"name":"Conquest Tactics : Realm of Sin - Belladona Christmas Costume","type":"dlc","prices":[[1798463805,609,609,0]]},
 "5643420":{"name":"Blade Arena","type":"game","prices":[[1798463744,909,909,0]]},
-"5783420":{"name":"Tinta de Mana","type":"game","prices":[[1798588884,1686,2249,25,1799172058]]},
+"5783420":{"name":"Tinta de Mana","type":"game","prices":[[1798588884,1686,2249,25,1799172058],[1798675294,1349,2249,40,1799172058]]},
 "5893420":{"name":"See You at the Exit Demo","type":"demo","prices":[[1798588718,0,0,0]]}
 }

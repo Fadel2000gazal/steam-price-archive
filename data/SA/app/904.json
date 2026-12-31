@@ -237,7 +237,7 @@
 "5519040":{"name":"Signal Wake","type":"game","prices":[[1798464288,1549,1549,0]]},
 "5609040":{"name":"Eden Camp - Supporter Pack","type":"dlc","prices":[[1798463877,1549,1549,0]]},
 "5649040":{"name":"Oekaki Utopia - Pro Editor","type":"dlc","prices":[[1798464143,3749,3749,0]]},
-"5669040":{"name":"Desktop Climbers","type":"game","prices":[[1798463843,1529,1799,15,1798653624]]},
+"5669040":{"name":"Desktop Climbers","type":"game","prices":[[1798463843,1529,1799,15,1798653624],[1798674665,1799,1799,0]]},
 "5809040":{"name":"Aura Shipyard Demo","type":"demo","prices":[[1798463723,0,0,0]]},
 "5829040":{"name":"NoENT! Network Card Game","type":"game","prices":[[1798464135,0,0,0]]}
 }

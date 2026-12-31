@@ -223,6 +223,6 @@
 "5612950":{"name":"Retail Nation: My Supermarket Demo","type":"demo","prices":[[1798464229,0,0,0]]},
 "5692950":{"name":"Aqua Doctor Demo","type":"demo","prices":[[1798463710,0,0,0]]},
 "5782950":{"name":"Backrooms: Trapped Inside","type":"game","prices":[[1798463728,2359,2949,20,1799604013]]},
-"5792950":{"name":"Purple Tape Demo","type":"demo","prices":[[1798464207,0,0,0]]},
+"5792950":{"name":"Purple Tape Demo","type":"demo","prices":[[1798464207,0,0,0],[1798675482,null]]},
 "5822950":{"name":"My Frozen Lake Demo","type":"demo","prices":[[1798464114,0,0,0]]}
 }

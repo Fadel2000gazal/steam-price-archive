@@ -269,10 +269,12 @@
 "5416570":{"name":"RPG Maker MZ - Topdown Modern Graphic Pack - Small Town","type":"dlc","prices":[[1798464252,1934,2149,10,1799085600]]},
 "5436570":{"name":"Maze Runner","type":"game","prices":[[1798464081,299,299,0]]},
 "5546570":{"name":"A病毒：起源","type":"game","prices":[[1798463725,29399,48999,40,1798567239],[1798588102,48999,48999,0]]},
-"5556570":{"name":"Wrong Turn","type":"game","prices":[[1798464505,2271,2524,10,1798653645]]},
+"5556570":{"name":"Wrong Turn","type":"game","prices":[[1798464505,2271,2524,10,1798653645],[1798675398,2524,2524,0]]},
 "5586570":{"name":"Musicality Demo","type":"demo","prices":[[1798464111,0,0,0]]},
 "5606570":{"name":"Recently Extinct Demo","type":"demo","prices":[[1798464220,0,0,0]]},
 "5616570":{"name":"Void Survey Demo","type":"demo","prices":[[1798464472,0,0,0]]},
 "5656570":{"name":"T-Shot","type":"game","prices":[[1798464351,0,0,0]]},
+"5766570":{"name":"Knight Sky","type":"game","prices":[[1798674876,4557,5362,15,1799776832]]},
+"5806570":{"name":"Block & Blot: The Magical Misprint","type":"game","prices":[[1798674564,2949,2949,0]]},
 "5846570":{"name":"ABERRATION Demo","type":"demo","prices":[[1798463689,0,0,0]]}
 }

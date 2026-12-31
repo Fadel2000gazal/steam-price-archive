@@ -251,5 +251,6 @@
 "5643380":{"name":"Code Market - More Languages","type":"dlc","prices":[[1798463796,609,609,0]]},
 "5713380":{"name":"Merge The Kitty - Pinky Cats Collection","type":"dlc","prices":[[1798464087,221,299,26,1799344833]]},
 "5843380":{"name":"Cathode Arcade Demo","type":"demo","prices":[[1798463777,0,0,0]]},
-"5883380":{"name":"Life in Frydenlund Demo","type":"demo","prices":[[1798464050,0,0,0]]}
+"5883380":{"name":"Life in Frydenlund Demo","type":"demo","prices":[[1798464050,0,0,0]]},
+"6033380":{"name":"Chacho Survivors Demo","type":"demo","prices":[[1798674601,0,0,0]]}
 }

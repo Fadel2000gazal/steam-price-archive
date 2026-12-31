@@ -122,7 +122,7 @@
 "2438490":{"name":"FireRun - 逃生門","type":"game","prices":[[1798463919,0,0,0]]},
 "2468490":{"name":"Eredia 2: The Great War","type":"game","prices":[[1798463885,1850,1850,0]]},
 "2478490":{"name":"FOR HONOR™ - Ocelotl Hero","type":"dlc","prices":[[1798463927,3799,3799,0]]},
-"2508490":{"name":"Shy Cats Hidden Orchestra Soundtrack","type":"music","prices":[[1798464288,1195,1195,0]]},
+"2508490":{"name":"Shy Cats Hidden Orchestra Soundtrack","type":"music","prices":[[1798464288,1195,1195,0],[1798675143,418,1195,65,1799085600]]},
 "2518490":{"name":"Dataminers","type":"game","prices":[[1798463827,1500,1875,20,1799085600]]},
 "2538490":{"name":"The House","type":"game","prices":[[1798464380,1650,1650,0]]},
 "2598490":{"name":"ColorCoordination","type":"game","prices":[[1798463799,0,0,0]]},
@@ -249,6 +249,7 @@
 "5648490":{"name":"Memory Games Horses Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5798490":{"name":"Tiara Soundtrack","type":"music","prices":[[1798588872,1049,1049,0]]},
 "5818490":{"name":"AMBER LOOP Demo","type":"demo","prices":[[1798463703,0,0,0]]},
+"5868490":{"name":"Nightwall Zombie Demo","type":"demo","prices":[[1798674977,0,0,0]]},
 "5888490":{"name":"Chroma: Tidy Up The Paint Store! Demo","type":"demo","prices":[[1798463787,0,0,0]]},
 "5968490":{"name":"Matryx Demo","type":"demo","prices":[[1798464081,0,0,0]]}
 }

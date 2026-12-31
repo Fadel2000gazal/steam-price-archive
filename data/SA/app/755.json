@@ -180,6 +180,7 @@
 "4347550":{"name":"3D race game","type":"game","prices":[[1798463681,1673,2575,35,1799085600]]},
 "4357550":{"name":"心流栖旅 Demo","type":"demo","prices":[[1798464541,0,0,0]]},
 "4367550":{"name":"DAMex : Dark Matter Exodus Soundtrack","type":"music","prices":[[1798463825,0,0,0]]},
+"4387550":{"name":"International Waters","type":"game","prices":[[1798674850,1549,1549,0]]},
 "4397550":{"name":"Yuma Nest Soundtrack","type":"music","prices":[[1798464512,956,1195,20,1799085600]]},
 "4417550":{"name":"The Blood of Dawnwalker - Eclipse Edition Content","type":"dlc","prices":[[1798464368,6400,6400,0]]},
 "4437550":{"name":"角落之人","type":"game","prices":[[1798464561,599,599,0]]},
@@ -221,7 +222,7 @@
 "5517550":{"name":"Fantasy Grounds - Pathfinder RPG - Pathfinder Module: Murder's Mark","type":"dlc","prices":[[1798463906,6699,6699,0]]},
 "5527550":{"name":"League Manager 2027","type":"game","prices":[[1798464047,4499,4499,0]]},
 "5567550":{"name":"DK ONLINE - SEASON5 BLOOD & GOLD ULTIMATE PACK","type":"dlc","prices":[[1798463851,14499,14499,0]]},
-"5627550":{"name":"Tower of Trials and Wishes","type":"game","prices":[[1798464561,841,1052,20,1798653603]]},
+"5627550":{"name":"Tower of Trials and Wishes","type":"game","prices":[[1798464561,841,1052,20,1798653603],[1798675468,1052,1052,0]]},
 "5657550":{"name":"Moth-Eaten","type":"game","prices":[[1798464109,1199,1199,0]]},
 "5667550":{"name":"Desktop Drill - Supporter Pack","type":"dlc","prices":[[1798463843,609,609,0]]}
 }

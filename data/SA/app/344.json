@@ -192,10 +192,12 @@
 "5313440":{"name":"Mirrorbane Demo","type":"demo","prices":[[1798464095,0,0,0]]},
 "5333440":{"name":"Nature Climate Module","type":"dlc","prices":[[1798464121,2060,2575,20,1799085600]]},
 "5363440":{"name":"MineEmAll Demo","type":"demo","prices":[[1798464092,0,0,0]]},
+"5373440":{"name":"AfterRealm: Memories","type":"game","prices":[[1798674503,2949,2949,0]]},
 "5383440":{"name":"FEEDSTOCK Demo","type":"demo","prices":[[1798463914,0,0,0]]},
 "5393440":{"name":"Masterstone Preview","type":"demo","prices":[[1798464078,0,0,0]]},
 "5403440":{"name":"Arcane Chess Realm","type":"game","prices":[[1798464538,0,0,0]]},
 "5413440":{"name":"Dungeon Rampage Remastered - DLC: Santa Ranger Skin","type":"dlc","prices":[[1798463869,5017,6835,27,1799085600]]},
+"5423440":{"name":"Samurai Dash","type":"game","prices":[[1798675117,609,609,0]]},
 "5443440":{"name":"Sealcoating Simulator Demo","type":"demo","prices":[[1798464273,0,0,0]]},
 "5453440":{"name":"The Elevator Demo","type":"demo","prices":[[1798464374,0,0,0]]},
 "5473440":{"name":"MISTWAKE Demo","type":"demo","prices":[[1798464098,0,0,0]]},
@@ -209,5 +211,6 @@
 "5793440":{"name":"Cloakroom Demo","type":"demo","prices":[[1798497161,0,0,0]]},
 "5803440":{"name":"IL-2 Sturmovik: Autumn of War Campaign","type":"dlc","prices":[[1798464003,2949,2949,0]]},
 "5823440":{"name":"NanaType - Free Expansion Pack Vol.1","type":"dlc","prices":[[1798464121,0,0,0]]},
-"5893440":{"name":"Reel Pro: Freshwater Fishing Demo","type":"demo","prices":[[1798588658,0,0,0]]}
+"5893440":{"name":"Reel Pro: Freshwater Fishing Demo","type":"demo","prices":[[1798588658,0,0,0]]},
+"5923440":{"name":"Boil the Ocean Demo","type":"demo","prices":[[1798674569,0,0,0]]}
 }

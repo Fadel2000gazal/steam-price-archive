@@ -210,7 +210,7 @@
 "4930860":{"name":"Lexip Demo","type":"demo","prices":[[1798464050,0,0,0]]},
 "4940860":{"name":"Dice","type":"game","prices":[[1798463846,1149,1149,0]]},
 "4960860":{"name":"ResaleShop Simulator","type":"game","prices":[[1798464226,1316,1549,15,1799085600]]},
-"4980860":{"name":"AlHajjah - الحجة","type":"game","prices":[[1798463698,609,609,0]]},
+"4980860":{"name":"AlHajjah - الحجة","type":"game","prices":[[1798463698,609,609,0],[1798674509,1549,1549,0]]},
 "5030860":{"name":"Puzzling Places - Monthly Pack #7","type":"dlc","prices":[[1798464209,1349,1349,0]]},
 "5040860":{"name":"Flamecraft Soundtrack","type":"music","prices":[[1798463922,2407,2675,10,1799085600]]},
 "5060860":{"name":"Phantom: Hidden Sins Demo","type":"demo","prices":[[1798464172,0,0,0]]},
@@ -236,5 +236,6 @@
 "5660860":{"name":"Chess Champs","type":"game","prices":[[1798463784,179,299,40,1799344841]]},
 "5680860":{"name":"The Death Gathering Demo","type":"demo","prices":[[1798464371,0,0,0]]},
 "5780860":{"name":"Hall Pass Demo","type":"demo","prices":[[1798463972,0,0,0]]},
+"5790860":{"name":"TheBanya","type":"game","prices":[[1798675274,1826,2149,15,1799776836]]},
 "5920860":{"name":"Tidy Up The Crystal Collection Demo","type":"demo","prices":[[1798464410,0,0,0]]}
 }

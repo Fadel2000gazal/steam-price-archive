@@ -211,7 +211,7 @@
 "4773470":{"name":"Demon Rising Demo","type":"demo","prices":[[1798463840,0,0,0]]},
 "4783470":{"name":"Wanderer of Spaces Demo","type":"demo","prices":[[1798464478,0,0,0]]},
 "4803470":{"name":"Dead Station Together","type":"game","prices":[[1798463832,414,414,0]]},
-"4843470":{"name":"Most Games Flop","type":"game","prices":[[1798464106,929,1549,40,1798653629]]},
+"4843470":{"name":"Most Games Flop","type":"game","prices":[[1798464106,929,1549,40,1798653629],[1798674952,1549,1549,0]]},
 "4903470":{"name":"Butaro's Overtime Office","type":"game","prices":[[1798463767,919,1149,20,1799085600]]},
 "4913470":{"name":"Forza Horizon 6 1983 Nissan Skyline 2000 Turbo RS","type":"dlc","prices":[[1798463930,1200,1200,0]]},
 "4953470":{"name":"CapyHaven","type":"game","prices":[[1798463772,3186,3749,15,1799085600]]},
@@ -238,7 +238,7 @@
 "5563470":{"name":"Gate Demo","type":"demo","prices":[[1798463945,0,0,0]]},
 "5783470":{"name":"Minesweeper: Retiled Demo","type":"demo","prices":[[1798464095,0,0,0]]},
 "5793470":{"name":"The Greatest Rock Paper Scissors Demo","type":"demo","prices":[[1798464380,0,0,0]]},
-"5843470":{"name":"RigidGems Museum Demo","type":"demo","prices":[[1798464231,0,0,0]]},
+"5843470":{"name":"RigidGems Museum Demo","type":"demo","prices":[[1798464231,0,0,0],[1798675482,null]]},
 "5873470":{"name":"Guardia del Umbral Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "6003470":{"name":"ROAR Demo","type":"demo","prices":[[1798497659,0,0,0]]}
 }

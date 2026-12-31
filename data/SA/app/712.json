@@ -192,6 +192,7 @@
 "4167120":{"name":"NextWorld2","type":"game","prices":[[1798464129,0,0,0]]},
 "4247120":{"name":"Bumper Blitz TD","type":"game","prices":[[1798463764,2370,4859,51,1799085600]]},
 "4297120":{"name":"STEEL HEAVEN Demo","type":"demo","prices":[[1798464328,0,0,0]]},
+"4317120":{"name":"TAIPAN Demo","type":"demo","prices":[[1798675215,0,0,0]]},
 "4347120":{"name":"WARRIORS: Abyss - DW 25th Anniversary Top Characters Costume Set Pack","type":"dlc","prices":[[1798464481,3551,5300,33,1799085600]]},
 "4357120":{"name":"Point","type":"game","prices":[[1798464189,1195,1195,0]]},
 "4367120":{"name":"止战之战：The Great War Demo","type":"demo","prices":[[1798464550,0,0,0]]},
@@ -242,8 +243,10 @@
 "5577120":{"name":"Coaches Box 27","type":"game","prices":[[1798463796,7499,7499,0]]},
 "5607120":{"name":"Second Temple Demo","type":"demo","prices":[[1798464273,0,0,0]]},
 "5657120":{"name":"Human Resources Demo","type":"demo","prices":[[1798463995,0,0,0]]},
+"5667120":{"name":"Toast Cat: Puffy Swordsman","type":"dlc","prices":[[1798675297,239,299,20,1799776805]]},
 "5687120":{"name":"Water Polo: Arcade World Cup Demo","type":"demo","prices":[[1798464484,0,0,0]]},
 "5737120":{"name":"RPG Maker MV - Memory Cartridge: Nostalgic RPG Music Pack","type":"dlc","prices":[[1798464249,5299,5299,0]]},
 "5817120":{"name":"饭团大逃杀 Demo","type":"demo","prices":[[1798464567,0,0,0]]},
+"5907120":{"name":"Nellfall - The Ember Road","type":"game","prices":[[1798674971,0,0,0]]},
 "5927120":{"name":"Chess Discovery Lab Demo","type":"demo","prices":[[1798463784,0,0,0]]}
 }

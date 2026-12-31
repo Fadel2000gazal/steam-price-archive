@@ -256,7 +256,7 @@
 "5371760":{"name":"Anubis Temple - Skin Robot de Cartón (Niño)","type":"dlc","prices":[[1798463710,809,1349,40,1799085600]]},
 "5401760":{"name":"Tidy Up the Magic Mess","type":"game","prices":[[1798464410,899,1199,25,1799085600]]},
 "5411760":{"name":"S.S.D. SCP-1373 - Indie Donation DLC","type":"dlc","prices":[[1798464261,609,609,0]]},
-"5461760":{"name":"Abyss Walker","type":"game","prices":[[1798463689,1051,1502,30,1798617600]]},
+"5461760":{"name":"Abyss Walker","type":"game","prices":[[1798463689,1051,1502,30,1798617600],[1798674498,1502,1502,0]]},
 "5491760":{"name":"1Million Tiles Demo","type":"demo","prices":[[1798463677,0,0,0]]},
 "5501760":{"name":"Wolves In The Flock","type":"game","prices":[[1798464500,1474,2949,50,1799085600]]},
 "5511760":{"name":"Misconstruct Demo","type":"demo","prices":[[1798464095,0,0,0]]},
@@ -268,5 +268,6 @@
 "5661760":{"name":"Dice Clash RPG Demo","type":"demo","prices":[[1798463846,0,0,0]]},
 "5671760":{"name":"Auto Battle Dungeon Demo","type":"demo","prices":[[1798463723,0,0,0]]},
 "5701760":{"name":"개미지옥 Demo","type":"demo","prices":[[1798589054,0,0,0]]},
+"5811760":{"name":"Mundus Ludens Demo","type":"demo","prices":[[1798674955,0,0,0]]},
 "5871760":{"name":"Arcane Scattering Demo","type":"demo","prices":[[1798463713,0,0,0]]}
 }

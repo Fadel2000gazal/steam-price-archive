@@ -207,6 +207,7 @@
 "4670040":{"name":"Blackboard Ponies","type":"game","prices":[[1798463744,517,609,15,1799085600]]},
 "4680040":{"name":"Train Sim World® 7: ScotRail BR Class 158 Sprinter DMU Add-On","type":"dlc","prices":[[1798464435,2074,4149,50,1799085600]]},
 "4690040":{"name":"Stonecall Demo","type":"demo","prices":[[1798464331,0,0,0]]},
+"4700040":{"name":"Fugi","type":"game","prices":[[1798674767,944,1349,30,1799258432]]},
 "4760040":{"name":"EVIDENCE","type":"game","prices":[[1798463893,609,909,33,1799085600]]},
 "4790040":{"name":"KYOTO XANADU -the Blooming Phantom- - Karasu Tengu Set","type":"dlc","prices":[[1798464038,558,558,0]]},
 "4830040":{"name":"The Quiet After Demo","type":"demo","prices":[[1798464395,0,0,0]]},
@@ -247,5 +248,6 @@
 "5640040":{"name":"SEND’N’CASE","type":"game","prices":[[1798464276,1529,1799,15,1798740037]]},
 "5650040":{"name":"VAIL VR AESIR 2026 Champion Bundle","type":"dlc","prices":[[1798464461,2949,2949,0]]},
 "5670040":{"name":"Dragonaute Demo","type":"demo","prices":[[1798463861,0,0,0]]},
-"5800040":{"name":"IsoDead TD Demo","type":"demo","prices":[[1798464017,0,0,0]]}
+"5800040":{"name":"IsoDead TD Demo","type":"demo","prices":[[1798464017,0,0,0]]},
+"6040040":{"name":"Dawnkeeper Demo","type":"demo","prices":[[1798674652,0,0,0]]}
 }

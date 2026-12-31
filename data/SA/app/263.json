@@ -261,7 +261,7 @@
 "5392630":{"name":"MALMORT Demo","type":"demo","prices":[[1798464073,0,0,0]]},
 "5422630":{"name":"Memory Games Pets","type":"game","prices":[[1798464087,1370,1370,0]]},
 "5472630":{"name":"Roulette Incremental Demo","type":"demo","prices":[[1798464247,0,0,0]]},
-"5512630":{"name":"100 PET LOVE","type":"game","prices":[[1798463675,545,909,40,1798653618]]},
+"5512630":{"name":"100 PET LOVE","type":"game","prices":[[1798463675,545,909,40,1798653618],[1798674482,909,909,0]]},
 "5522630":{"name":"Dark Hours: Anomalies - Steampunk Pack","type":"dlc","prices":[[1798463825,1199,1199,0]]},
 "5542630":{"name":"Battlemap Factory Demo","type":"demo","prices":[[1798463735,0,0,0]]},
 "5592630":{"name":"Visual Novel: 3:17 PM","type":"game","prices":[[1798464469,299,299,0]]},
@@ -270,5 +270,6 @@
 "5642630":{"name":"Blindfold Tag","type":"game","prices":[[1798463747,609,609,0]]},
 "5692630":{"name":"The Lantern Spirits Original Soundtrack","type":"music","prices":[[1798464383,1199,1199,0]]},
 "5772630":{"name":"Attack Helicopter Dating Simulator Demo","type":"demo","prices":[[1798463723,0,0,0]]},
+"5822630":{"name":"While The Fallen Sleep","type":"game","prices":[[1798675384,2039,2399,15,1799863211]]},
 "5832630":{"name":"METROMAGE Demo","type":"demo","prices":[[1798464089,0,0,0]]}
 }

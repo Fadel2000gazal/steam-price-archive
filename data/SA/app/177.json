@@ -180,7 +180,7 @@
 "3371770":{"name":"Funguys Swarm","type":"game","prices":[[1798463937,2399,2999,20,1799085600]]},
 "3381770":{"name":"SONIFI Demo","type":"demo","prices":[[1798464305,0,0,0]]},
 "3421770":{"name":"The Empty Desk Demo","type":"demo","prices":[[1798464374,0,0,0]]},
-"3431770":{"name":"Lords of the Void","type":"game","prices":[[1798464062,3049,3049,0]]},
+"3431770":{"name":"Lords of the Void","type":"game","prices":[[1798464062,3049,3049,0],[1798675482,null]]},
 "3461770":{"name":"Sektar: Echoes of Fear Demo","type":"demo","prices":[[1798464276,0,0,0]]},
 "3481770":{"name":"Spitfire - Moonpie´s Mission Musical","type":"music","prices":[[1798464316,596,795,25,1799085600]]},
 "3521770":{"name":"Boiiing Boiiing","type":"game","prices":[[1798463752,660,1650,60,1799085600]]},
@@ -188,7 +188,7 @@
 "3591770":{"name":"Helping Hand","type":"game","prices":[[1798463980,847,1599,47,1799085600]]},
 "3601770":{"name":"Space Engineers - Fieldwork Pack","type":"dlc","prices":[[1798464310,937,1875,50,1799085600]]},
 "3631770":{"name":"Stick Figure Combat - Sniper Rifle","type":"dlc","prices":[[1798464331,137,275,50,1799085600]]},
-"3641770":{"name":"Galeid. Soundtrack","type":"music","prices":[[1798463943,1485,1650,10,1798650000]]},
+"3641770":{"name":"Galeid. Soundtrack","type":"music","prices":[[1798463943,1485,1650,10,1798650000],[1798674772,1650,1650,0]]},
 "3691770":{"name":"Universes Alike 2","type":"game","prices":[[1798464458,0,0,0]]},
 "3701770":{"name":"Saturnine","type":"game","prices":[[1798464267,1353,2050,34,1799085600]]},
 "3731770":{"name":"Karma Jump","type":"game","prices":[[1798464027,0,0,0]]},
@@ -273,5 +273,7 @@
 "5791770":{"name":"Never Leave Demo","type":"demo","prices":[[1798464127,0,0,0]]},
 "5801770":{"name":"Trench Engr. Demo","type":"demo","prices":[[1798464440,0,0,0]]},
 "5841770":{"name":"Pop! JellyPangPang - Squishy Cube","type":"dlc","prices":[[1798464192,426,609,30,1798740023]]},
-"5871770":{"name":"Cyberdeck: Packet Demo","type":"demo","prices":[[1798463822,0,0,0]]}
+"5871770":{"name":"Cyberdeck: Packet Demo","type":"demo","prices":[[1798463822,0,0,0]]},
+"5881770":{"name":"TheLiminalPursuit Demo","type":"demo","prices":[[1798675274,0,0,0]]},
+"5941770":{"name":"RINO RUSH 2 Demo","type":"demo","prices":[[1798675085,0,0,0]]}
 }

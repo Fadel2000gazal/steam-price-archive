@@ -200,7 +200,7 @@
 "3849240":{"name":"PolyZ - Supporter Pack","type":"dlc","prices":[[1798464192,1338,1338,0]]},
 "3869240":{"name":"The Man in the Park","type":"game","prices":[[1798464389,0,0,0]]},
 "3889240":{"name":"Trails in the Sky 1st Chapter - G-Pom Fruit Set 1","type":"dlc","prices":[[1798464432,663,663,0]]},
-"3929240":{"name":"NEH","type":"game","prices":[[1798464123,1549,1549,0]]},
+"3929240":{"name":"NEH","type":"game","prices":[[1798464123,1549,1549,0],[1798674971,451,902,50,1799085600]]},
 "3939240":{"name":"Water Box: Sandbox Playground","type":"game","prices":[[1798464484,925,1850,50,1799085600]]},
 "3959240":{"name":"shaBomb","type":"game","prices":[[1798464279,0,0,0]]},
 "3969240":{"name":"World Capitals Quizzer - Symbols Mode","type":"dlc","prices":[[1798464500,349,795,56,1799085600]]},
@@ -269,5 +269,6 @@
 "5669240":{"name":"Grovebound Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "5679240":{"name":"Pyre.Stream","type":"software","prices":[[1798464209,0,0,0]]},
 "5849240":{"name":"Happy Dumplings Demo","type":"demo","prices":[[1798463972,0,0,0]]},
+"5909240":{"name":"Lyrica Pro","type":"dlc","prices":[[1798674911,8999,8999,0]]},
 "5919240":{"name":"Server-Admin Simulator - Hostile Takeover","type":"dlc","prices":[[1798588721,909,909,0]]}
 }

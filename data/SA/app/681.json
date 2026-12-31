@@ -254,6 +254,7 @@
 "5386810":{"name":"Evidence Vault","type":"game","prices":[[1798463893,1919,2399,20,1799085600]]},
 "5416810":{"name":"ACTION GAME MAKER G - Grade D Glitch Arcade","type":"dlc","prices":[[1798463691,3644,4049,10,1799085600]]},
 "5456810":{"name":"Little Extinctions","type":"game","prices":[[1798464057,2949,2949,0]]},
+"5476810":{"name":"漢字でポン! 合体漢字パズルゲーム","type":"game","prices":[[1798675458,2149,2149,0]]},
 "5486810":{"name":"Afterglow - Trail FX Pack","type":"dlc","prices":[[1798463693,909,909,0]]},
 "5566810":{"name":"Fish Tank Plus: Aquarium Live Wallpaper","type":"game","prices":[[1798463922,1549,1549,0]]},
 "5586810":{"name":"Impenetrable Demo","type":"demo","prices":[[1798464003,0,0,0]]},
@@ -266,5 +267,6 @@
 "5826810":{"name":"10 Billion Mosquitoes Demo","type":"demo","prices":[[1798463675,0,0,0]]},
 "5836810":{"name":"Sorry About Your Window Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "5846810":{"name":"LuceDesk","type":"software","prices":[[1798464065,0,0,0]]},
-"5896810":{"name":"UniOmNomNom Demo","type":"demo","prices":[[1798588928,0,0,0]]}
+"5896810":{"name":"UniOmNomNom Demo","type":"demo","prices":[[1798588928,0,0,0]]},
+"5906810":{"name":"WARPROMPT Demo","type":"demo","prices":[[1798675373,0,0,0]]}
 }

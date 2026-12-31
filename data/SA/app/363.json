@@ -144,7 +144,7 @@
 "2393630":{"name":"Frontera","type":"game","prices":[[1798463935,2249,2249,0]]},
 "2413630":{"name":"不和我推谈恋爱就会死？！ Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "2423630":{"name":"Dawnfolk Demo","type":"demo","prices":[[1798463830,0,0,0]]},
-"2433630":{"name":"The Left Behind","type":"game","prices":[[1798464387,2849,2849,0]]},
+"2433630":{"name":"The Left Behind","type":"game","prices":[[1798464387,2849,2849,0],[1798675255,2699,2699,0]]},
 "2443630":{"name":"STAR WARS™: Episode I: Jedi Power Battles™","type":"game","prices":[[1798464322,1433,4095,65,1799085600]]},
 "2483630":{"name":"God of Stickfights","type":"game","prices":[[1798463956,1195,1195,0]]},
 "2493630":{"name":"This Game Is Easy","type":"game","prices":[[1798464407,995,995,0]]},
@@ -236,6 +236,7 @@
 "4793630":{"name":"BEYBLADE X EVOBATTLE DIGITAL BEYBOOSTER VOL.7","type":"dlc","prices":[[1798463740,1079,1349,20,1799085600]]},
 "4803630":{"name":"江湖奇侠录","type":"game","prices":[[1798464550,1349,1349,0]]},
 "4813630":{"name":"The Convergence Demo","type":"demo","prices":[[1798464371,0,0,0]]},
+"4893630":{"name":"Card Knight: Astral Arcana","type":"game","prices":[[1798674591,1394,1549,10,1799517618]]},
 "4913630":{"name":"BeWHEELdering","type":"game","prices":[[1798463740,229,1149,80,1799085600]]},
 "4923630":{"name":"Trainz 2019 DLC - RegioJet SGP-Eurofima Pack","type":"dlc","prices":[[1798464438,4149,4149,0]]},
 "4953630":{"name":"LiLM: Living language model","type":"game","prices":[[1798464054,674,1349,50,1799085600]]},
@@ -269,5 +270,6 @@
 "5683630":{"name":"Infinite Fireball Demo","type":"demo","prices":[[1798464009,0,0,0]]},
 "5833630":{"name":"Viaduct Demo","type":"demo","prices":[[1798464467,0,0,0]]},
 "5843630":{"name":"Desktop Fantasy Packs: Idle Auto Battler - Battle Pets Expansion","type":"dlc","prices":[[1798463843,609,609,0]]},
-"5863630":{"name":"Frozen Christmas Bells","type":"game","prices":[[1798463937,0,0,0]]}
+"5863630":{"name":"Frozen Christmas Bells","type":"game","prices":[[1798463937,0,0,0]]},
+"6023630":{"name":"Gold Fever: Wild West Demo","type":"demo","prices":[[1798674787,0,0,0]]}
 }

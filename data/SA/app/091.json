@@ -249,5 +249,6 @@
 "5780910":{"name":"Creamy Ice Creams - Deluxe Skin Pack","type":"dlc","prices":[[1798463812,456,456,0]]},
 "5820910":{"name":"Super Tag Demo","type":"demo","prices":[[1798464342,0,0,0]]},
 "5830910":{"name":"Chaos Chess Definitive Edition - Gods of Chaos","type":"dlc","prices":[[1798463782,1394,1549,10,1799172029]]},
-"5860910":{"name":"28800 Ducks Demo","type":"demo","prices":[[1798463677,0,0,0]]}
+"5860910":{"name":"28800 Ducks Demo","type":"demo","prices":[[1798463677,0,0,0]]},
+"5940910":{"name":"Cosmic Cooking Demo","type":"demo","prices":[[1798674627,0,0,0]]}
 }

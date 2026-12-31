@@ -245,7 +245,7 @@
 "4957940":{"name":"Dread Below Demo","type":"demo","prices":[[1798463861,0,0,0]]},
 "4977940":{"name":"猫咪酒吧","type":"game","prices":[[1798464552,1599,1599,0]]},
 "5017940":{"name":"Text Survival Rules - Micro","type":"game","prices":[[1798464547,0,0,0]]},
-"5037940":{"name":"Linked Wheels","type":"game","prices":[[1798464057,1034,1149,10,1798653653]]},
+"5037940":{"name":"Linked Wheels","type":"game","prices":[[1798464057,1034,1149,10,1798653653],[1798674896,1149,1149,0]]},
 "5137940":{"name":"Realm of Five Spirits","type":"game","prices":[[1798464220,1599,1599,0]]},
 "5167940":{"name":"Mycelium Protocol: Prologue","type":"game","prices":[[1798464117,0,0,0]]},
 "5187940":{"name":"Dreamfend Demo","type":"demo","prices":[[1798463861,0,0,0]]},
@@ -268,6 +268,7 @@
 "5607940":{"name":"Codex of Divine Beasts Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5617940":{"name":"Veridium: Final Pulse Demo","type":"demo","prices":[[1798464467,0,0,0]]},
 "5667940":{"name":"Pixel Pause - Cozy Cats Pack","type":"dlc","prices":[[1798464183,609,609,0]]},
+"5677940":{"name":"Go3D VR Player Demo","type":"demo","prices":[[1798674785,0,0,0]]},
 "5707940":{"name":"HOMELEY","type":"game","prices":[[1798588399,2159,2699,20,1799776826]]},
 "5807940":{"name":"Street Empire","type":"game","prices":[[1798464333,0,0,0]]},
 "5817940":{"name":"One More Legion Demo","type":"demo","prices":[[1798464149,0,0,0]]}

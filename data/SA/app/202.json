@@ -246,5 +246,6 @@
 "5602020":{"name":"Angel Legion-DLC Elegant Stewardess (White)","type":"dlc","prices":[[1798463705,0,0,0]]},
 "5652020":{"name":"Incense Inc. Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "5852020":{"name":"LIVORA - Independent Studio","type":"dlc","prices":[[1798464057,1079,1199,10,1798912845]]},
-"5882020":{"name":"Gravity overdrive - Skins Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]}
+"5882020":{"name":"Gravity overdrive - Skins Pack","type":"dlc","prices":[[1798588365,1199,1199,0]]},
+"6032020":{"name":"Pro Biathlon 2027 Demo","type":"demo","prices":[[1798675047,0,0,0]]}
 }

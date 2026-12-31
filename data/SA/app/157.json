@@ -105,7 +105,7 @@
 "2351570":{"name":"Kreeps","type":"game","prices":[[1798464038,0,0,0]]},
 "2361570":{"name":"Cronous","type":"game","prices":[[1798463815,0,0,0]]},
 "2371570":{"name":"FERB - Forest DLC","type":"dlc","prices":[[1798463917,525,525,0]]},
-"2381570":{"name":"Circus of the Moon","type":"game","prices":[[1798463789,1599,1599,0]]},
+"2381570":{"name":"Circus of the Moon","type":"game","prices":[[1798463789,1599,1599,0],[1798674610,799,1599,50,1799258400]]},
 "2391570":{"name":"Battle For Cosmos","type":"game","prices":[[1798463732,1195,1195,0]]},
 "2431570":{"name":"Fire Breakout","type":"game","prices":[[1798463919,2675,2675,0]]},
 "2451570":{"name":"Hide n' Explode","type":"game","prices":[[1798463985,795,795,0]]},
@@ -232,5 +232,6 @@
 "5651570":{"name":"Three Kingdoms: Chronicles of Generals Demo","type":"demo","prices":[[1798464407,0,0,0]]},
 "5711570":{"name":"Kegs of Eternity Demo","type":"demo","prices":[[1798464030,0,0,0]]},
 "5761570":{"name":"Last Order Demo","type":"demo","prices":[[1798464044,0,0,0]]},
-"5771570":{"name":"WillowLeaf Apothecary Demo","type":"demo","prices":[[1798464494,0,0,0]]}
+"5771570":{"name":"WillowLeaf Apothecary Demo","type":"demo","prices":[[1798464494,0,0,0]]},
+"5851570":{"name":"Game Chat Translator - Pro Translation (24 GB VRAM)","type":"dlc","prices":[[1798674772,0,0,0]]}
 }

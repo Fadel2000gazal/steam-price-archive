@@ -190,6 +190,7 @@
 "3805930":{"name":"イツワリの令嬢少年","type":"game","prices":[[1798464524,0,0,0]]},
 "3815930":{"name":"Tattoo Tycoon - Animal Ink Society Style Pack","type":"dlc","prices":[[1798464357,599,895,33,1799085600]]},
 "3845930":{"name":"R.E.M. Rage","type":"game","prices":[[1798464212,674,1349,50,1799085600]]},
+"3875930":{"name":"Lawless Streets","type":"game","prices":[[1798674888,2081,2449,15,1799863221]]},
 "3885930":{"name":"SandTable War: Three Kingdoms","type":"game","prices":[[1798464264,2060,2575,20,1799085600]]},
 "3925930":{"name":"Skeleton Dungeon Soundtrack","type":"music","prices":[[1798464293,0,0,0]]},
 "3945930":{"name":"Hidden Pets: 101 Cats in Seoul","type":"game","prices":[[1798463985,137,275,50,1799085600]]},
@@ -272,5 +273,6 @@
 "5735930":{"name":"KEYCERTO Demo","type":"demo","prices":[[1798464030,0,0,0]]},
 "5765930":{"name":"Quiet Men: Mafia Simulator Demo","type":"demo","prices":[[1798464212,0,0,0]]},
 "5785930":{"name":"StoneParadise","type":"game","prices":[[1798464556,0,0,0]]},
+"5845930":{"name":"爆灯守城 Demo","type":"demo","prices":[[1798675458,0,0,0]]},
 "5915930":{"name":"Wrong Car! Wrong Time! Demo","type":"demo","prices":[[1798464503,0,0,0]]}
 }

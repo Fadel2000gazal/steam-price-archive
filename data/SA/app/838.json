@@ -245,5 +245,6 @@
 "5688380":{"name":"Hello! Dango! Desktop! Demo","type":"demo","prices":[[1798463980,0,0,0],[1798589059,null]]},
 "5768380":{"name":"Idleplace Demo","type":"demo","prices":[[1798464003,0,0,0]]},
 "5808380":{"name":"Cityterium Demo","type":"demo","prices":[[1798463789,0,0,0]]},
-"5888380":{"name":"Warrior Extraction Demo","type":"demo","prices":[[1798464481,0,0,0]]}
+"5888380":{"name":"Warrior Extraction Demo","type":"demo","prices":[[1798464481,0,0,0]]},
+"5968380":{"name":"Hamster Wheel","type":"game","prices":[[1798674804,0,0,0]]}
 }

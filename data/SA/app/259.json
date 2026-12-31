@@ -199,6 +199,7 @@
 "4432590":{"name":"SGS Battle for: Gettysburg","type":"game","prices":[[1798464279,2574,5149,50,1799085600]]},
 "4492590":{"name":"Nexaris","type":"game","prices":[[1798464129,0,0,0]]},
 "4542590":{"name":"Fish Slayer","type":"game","prices":[[1798463922,631,1149,45,1799085600]]},
+"4552590":{"name":"Was Silence","type":"game","prices":[[1798675373,3749,3749,0]]},
 "4582590":{"name":"Xplorite Demo","type":"demo","prices":[[1798464509,0,0,0]]},
 "4592590":{"name":"Factory Time Demo","type":"demo","prices":[[1798463898,0,0,0]]},
 "4612590":{"name":"Bullet Train","type":"game","prices":[[1798463764,1574,2099,25,1799085600]]},
@@ -236,10 +237,10 @@
 "5402590":{"name":"Alien War One Demo","type":"demo","prices":[[1798463698,0,0,0]]},
 "5422590":{"name":"Memory Games Coniferous Trees","type":"game","prices":[[1798464087,1370,1370,0]]},
 "5432590":{"name":"New York Mysteries: The Undying Demo","type":"demo","prices":[[1798464129,0,0,0]]},
-"5452590":{"name":"Fakutori Soundtrack","type":"music","prices":[[1798463898,1394,1549,10,1798653600]]},
+"5452590":{"name":"Fakutori Soundtrack","type":"music","prices":[[1798463898,1394,1549,10,1798653600],[1798674722,1549,1549,0]]},
 "5522590":{"name":"Emergency Response Heroes","type":"game","prices":[[1798463880,2064,2949,30,1799085600]]},
 "5532590":{"name":"Gooney Demo","type":"demo","prices":[[1798463958,0,0,0]]},
 "5572590":{"name":"Hearth Rail","type":"game","prices":[[1798463977,2399,2999,20,1798480848],[1798497363,2999,2999,0]]},
-"5602590":{"name":"OVERSPRAY - Founder's Pack","type":"dlc","prices":[[1798464158,6399,7999,20,1798653615]]},
+"5602590":{"name":"OVERSPRAY - Founder's Pack","type":"dlc","prices":[[1798464158,6399,7999,20,1798653615],[1798675007,7999,7999,0]]},
 "5842590":{"name":"Star Realms - Conquest Planets","type":"dlc","prices":[[1798464322,609,609,0]]}
 }

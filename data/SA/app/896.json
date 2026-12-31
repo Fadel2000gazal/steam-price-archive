@@ -258,8 +258,10 @@
 "5548960":{"name":"Veils","type":"software","prices":[[1798464464,365,609,40,1798826455]]},
 "5578960":{"name":"RebellionGODSOUL-SpecialSwimsuitsOfHoshimu","type":"dlc","prices":[[1798464220,570,570,0]]},
 "5628960":{"name":"Vectorfall Demo","type":"demo","prices":[[1798464464,0,0,0]]},
-"5658960":{"name":"Frontier Citadel","type":"game","prices":[[1798463935,1394,1549,10,1798653633]]},
+"5658960":{"name":"Frontier Citadel","type":"game","prices":[[1798463935,1394,1549,10,1798653633],[1798674767,1549,1549,0]]},
 "5668960":{"name":"Hardwood Rivals Demo","type":"demo","prices":[[1798463974,0,0,0]]},
 "5808960":{"name":"band.exe Demo","type":"demo","prices":[[1798463730,0,0,0]]},
+"5818960":{"name":"The Waters Edge","type":"game","prices":[[1798675274,1826,2149,15,1799258446]]},
+"5878960":{"name":"Motoline Demo","type":"demo","prices":[[1798674952,0,0,0]]},
 "5928960":{"name":"Hospital Command Demo","type":"demo","prices":[[1798463993,0,0,0]]}
 }

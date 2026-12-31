@@ -150,7 +150,7 @@
 "3374720":{"name":"Tales Beyond The Tomb - The Farm's Secret","type":"game","prices":[[1798464354,597,1195,50,1799085600]]},
 "3384720":{"name":"Disguise Royale","type":"game","prices":[[1798463851,0,0,0]]},
 "3404720":{"name":"Idle Sphere - DIGITAL WINTER","type":"dlc","prices":[[1798464003,4095,4095,0]]},
-"3434720":{"name":"Shy Cats Hidden Orchestra 2 - The Return","type":"game","prices":[[1798464288,1599,1599,0]]},
+"3434720":{"name":"Shy Cats Hidden Orchestra 2 - The Return","type":"game","prices":[[1798464288,1599,1599,0],[1798675143,1199,1599,25,1799085600]]},
 "3494720":{"name":"My Sudoku - X-Sudoku Easy 5","type":"dlc","prices":[[1798464117,318,795,60,1799085600]]},
 "3614720":{"name":"鬼灵的冒险GUILING's Adventure","type":"game","prices":[[1798464567,183,525,65,1799085600]]},
 "3634720":{"name":"Super Yapori Minigames","type":"game","prices":[[1798464342,0,0,0]]},
@@ -215,9 +215,11 @@
 "5474720":{"name":"Gym Tidy: Re-rack Your Weights","type":"game","prices":[[1798463969,909,909,0]]},
 "5484720":{"name":"八阵牌：三国 Demo","type":"demo","prices":[[1798464532,0,0,0]]},
 "5514720":{"name":"Brawliens Demo","type":"demo","prices":[[1798463759,0,0,0]]},
-"5574720":{"name":"Church Tycoon","type":"game","prices":[[1798463789,1169,1799,35,1798653603]]},
+"5574720":{"name":"Church Tycoon","type":"game","prices":[[1798463789,1169,1799,35,1798653603],[1798674610,1799,1799,0]]},
+"5644720":{"name":"Mechapede","type":"game","prices":[[1798674925,2159,2399,10,1799863223]]},
 "5664720":{"name":"Sixshooters: A 6 Player Split-Screen FPS Demo","type":"demo","prices":[[1798464290,0,0,0]]},
 "5764720":{"name":"摸鱼神器","type":"game","prices":[[1798464544,0,0,0]]},
 "5794720":{"name":"Peel These Walls","type":"game","prices":[[1798464169,1239,1549,20,1799085611]]},
-"5884720":{"name":"SWIMSUIT ZOMBIES Demo","type":"demo","prices":[[1798464348,0,0,0]]}
+"5884720":{"name":"SWIMSUIT ZOMBIES Demo","type":"demo","prices":[[1798464348,0,0,0]]},
+"5904720":{"name":"直播搭子 - 语音字幕","type":"dlc","prices":[[1798675461,2399,2399,0]]}
 }

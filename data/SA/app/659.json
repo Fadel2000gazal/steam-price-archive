@@ -204,7 +204,7 @@
 "4986590":{"name":"CAPITALIUM","type":"game","prices":[[1798463772,3059,3599,15,1799344828]]},
 "5006590":{"name":"Card&Dungeon","type":"game","prices":[[1798463772,2149,2149,0]]},
 "5016590":{"name":"Fox7: City Of Fighters Soundtrack","type":"music","prices":[[1798463932,1149,1149,0]]},
-"5026590":{"name":"Goblin Island","type":"game","prices":[[1798463953,2359,2949,20,1798653600]]},
+"5026590":{"name":"Goblin Island","type":"game","prices":[[1798463953,2359,2949,20,1798653600],[1798674787,2949,2949,0]]},
 "5046590":{"name":"A Kiss Apart","type":"game","prices":[[1798463686,590,909,35,1799085600]]},
 "5086590":{"name":"Super Takoyaki Battle","type":"game","prices":[[1798464342,1331,1875,29,1799085600]]},
 "5096590":{"name":"PEEMAN Demo","type":"demo","prices":[[1798464169,0,0,0]]},
@@ -230,5 +230,6 @@
 "5566590":{"name":"Obstacle Blaster Demo","type":"demo","prices":[[1798464140,0,0,0]]},
 "5576590":{"name":"Haunted Heist - Supporter Pack","type":"dlc","prices":[[1798463974,1549,1549,0]]},
 "5626590":{"name":"Soulbanner Demo","type":"demo","prices":[[1798464308,0,0,0]]},
+"5786590":{"name":"Frog Record","type":"game","prices":[[1798674764,1079,1349,20,1799863252]]},
 "5806590":{"name":"JOIN tiles - Stained Glass","type":"dlc","prices":[[1798464022,749,749,0]]}
 }

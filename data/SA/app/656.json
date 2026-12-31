@@ -254,6 +254,7 @@
 "5376560":{"name":"Dragon Kingdom Demo","type":"demo","prices":[[1798463859,0,0,0]]},
 "5396560":{"name":"Vanguard Monsters Demo","type":"demo","prices":[[1798464464,0,0,0]]},
 "5416560":{"name":"RPG Maker MZ - Fantasy Fanfare - Atmospheric Fantasy Music","type":"dlc","prices":[[1798464252,3869,4299,10,1799085600]]},
+"5446560":{"name":"Tree Wreckers","type":"game","prices":[[1798675317,2834,4049,30,1799863204]]},
 "5466560":{"name":"Foundation Footy: Rugby League","type":"game","prices":[[1798463932,2949,2949,0]]},
 "5536560":{"name":"Big Bad Wool","type":"game","prices":[[1798463742,1549,1549,0]]},
 "5566560":{"name":"Blu's Honey Days","type":"game","prices":[[1798463749,1199,1199,0]]},
@@ -261,5 +262,6 @@
 "5626560":{"name":"So Why Don't You Look Sick?","type":"game","prices":[[1798464302,1619,1799,10,1799690404]]},
 "5646560":{"name":"Memory Games Ants Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5686560":{"name":"Blood, Paws & Spears Demo","type":"demo","prices":[[1798463749,0,0,0]]},
-"5776560":{"name":"River Lab: A Poker Life Demo","type":"demo","prices":[[1798464234,0,0,0]]}
+"5776560":{"name":"River Lab: A Poker Life Demo","type":"demo","prices":[[1798464234,0,0,0]]},
+"5936560":{"name":"Automobilista 2 - Circuit du Mans 1971","type":"dlc","prices":[[1798674537,2149,2149,0]]}
 }

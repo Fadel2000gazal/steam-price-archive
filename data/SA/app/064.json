@@ -139,7 +139,7 @@
 "2880640":{"name":"Egg Chef","type":"game","prices":[[1798463877,556,795,30,1799085600]]},
 "2890640":{"name":"孤独之旅 Lonely journey Demo","type":"demo","prices":[[1798464538,0,0,0]]},
 "2900640":{"name":"TOEM 2","type":"game","prices":[[1798464423,3967,8184,52,1799085600]]},
-"2920640":{"name":"Seer's Gambit Demo","type":"demo","prices":[[1798464273,0,0,0]]},
+"2920640":{"name":"Seer's Gambit Demo","type":"demo","prices":[[1798464273,0,0,0],[1798675482,null]]},
 "2950640":{"name":"Reaktor","type":"game","prices":[[1798464218,937,1875,50,1799085600]]},
 "2970640":{"name":"X-Plane 12 Add-on: FSDG - Malediven","type":"dlc","prices":[[1798464505,4095,4095,0]]},
 "2990640":{"name":"Endoparasitic 2","type":"game","prices":[[1798463882,1337,2675,50,1799085600]]},
@@ -259,6 +259,7 @@
 "5580640":{"name":"The Inn Guard Demo","type":"demo","prices":[[1798464380,0,0,0]]},
 "5640640":{"name":"Petty Ungodliness Demo","type":"demo","prices":[[1798464172,0,0,0]]},
 "5650640":{"name":"Two Billion Chimneys","type":"game","prices":[[1798464449,1079,1199,10,1798480829],[1798497898,1199,1199,0]]},
+"5680640":{"name":"Fragments of the Divine Scroll","type":"game","prices":[[1798675455,0,0,0]]},
 "5770640":{"name":"燐屍：火線歸途 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5870640":{"name":"Finance Life: Stock Market & Investing Simulator Demo","type":"demo","prices":[[1798463919,0,0,0]]},
 "5880640":{"name":"Boom... Fireball! Demo","type":"demo","prices":[[1798463754,0,0,0]]}

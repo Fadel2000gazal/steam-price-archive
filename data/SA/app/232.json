@@ -95,7 +95,7 @@
 "2482320":{"name":"The Girl Who Kicked a Rabbit Demo","type":"demo","prices":[[1798464377,0,0,0]]},
 "2492320":{"name":"DAVE THE DIVER Digital Extra","type":"dlc","prices":[[1798463827,925,1850,50,1799085600]]},
 "2502320":{"name":"3D Lover - Fashion Revolution","type":"dlc","prices":[[1798463681,254,795,68,1799085600]]},
-"2532320":{"name":"樱花校园之恋模拟器","type":"game","prices":[[1798464550,795,795,0]]},
+"2532320":{"name":"樱花校园之恋模拟器","type":"game","prices":[[1798464550,795,795,0],[1798675455,556,795,30,1799085600]]},
 "2542320":{"name":"DCOP","type":"game","prices":[[1798463830,795,795,0]]},
 "2552320":{"name":"Surreal House Art Pack","type":"dlc","prices":[[1798464345,525,525,0]]},
 "2572320":{"name":"3D Survivors","type":"game","prices":[[1798463681,795,795,0]]},
@@ -225,9 +225,11 @@
 "5592320":{"name":"Draemony - Echo Wings","type":"dlc","prices":[[1798463859,548,609,10,1799085600]]},
 "5602320":{"name":"Charly TTS - Collab Voice Chat","type":"dlc","prices":[[1798463782,1899,1899,0]]},
 "5622320":{"name":"Holder of Place - Supporter Pack","type":"dlc","prices":[[1798463987,1197,1197,0]]},
+"5642320":{"name":"Toy Tow","type":"game","prices":[[1798675303,609,909,33,1799776833]]},
 "5662320":{"name":"Slimetale","type":"game","prices":[[1798464296,0,0,0]]},
 "5702320":{"name":"11 Seconds Demo","type":"demo","prices":[[1798463677,0,0,0]]},
 "5782320":{"name":"Warpack Soundtrack","type":"music","prices":[[1798464481,909,909,0]]},
 "5792320":{"name":"Witch Mystery: 100 Hidden Cats Demo","type":"demo","prices":[[1798464496,0,0,0]]},
+"5852320":{"name":"Mine Ore Else - Multiplayer","type":"dlc","prices":[[1798674937,1549,1549,0]]},
 "5892320":{"name":"『人体模型』プレイヤースキン","type":"dlc","prices":[[1798464521,609,609,0]]}
 }

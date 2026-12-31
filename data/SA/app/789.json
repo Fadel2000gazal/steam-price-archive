@@ -287,5 +287,6 @@
 "5587890":{"name":"Affixborn","type":"game","prices":[[1798463693,2399,2399,0]]},
 "5637890":{"name":"Siegeweave Demo","type":"demo","prices":[[1798464288,0,0,0]]},
 "5687890":{"name":"Combat Map Demo","type":"demo","prices":[[1798463802,0,0,0]]},
-"5707890":{"name":"Streaming Raptae Demo","type":"demo","prices":[[1798464333,0,0,0]]}
+"5707890":{"name":"Streaming Raptae Demo","type":"demo","prices":[[1798464333,0,0,0]]},
+"5907890":{"name":"Rogue Paratrooper","type":"game","prices":[[1798675094,0,0,0]]}
 }

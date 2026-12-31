@@ -230,7 +230,7 @@
 "5604770":{"name":"Sword Enhance","type":"game","prices":[[1798464348,1549,1549,0]]},
 "5614770":{"name":"QualityScaler-Go","type":"software","prices":[[1798464209,5199,5199,0]]},
 "5624770":{"name":"Politics Tycoon: Corrupt State","type":"game","prices":[[1798464189,2579,4299,40,1799344817]]},
-"5634770":{"name":"My Eye Between Memories","type":"game","prices":[[1798464114,636,909,30,1798653652]]},
+"5634770":{"name":"My Eye Between Memories","type":"game","prices":[[1798464114,636,909,30,1798653652],[1798674961,909,909,0]]},
 "5654770":{"name":"The Fox Exorcist Wanted to Be Respected - Side Stories: Four Seasons in a Tiny Room","type":"dlc","prices":[[1798464567,368,368,0]]},
 "5664770":{"name":"ABYSSAL OVERLOAD Demo","type":"demo","prices":[[1798463689,0,0,0]]},
 "5684770":{"name":"雀力トレーナー","type":"game","prices":[[1798464564,2159,2399,10,1799604001]]},
@@ -238,5 +238,6 @@
 "5774770":{"name":"Taskbar Town","type":"game","prices":[[1798464357,0,0,0]]},
 "5824770":{"name":"Three Kingdoms: March - Sengoku Japan","type":"dlc","prices":[[1798588872,2249,2249,0]]},
 "5854770":{"name":"Chest & Blade - Treasure Pack","type":"dlc","prices":[[1798463784,299,299,0]]},
-"5864770":{"name":"Money Print Lane Demo","type":"demo","prices":[[1798464100,0,0,0]]}
+"5864770":{"name":"Money Print Lane Demo","type":"demo","prices":[[1798464100,0,0,0]]},
+"5894770":{"name":"Rat Foods Inc. Demo","type":"demo","prices":[[1798675066,0,0,0]]}
 }

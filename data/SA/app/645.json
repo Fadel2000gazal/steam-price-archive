@@ -287,5 +287,7 @@
 "5806450":{"name":"Hold'em Fold'em Poker - VIP Supporters Pack","type":"dlc","prices":[[1798463987,2217,2957,25,1798826425]]},
 "5836450":{"name":"Kaiju Eats the Planet Demo","type":"demo","prices":[[1798464025,0,0,0]]},
 "5886450":{"name":"SpinSlash Demo","type":"demo","prices":[[1798464316,0,0,0]]},
-"5896450":{"name":"Pull or Panic Demo","type":"demo","prices":[[1798464204,0,0,0]]}
+"5896450":{"name":"Pull or Panic Demo","type":"demo","prices":[[1798464204,0,0,0]]},
+"5906450":{"name":"TipsyTable","type":"game","prices":[[1798675294,0,0,0]]},
+"6026450":{"name":"The Dark Signal Demo","type":"demo","prices":[[1798675238,0,0,0]]}
 }

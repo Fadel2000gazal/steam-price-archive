@@ -265,11 +265,12 @@
 "5553640":{"name":"Crawlgan Demo","type":"demo","prices":[[1798463812,0,0,0]]},
 "5583640":{"name":"Tysiąc3D","type":"game","prices":[[1798497901,909,909,0]]},
 "5593640":{"name":"One Drop Garden Demo","type":"demo","prices":[[1798464149,0,0,0]]},
-"5613640":{"name":"LARVIS Soundtrack","type":"music","prices":[[1798464040,550,550,0]]},
+"5613640":{"name":"LARVIS Soundtrack","type":"music","prices":[[1798464040,550,550,0],[1798674885,412,550,25,1799085600]]},
 "5633640":{"name":"Decision Maker","type":"game","prices":[[1798463835,0,0,0]]},
 "5653640":{"name":"Peculiar Pieces - Jigsaw Puzzles","type":"game","prices":[[1798464169,0,0,0]]},
 "5673640":{"name":"Aljakun Demo","type":"demo","prices":[[1798463700,0,0,0]]},
 "5683640":{"name":"HYPERINFLATION Demo","type":"demo","prices":[[1798463998,0,0,0]]},
 "5703640":{"name":"Chinese Chef Simulator Demo","type":"demo","prices":[[1798463784,0,0,0]]},
-"5793640":{"name":"Trust Me, I'm a Builder","type":"game","prices":[[1798464446,1504,2149,30,1799517647]]}
+"5793640":{"name":"Trust Me, I'm a Builder","type":"game","prices":[[1798464446,1504,2149,30,1799517647]]},
+"5843640":{"name":"Spellbuddies Premium","type":"dlc","prices":[[1798675174,2949,2949,0]]}
 }

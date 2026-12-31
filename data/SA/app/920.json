@@ -123,7 +123,7 @@
 "2419200":{"name":"Hymble Ventures","type":"game","prices":[[1798463998,0,0,0]]},
 "2449200":{"name":"I HATE (other) Animals! Demo","type":"demo","prices":[[1798463998,0,0,0]]},
 "2469200":{"name":"Fera: The Sundered Tribes","type":"game","prices":[[1798463914,1349,2249,40,1799085600]]},
-"2509200":{"name":"ERA ONE","type":"game","prices":[[1798463885,6149,6149,0]]},
+"2509200":{"name":"ERA ONE","type":"game","prices":[[1798463885,6149,6149,0],[1798674708,9399,9399,0]]},
 "2539200":{"name":"終わりの鐘が鳴る前に Chapter.2","type":"game","prices":[[1798464558,1435,2050,30,1799085600]]},
 "2579200":{"name":"Angel Legion-DLC Fascination (Blue)","type":"dlc","prices":[[1798463705,0,0,0]]},
 "2589200":{"name":"Budget Backrooms","type":"game","prices":[[1798463762,0,0,0]]},
@@ -253,5 +253,6 @@
 "5799200":{"name":"Unpaid Overtime Demo","type":"demo","prices":[[1798464458,0,0,0]]},
 "5839200":{"name":"Anvil Flow Demo","type":"demo","prices":[[1798463710,0,0,0]]},
 "5879200":{"name":"Surgecore Demo","type":"demo","prices":[[1798464345,0,0,0]]},
+"5899200":{"name":"Necrosis: Last Dispatch Demo","type":"demo","prices":[[1798674967,0,0,0]]},
 "5919200":{"name":"Server-Admin Simulator - Mainframe 1975","type":"dlc","prices":[[1798588721,1199,1199,0]]}
 }

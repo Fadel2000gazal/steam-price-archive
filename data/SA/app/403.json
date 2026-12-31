@@ -277,5 +277,6 @@
 "5674030":{"name":"Elsher","type":"game","prices":[[1798463880,4399,5499,20,1799604047]]},
 "5704030":{"name":"Party Party Time Super","type":"game","prices":[[1798464166,1525,2149,29,1799258407]]},
 "5784030":{"name":"Keepers of the Crown","type":"game","prices":[[1798464030,2359,2949,20,1798826419]]},
-"5874030":{"name":"Survive The Squallies (Original Soundtrack)","type":"music","prices":[[1798464345,299,299,0]]}
+"5874030":{"name":"Survive The Squallies (Original Soundtrack)","type":"music","prices":[[1798464345,299,299,0]]},
+"5924030":{"name":"Wordy Wars Demo","type":"demo","prices":[[1798675395,0,0,0]]}
 }

@@ -220,6 +220,8 @@
 "5020760":{"name":"Kitchen Tidy","type":"game","prices":[[1798464035,1549,1549,0]]},
 "5100760":{"name":"Obolus","type":"game","prices":[[1798464140,1125,1125,0]]},
 "5190760":{"name":"Swarm Slasher Demo","type":"demo","prices":[[1798464348,0,0,0]]},
+"5270760":{"name":"Tetrilaunch","type":"game","prices":[[1798675229,772,909,15,1799172006]]},
+"5340760":{"name":"King of Highways","type":"game","prices":[[1798674874,1349,1349,0]]},
 "5350760":{"name":"ABBrew - Advanced Audiobook Converter","type":"software","prices":[[1798463689,4769,5299,10,1798567219],[1798588062,5299,5299,0]]},
 "5360760":{"name":"Ministry of Time Demo","type":"demo","prices":[[1798464095,0,0,0]]},
 "5370760":{"name":"Dicellion","type":"game","prices":[[1798463846,1875,1875,0]]},

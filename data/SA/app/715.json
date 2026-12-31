@@ -217,6 +217,7 @@
 "5167150":{"name":"Super Marble Machine","type":"game","prices":[[1798464342,909,909,0]]},
 "5187150":{"name":"CRACK & COLLECT Demo","type":"demo","prices":[[1798463810,0,0,0]]},
 "5197150":{"name":"Blend Hunter: Smoothie Bullet Heaven Demo","type":"demo","prices":[[1798463747,0,0,0]]},
+"5217150":{"name":"King's Descent","type":"game","prices":[[1798674874,1549,1549,0]]},
 "5227150":{"name":"Gladatora Demo","type":"demo","prices":[[1798463951,0,0,0]]},
 "5267150":{"name":"MUTARIUM: Mutant Aquarium Defense Demo","type":"demo","prices":[[1798464114,0,0,0]]},
 "5327150":{"name":"On My Watch","type":"game","prices":[[1798464146,1875,1875,0]]},
@@ -234,5 +235,6 @@
 "5647150":{"name":"Memory Games Trains Soundtrack","type":"music","prices":[[1798464087,1370,1370,0]]},
 "5667150":{"name":"MischKaribik","type":"game","prices":[[1798464095,1549,1549,0]]},
 "5737150":{"name":"Pixel Game Maker MV - Memory Cartridge: Nostalgic RPG Music Pack","type":"dlc","prices":[[1798464183,5299,5299,0]]},
-"5817150":{"name":"Cambell's Oddity Box - Out Of Data","type":"dlc","prices":[[1798463769,0,0,0]]}
+"5817150":{"name":"Cambell's Oddity Box - Out Of Data","type":"dlc","prices":[[1798463769,0,0,0]]},
+"6037150":{"name":"Hanoria Demo","type":"demo","prices":[[1798674807,0,0,0]]}
 }

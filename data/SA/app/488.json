@@ -240,7 +240,7 @@
 "5404880":{"name":"The Singular Ones Demo","type":"demo","prices":[[1798464398,0,0,0]]},
 "5424880":{"name":"Posthumors サウンドトラック","type":"music","prices":[[1798464192,1549,1549,0]]},
 "5454880":{"name":"Tending Demo","type":"demo","prices":[[1798464362,0,0,0]]},
-"5504880":{"name":"PenguinIsland","type":"game","prices":[[1798464169,517,609,15,1798653616]]},
+"5504880":{"name":"PenguinIsland","type":"game","prices":[[1798464169,517,609,15,1798653616],[1798675019,609,609,0]]},
 "5524880":{"name":"STOP FARMING US! Demo","type":"demo","prices":[[1798464331,0,0,0]]},
 "5534880":{"name":"Battlecar Survivors","type":"game","prices":[[1798463735,2149,2149,0]]},
 "5544880":{"name":"Ski Lines: Trail Map Soundtrack","type":"music","prices":[[1798464293,1549,1549,0]]},
@@ -248,5 +248,6 @@
 "5624880":{"name":"Blindsens","type":"game","prices":[[1798463747,2949,2949,0]]},
 "5664880":{"name":"Peggy Catch! Demo","type":"demo","prices":[[1798464169,0,0,0]]},
 "5684880":{"name":"Pixel Dungeon VR - S-Rank Hunter Blood Bundle","type":"dlc","prices":[[1798464183,5299,5299,0]]},
-"5774880":{"name":"Faryn Demo","type":"demo","prices":[[1798463911,0,0,0]]}
+"5774880":{"name":"Faryn Demo","type":"demo","prices":[[1798463911,0,0,0]]},
+"5824880":{"name":"Little Holy Mountain","type":"game","prices":[[1798674896,299,299,0]]}
 }

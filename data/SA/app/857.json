@@ -256,5 +256,6 @@
 "5588570":{"name":"My Cat Cafe Simulator","type":"game","prices":[[1798464114,2399,2399,0]]},
 "5608570":{"name":"Animal Clash Demo","type":"demo","prices":[[1798463705,0,0,0]]},
 "5658570":{"name":"Mandem Wars","type":"game","prices":[[1798464076,1549,1549,0]]},
-"5868570":{"name":"Memory Leak Demo","type":"demo","prices":[[1798464087,0,0,0]]}
+"5868570":{"name":"Memory Leak Demo","type":"demo","prices":[[1798464087,0,0,0]]},
+"6028570":{"name":"ATC with Friends Demo","type":"demo","prices":[[1798674534,0,0,0]]}
 }

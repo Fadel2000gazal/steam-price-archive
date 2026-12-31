@@ -49,7 +49,7 @@
 "1004100":{"name":"Chaos Caves","type":"game","prices":[[1798463782,418,1395,70,1799085600]]},
 "1014100":{"name":"Shivering Sky","type":"game","prices":[[1798464285,1395,1395,0]]},
 "1024100":{"name":"Adventures of Isabelle Fine: Murder on Rails","type":"game","prices":[[1798463691,275,275,0]]},
-"1064100":{"name":"Krakout challenge","type":"game","prices":[[1798464038,1795,1795,0]]},
+"1064100":{"name":"Krakout challenge","type":"game","prices":[[1798464038,1795,1795,0],[1798674879,718,1795,60,1799085600]]},
 "1074100":{"name":"探灵笔记-灵探小强·探灵特工队（附送29999灵币）","type":"dlc","prices":[[1798464544,320,1600,80,1799085600]]},
 "1124100":{"name":"Death angel - donation","type":"dlc","prices":[[1798463832,165,275,40,1799085600]]},
 "1134100":{"name":"Frozenheim","type":"game","prices":[[1798463937,1198,3995,70,1799085600]]},
@@ -263,5 +263,6 @@
 "5664100":{"name":"First Principles - 3D Graphs & Stages","type":"dlc","prices":[[1798463919,1549,1549,0]]},
 "5684100":{"name":"Ant Frontier Demo","type":"demo","prices":[[1798463708,0,0,0]]},
 "5734100":{"name":"Hungry Dancing Wizards Demo","type":"demo","prices":[[1798463995,0,0,0]]},
-"5814100":{"name":"Never Mined: The Rise of GPU Lord Demo","type":"demo","prices":[[1798464127,0,0,0]]}
+"5814100":{"name":"Never Mined: The Rise of GPU Lord Demo","type":"demo","prices":[[1798464127,0,0,0]]},
+"5834100":{"name":"Troll Tower: Save Christmas","type":"game","prices":[[1798675321,1619,1799,10,1799258433]]}
 }

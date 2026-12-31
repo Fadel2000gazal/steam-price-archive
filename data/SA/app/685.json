@@ -219,6 +219,7 @@
 "5116850":{"name":"Pray Your God!","type":"game","prices":[[1798464195,1200,1875,36,1799085600]]},
 "5136850":{"name":"import robots Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "5166850":{"name":"Hitobashira [人柱] Demo","type":"demo","prices":[[1798463987,0,0,0]]},
+"5216850":{"name":"The Big Cleanup: Hotel Palm Beach Demo","type":"demo","prices":[[1798675235,0,0,0]]},
 "5226850":{"name":"BlockScavenger Demo","type":"demo","prices":[[1798463749,0,0,0]]},
 "5246850":{"name":"Playrooms Demo","type":"demo","prices":[[1798464186,0,0,0]]},
 "5256850":{"name":"Harvest Overdrive Demo","type":"demo","prices":[[1798464532,0,0,0]]},
@@ -237,11 +238,12 @@
 "5506850":{"name":"Wolves In The Flock Demo","type":"demo","prices":[[1798464500,0,0,0]]},
 "5516850":{"name":"百夜炼诡录职业包-玄弓客","type":"dlc","prices":[[1798464556,517,609,15,1799085600]]},
 "5586850":{"name":"Zero Castle Demo","type":"demo","prices":[[1798464515,0,0,0]]},
-"5606850":{"name":"Decisive Waters","type":"game","prices":[[1798463835,3654,4299,15,1798653616]]},
+"5606850":{"name":"Decisive Waters","type":"game","prices":[[1798463835,3654,4299,15,1798653616],[1798674657,4299,4299,0]]},
 "5616850":{"name":"Growback Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "5636850":{"name":"Cambell's Oddity Box - Rhythm Drive","type":"dlc","prices":[[1798463769,0,0,0]]},
 "5656850":{"name":"Crush Club","type":"game","prices":[[1798463817,0,0,0]]},
 "5686850":{"name":"Mugen","type":"game","prices":[[1798464111,3249,3249,0]]},
 "5776850":{"name":"The Beauty's Plan - Mahjong Demo","type":"demo","prices":[[1798464368,0,0,0]]},
-"5846850":{"name":"Black Recoil","type":"game","prices":[[1798463744,0,0,0]]}
+"5846850":{"name":"Black Recoil","type":"game","prices":[[1798463744,0,0,0]]},
+"5906850":{"name":"SpookVac Demo","type":"demo","prices":[[1798675177,0,0,0]]}
 }

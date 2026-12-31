@@ -232,5 +232,6 @@
 "5570420":{"name":"GRASS.EXE SUPPORTER PACK","type":"dlc","prices":[[1798463961,548,609,10,1799085600]]},
 "5600420":{"name":"CrazyVolleyball Demo","type":"demo","prices":[[1798463812,0,0,0]]},
 "5820420":{"name":"BAUSFIGHT Demo","type":"demo","prices":[[1798463735,0,0,0]]},
-"5850420":{"name":"Orrery Demo","type":"demo","prices":[[1798464155,0,0,0]]}
+"5850420":{"name":"Orrery Demo","type":"demo","prices":[[1798464155,0,0,0]]},
+"6040420":{"name":"Crash Cars Demo","type":"demo","prices":[[1798674633,0,0,0]]}
 }

@@ -211,7 +211,7 @@
 "4861250":{"name":"VLCNP Story Demo","type":"demo","prices":[[1798464469,0,0,0]]},
 "4871250":{"name":"Night On Demo","type":"demo","prices":[[1798464129,0,0,0]]},
 "4891250":{"name":"Don't Make a Sound Demo","type":"demo","prices":[[1798463856,0,0,0]]},
-"4911250":{"name":"(Spell+Fract) * Demo","type":"demo","prices":[[1798463675,0,0,0]]},
+"4911250":{"name":"(Spell+Fract) * Demo","type":"demo","prices":[[1798463675,0,0,0],[1798675482,null]]},
 "4941250":{"name":"Fantasy Grounds - Pathfinder RPG - Pathfinder Module: Feast of Ravenmoor","type":"dlc","prices":[[1798463906,5849,5849,0]]},
 "4951250":{"name":"Lucky Pocket Demo","type":"demo","prices":[[1798464065,0,0,0]]},
 "4961250":{"name":"The Rookie Prince's Defense Trials","type":"game","prices":[[1798464524,1084,1549,30,1799085600]]},

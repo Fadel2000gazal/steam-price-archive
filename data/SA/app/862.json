@@ -264,5 +264,7 @@
 "5808620":{"name":"KeyPet - Niu Da Chuan","type":"dlc","prices":[[1798464030,460,460,0]]},
 "5848620":{"name":"Framework Zero: The Breach Demo","type":"demo","prices":[[1798463932,0,0,0]]},
 "5868620":{"name":"AimPunk Demo","type":"demo","prices":[[1798463696,0,0,0]]},
-"5878620":{"name":"NULLSTRIDE Demo","type":"demo","prices":[[1798464140,0,0,0]]}
+"5878620":{"name":"NULLSTRIDE Demo","type":"demo","prices":[[1798464140,0,0,0]]},
+"5998620":{"name":"Tabletop Rogue Playing Game Demo","type":"demo","prices":[[1798675215,0,0,0]]},
+"6028620":{"name":"Miraterra Chronicle Demo","type":"demo","prices":[[1798674940,0,0,0]]}
 }

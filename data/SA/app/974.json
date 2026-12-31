@@ -216,7 +216,7 @@
 "4439740":{"name":"Mechs V Kaijus 2 Demo","type":"demo","prices":[[1798464084,0,0,0]]},
 "4449740":{"name":"REWOUND","type":"game","prices":[[1798464231,976,1149,15,1799085600]]},
 "4489740":{"name":"RPG Developer Bakin EVFX Stormforge","type":"dlc","prices":[[1798464247,4095,4095,0]]},
-"4519740":{"name":"Trips'n'Traps Demo","type":"demo","prices":[[1798464444,0,0,0]]},
+"4519740":{"name":"Trips'n'Traps Demo","type":"demo","prices":[[1798464444,0,0,0],[1798675482,null]]},
 "4539740":{"name":"Ranch Simulator: Highland Cows Pack - Build, Farm, Hunt","type":"dlc","prices":[[1798464215,609,909,33,1799085600]]},
 "4549740":{"name":"hunted in the darkness.","type":"game","prices":[[1798463995,490,981,50,1799085600]]},
 "4559740":{"name":"EXSTETRA - Item Set","type":"dlc","prices":[[1798464524,1214,1349,10,1799085600]]},
