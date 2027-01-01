@@ -59,9 +59,11 @@
 "98409":{"name":"Void Step - Outpath","type":"bundle","prices":[[1798464158,934,4584,80,1799085600]]},
 "108402":{"name":"Beat Bounce & Note Bounce","type":"bundle","prices":[[1798464076,7342,9179,20,1799085600]]},
 "108403":{"name":"24 Killers & Danchi Days","type":"bundle","prices":[[1798463677,3688,7014,47,1799085600]]},
-"108407":{"name":"Serhat Arslan – Pixel Art Adventure Collection","type":"bundle","prices":[[1798463740,6807,8028,15,1798480829],[1798497100,6939,8028,14,1798740042]]},
+"108407":{"name":"Serhat Arslan – Pixel Art Adventure Collection","type":"bundle","prices":[[1798463740,6807,8028,15,1798480829],[1798497100,6939,8028,14,1798740042],[1798760787,7377,8028,8,1799172055]]},
 "108408":{"name":"Berry Bury Berry x Click Clock","type":"bundle","prices":[[1798463740,2087,3101,33,1798480850],[1798497100,2393,3101,23,1799085600]]},
 "108409":{"name":"Gallery Organizer × Let It Snow","type":"bundle","prices":[[1798463943,2914,3186,9,1799085600]]},
 "118405":{"name":"MELT.exe x Find The Box","type":"bundle","prices":[[1798674747,2597,2977,13,1799085600]]},
-"118406":{"name":"MELT.exe x Sort The Mart","type":"bundle","prices":[[1798674928,3238,3778,14,1798740029]]}
+"118406":{"name":"MELT.exe x Sort The Mart","type":"bundle","prices":[[1798674928,3238,3778,14,1798740029],[1798761129,3562,3778,6,1799085612]]},
+"118407":{"name":"MELT.exe x Stellarite Miner","type":"bundle","prices":[[1798761129,2433,2977,18,1799085600]]},
+"118408":{"name":"MELT.exe x Christmas Castle Tidy Up Together","type":"bundle","prices":[[1798760835,3337,3553,6,1799085612]]}
 }

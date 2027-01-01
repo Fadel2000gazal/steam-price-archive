@@ -268,5 +268,7 @@
 "5629260":{"name":"Used Car Empire Demo","type":"demo","prices":[[1798464461,0,0,0]]},
 "5679260":{"name":"Echoes of Liangzhou","type":"game","prices":[[1798463874,0,0,0]]},
 "5809260":{"name":"Cambell's Oddity Box - Swordstress","type":"dlc","prices":[[1798463769,0,0,0]]},
-"5879260":{"name":"The Adventurer's Guild Idler - Supporter Pack","type":"dlc","prices":[[1798464365,681,909,25,1798826402]]}
+"5819260":{"name":"Pluck Off","type":"game","prices":[[1798761225,935,1199,22,1799949612]]},
+"5879260":{"name":"The Adventurer's Guild Idler - Supporter Pack","type":"dlc","prices":[[1798464365,681,909,25,1798826402]]},
+"6039260":{"name":"Spirit Oath Demo","type":"demo","prices":[[1798761352,0,0,0]]}
 }

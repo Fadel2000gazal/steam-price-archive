@@ -41,7 +41,7 @@
 "957330":{"name":"Fantasy Grounds - Saints and Heroes, Volume 8 (Token Pack)","type":"dlc","prices":[[1798463909,1995,1995,0]]},
 "967330":{"name":"Starfighter: Infinity","type":"game","prices":[[1798464325,3495,3495,0]]},
 "977330":{"name":"Badminton Warrior Demo","type":"demo","prices":[[1798463728,0,0,0]]},
-"987330":{"name":"Street Outlaws: The List","type":"game","prices":[[1798464333,349,3495,90,1798477200],[1798497767,3495,3495,0]]},
+"987330":{"name":"Street Outlaws: The List","type":"game","prices":[[1798464333,349,3495,90,1798477200],[1798497767,3495,3495,0],[1798761604,null]]},
 "1037330":{"name":"Senpai Teaches Me Japanese","type":"game","prices":[[1798464276,995,995,0]]},
 "1087330":{"name":"Royal Merchant","type":"game","prices":[[1798464247,188,1349,86,1799085600]]},
 "1097330":{"name":"Fork Knights","type":"game","prices":[[1798463930,0,0,0]]},
@@ -258,7 +258,7 @@
 "5637330":{"name":"Go There, Build That Demo","type":"demo","prices":[[1798463953,0,0,0]]},
 "5647330":{"name":"Sort Them Pebbles Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "5687330":{"name":"Plushy Store Tidy Up - Shop Shift","type":"dlc","prices":[[1798464189,299,299,0]]},
-"5777330":{"name":"Dieselpunk - Vulcan Elite Battle Contract","type":"dlc","prices":[[1798464081,2744,3049,10,1798740029]]},
+"5777330":{"name":"Dieselpunk - Vulcan Elite Battle Contract","type":"dlc","prices":[[1798464081,2744,3049,10,1798740029],[1798761126,3049,3049,0]]},
 "5847330":{"name":"Medieval Waves Demo","type":"demo","prices":[[1798464084,0,0,0]]},
 "5877330":{"name":"Comboneko Demo","type":"demo","prices":[[1798464541,0,0,0]]}
 }

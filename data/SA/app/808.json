@@ -289,5 +289,6 @@
 "5718080":{"name":"Global Breach","type":"game","prices":[[1798463951,929,1549,40,1799344847]]},
 "5768080":{"name":"Gardenkin Demo","type":"demo","prices":[[1798463945,0,0,0]]},
 "5778080":{"name":"Still Ticking: Cozy Clock Repair Demo","type":"demo","prices":[[1798464331,0,0,0]]},
-"5808080":{"name":"Edgehold Demo","type":"demo","prices":[[1798463877,0,0,0]]}
+"5808080":{"name":"Edgehold Demo","type":"demo","prices":[[1798463877,0,0,0]]},
+"5918080":{"name":"Pitch-Shift","type":"game","prices":[[1798761219,0,0,0]]}
 }

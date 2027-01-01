@@ -171,6 +171,7 @@
 "3810480":{"name":"Retro Meadow","type":"game","prices":[[1798464229,1195,1195,0]]},
 "3850480":{"name":"Straif","type":"game","prices":[[1798464333,0,0,0]]},
 "3920480":{"name":"Luxenglobe: The Final Game","type":"game","prices":[[1798464067,0,0,0]]},
+"3950480":{"name":"Odd Eggs","type":"game","prices":[[1798761570,3749,3749,0]]},
 "3970480":{"name":"Petting Lover","type":"game","prices":[[1798464172,0,0,0]]},
 "3990480":{"name":"Hurricane Heroes","type":"game","prices":[[1798463995,0,0,0]]},
 "4000480":{"name":"Boffins History Quiz Reel","type":"game","prices":[[1798463752,183,525,65,1799085600]]},
@@ -243,5 +244,6 @@
 "5770480":{"name":"Polybreaker Demo","type":"demo","prices":[[1798464192,0,0,0]]},
 "5780480":{"name":"NAIRI: Rising Tide – Digital Artbook","type":"dlc","prices":[[1798464121,1799,1799,0]]},
 "5820480":{"name":"Finheritance Demo","type":"demo","prices":[[1798463919,0,0,0]]},
+"5830480":{"name":"ChessAbsurd","type":"game","prices":[[1798760832,959,1199,20,1799344804]]},
 "5920480":{"name":"Draw & Dynamite Demo","type":"demo","prices":[[1798463861,0,0,0]]}
 }

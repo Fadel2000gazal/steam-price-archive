@@ -251,5 +251,6 @@
 "5560970":{"name":"TASK BAR & DRAGONS - Fusion Recipe: King Flamie & Friends Set","type":"dlc","prices":[[1798464357,1199,1199,0]]},
 "5590970":{"name":"Octo Reticula - Desert Mountains","type":"game","prices":[[1798464143,0,0,0]]},
 "5670970":{"name":"Santa Ate My Friends: Christmas Together","type":"game","prices":[[1798464264,1084,1549,30,1799172053]]},
-"5690970":{"name":"Ouch! My balls! Demo","type":"demo","prices":[[1798464155,0,0,0]]}
+"5690970":{"name":"Ouch! My balls! Demo","type":"demo","prices":[[1798464155,0,0,0]]},
+"5830970":{"name":"Cold Blood","type":"game","prices":[[1798760845,1084,1549,30,1799863255]]}
 }

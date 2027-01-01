@@ -197,7 +197,7 @@
 "3588050":{"name":"Valiant Villagers","type":"game","prices":[[1798464461,3295,3295,0]]},
 "3618050":{"name":"Hotel Security","type":"game","prices":[[1798463993,995,995,0]]},
 "3668050":{"name":"FIND KITTENS 3: Steampunk - Coloring Book","type":"dlc","prices":[[1798463919,211,315,33,1799085600]]},
-"3688050":{"name":"Next Lane","type":"game","prices":[[1798464129,0,0,0]]},
+"3688050":{"name":"Air & Ashes","type":"game","prices":[[1798464129,0,0,0]]},
 "3698050":{"name":"Remembering Emily - Mystery visual novel","type":"game","prices":[[1798464226,574,1149,50,1799085600]]},
 "3728050":{"name":"I commissioned some pigeons 2","type":"game","prices":[[1798463998,597,995,40,1799085600]]},
 "3738050":{"name":"The Ice Cream Culprit","type":"game","prices":[[1798464380,0,0,0]]},
@@ -263,7 +263,7 @@
 "5368050":{"name":"Daycare Simulator","type":"game","prices":[[1798463830,2699,2699,0]]},
 "5378050":{"name":"Darkest Path Demo","type":"demo","prices":[[1798463827,0,0,0]]},
 "5388050":{"name":"Riggin Farm: Raw Land to Riches Demo","type":"demo","prices":[[1798464231,0,0,0]]},
-"5488050":{"name":"Burning Mountain and Sea: Kunlun Mirror Array","type":"game","prices":[[1798463764,727,909,20,1798740030]]},
+"5488050":{"name":"Burning Mountain and Sea: Kunlun Mirror Array","type":"game","prices":[[1798463764,727,909,20,1798740030],[1798760812,909,909,0]]},
 "5498050":{"name":"The Ash Remembers – Hero Skin: Veyl the Runeburner","type":"dlc","prices":[[1798464365,1084,1549,30,1799085600]]},
 "5508050":{"name":"摸鱼修个仙","type":"game","prices":[[1798464544,1799,1799,0]]},
 "5518050":{"name":"Find The ZTA VI CD","type":"game","prices":[[1798463919,0,0,0]]},
@@ -275,5 +275,6 @@
 "5768050":{"name":"2045: Drone Aces Demo","type":"demo","prices":[[1798463677,0,0,0]]},
 "5778050":{"name":"Apple Crumble Soundtrack","type":"music","prices":[[1798463710,1199,1199,0]]},
 "5848050":{"name":"Corrupta Demo","type":"demo","prices":[[1798463807,0,0,0]]},
+"5908050":{"name":"Traces of the Unknown Demo","type":"demo","prices":[[1798761467,0,0,0]]},
 "5998050":{"name":"皮格马利与腐朽国度 Demo","type":"demo","prices":[[1798589041,0,0,0]]}
 }

@@ -277,7 +277,8 @@
 "5589930":{"name":"Sasurai Shoujo wa Kaze no Fukumama","type":"game","prices":[[1798675121,1799,1799,0]]},
 "5609930":{"name":"Up, Up! Neon Stairs: Mjolnir Supporter Pack","type":"dlc","prices":[[1798464458,1502,1502,0]]},
 "5679930":{"name":"Golden Spoon Demo","type":"demo","prices":[[1798463956,0,0,0]]},
-"5709930":{"name":"Eat First Demo","type":"demo","prices":[[1798463874,0,0,0]]},
+"5709930":{"name":"Eat First Demo","type":"demo","prices":[[1798463874,0,0,0],[1798761604,null]]},
 "5719930":{"name":"HordeNight 1996 Demo","type":"demo","prices":[[1798463990,0,0,0]]},
-"5769930":{"name":"Not Covered Demo","type":"demo","prices":[[1798464137,0,0,0]]}
+"5769930":{"name":"Not Covered Demo","type":"demo","prices":[[1798464137,0,0,0]]},
+"5899930":{"name":"Strato Alto Soundtrack","type":"music","prices":[[1798761370,559,699,20,1799949649]]}
 }

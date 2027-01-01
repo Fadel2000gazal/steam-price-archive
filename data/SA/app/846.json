@@ -197,7 +197,7 @@
 "3828460":{"name":"Q REMASTERED Original Soundtrack Vol.2","type":"music","prices":[[1798464209,262,525,50,1799085600]]},
 "3838460":{"name":"Lore of Luvarith: The Hollow Crown","type":"game","prices":[[1798464062,2189,3649,40,1799085600]]},
 "3848460":{"name":"星宇战舰 Astral-Battlecraft","type":"game","prices":[[1798464547,1349,1349,0]]},
-"3908460":{"name":"Supermrket: Zoo","type":"dlc","prices":[[1798464345,299,299,0]]},
+"3908460":{"name":"Supermrket: Zoo","type":"dlc","prices":[[1798464345,299,299,0],[1798761381,609,609,0]]},
 "3968460":{"name":"Rotminers: Escape or Die","type":"game","prices":[[1798464247,795,795,0]]},
 "3978460":{"name":"NO WAY DOWN","type":"game","prices":[[1798464135,262,525,50,1799085600]]},
 "4018460":{"name":"Treasure Drop: Algae Valley DLC","type":"dlc","prices":[[1798464440,262,525,50,1799085600]]},
@@ -259,6 +259,7 @@
 "5558460":{"name":"Fantasy Grounds - The Slumbering Tsar Saga","type":"dlc","prices":[[1798463909,5299,5299,0]]},
 "5568460":{"name":"Chicago Chronicles Compilation","type":"game","prices":[[1798463784,0,0,0]]},
 "5598460":{"name":"THE MODEL WAR Demo","type":"demo","prices":[[1798464389,0,0,0]]},
+"5608460":{"name":"Nostaltica","type":"game","prices":[[1798761182,2654,2949,10,1799949630]]},
 "5638460":{"name":"Get Off My Slope! Demo","type":"demo","prices":[[1798463948,0,0,0]]},
 "5658460":{"name":"Not Sunk Yet!","type":"game","prices":[[1798464137,2399,2399,0]]}
 }

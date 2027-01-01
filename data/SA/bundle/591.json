@@ -48,7 +48,7 @@
 "85914":{"name":"ECHO Pro Edition","type":"bundle","prices":[[1798463874,10812,12013,10,1799085600]]},
 "85916":{"name":"Alembic X Sandtrix+","type":"bundle","prices":[[1798463698,2843,3554,20,1799085600]]},
 "95915":{"name":"Monster and Snakes 1.1 and Cooking Witch","type":"bundle","prices":[[1798463805,482,840,43,1799085600]]},
-"95916":{"name":"Kick The Piñata! X No Blink Allowed","type":"bundle","prices":[[1798464030,1672,1672,0]]},
+"95916":{"name":"Kick The Piñata! X No Blink Allowed","type":"bundle","prices":[[1798464030,1672,1672,0],[1798761078,1514,1672,9,1799949600]]},
 "95917":{"name":"The Ink Master","type":"bundle","prices":[[1798463827,1919,2559,25,1799085600]]},
 "95918":{"name":"Go With the Hole","type":"bundle","prices":[[1798463749,1843,2608,29,1799085600]]},
 "95919":{"name":"Kachow Kart Racing + Go-Kart Simulator","type":"bundle","prices":[[1798463953,1294,1420,9,1798999200]]},
@@ -57,5 +57,5 @@
 "105917":{"name":"Too Many Roaches x Void Miner","type":"bundle","prices":[[1798464426,2028,2503,19,1799085600]]},
 "105918":{"name":"Too Many Roaches x Mycelarium","type":"bundle","prices":[[1798464117,2439,2788,13,1799085600]]},
 "105919":{"name":"Too Many Roaches x Lumberjacked","type":"bundle","prices":[[1798464067,2028,2333,13,1799085600]]},
-"115913":{"name":"Plushy Store Tidy Up x Seaside Treasures","type":"bundle","prices":[[1798464189,2577,3373,24,1798740053]]}
+"115913":{"name":"Plushy Store Tidy Up x Seaside Treasures","type":"bundle","prices":[[1798464189,2577,3373,24,1798740053],[1798761228,3009,3373,11,1799085600]]}
 }

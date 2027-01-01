@@ -263,7 +263,7 @@
 "5348500":{"name":"Sidetrack — Tiny Trains for Your Desktop","type":"game","prices":[[1798464288,1006,1549,35,1799085600]]},
 "5358500":{"name":"Revving: Engine Simulator","type":"game","prices":[[1798464231,0,0,0]]},
 "5408500":{"name":"Кошка или Картошка на Рабочем Столе Demo","type":"demo","prices":[[1798464521,0,0,0]]},
-"5418500":{"name":"Kingdom Cometh","type":"game","prices":[[1798464032,3749,3749,0]]},
+"5418500":{"name":"Kingdom Cometh","type":"game","prices":[[1798464032,3749,3749,0],[1798761081,2949,2949,0]]},
 "5438500":{"name":"请在正确答案处咬下 Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "5448500":{"name":"Esport Manager: Last Pick Demo","type":"demo","prices":[[1798463887,0,0,0]]},
 "5488500":{"name":"Magisword Knight Demo","type":"demo","prices":[[1798464073,0,0,0]]},
@@ -279,5 +279,6 @@
 "5768500":{"name":"Lancet & Linen Demo","type":"demo","prices":[[1798464040,0,0,0]]},
 "5778500":{"name":"Seed the Planet Demo","type":"demo","prices":[[1798464273,0,0,0]]},
 "5798500":{"name":"Fab Spool","type":"game","prices":[[1798497269,2294,2699,15,1799085639]]},
-"5858500":{"name":"Animal Hunters - Fairy Wings","type":"dlc","prices":[[1798463705,909,909,0]]}
+"5858500":{"name":"Animal Hunters - Fairy Wings","type":"dlc","prices":[[1798463705,909,909,0]]},
+"5888500":{"name":"Space Aces","type":"game","prices":[[1798761347,0,0,0]]}
 }

@@ -199,7 +199,7 @@
 "4190000":{"name":"Bit Breaker","type":"game","prices":[[1798463744,696,995,30,1799085600]]},
 "4210000":{"name":"Platform Terror","type":"game","prices":[[1798464186,0,0,0]]},
 "4270000":{"name":"traveler of Y","type":"game","prices":[[1798464440,224,2249,90,1799085600]]},
-"4280000":{"name":"星渊勇者 StarAbyss Heroes Demo","type":"demo","prices":[[1798464547,0,0,0]]},
+"4280000":{"name":"星渊勇者 StarAbyss Heroes Demo","type":"demo","prices":[[1798464547,0,0,0],[1798761604,null]]},
 "4300000":{"name":"Donna Survivors","type":"game","prices":[[1798463856,198,795,75,1799085600]]},
 "4310000":{"name":"Subjectivation Demo","type":"demo","prices":[[1798464336,0,0,0]]},
 "4320000":{"name":"Whisk Demo","type":"demo","prices":[[1798464491,0,0,0]]},
@@ -232,7 +232,7 @@
 "5070000":{"name":"The Divided Demo","type":"demo","prices":[[1798464374,0,0,0]]},
 "5080000":{"name":"Morgenrot","type":"game","prices":[[1798464106,1174,2349,50,1799085600]]},
 "5100000":{"name":"Couchpit Demo","type":"demo","prices":[[1798463810,0,0,0]]},
-"5170000":{"name":"Tainted Tide","type":"game","prices":[[1798464354,3749,3749,0]]},
+"5170000":{"name":"Tainted Tide","type":"game","prices":[[1798464354,3749,3749,0],[1798761391,1874,3749,50,1799967600]]},
 "5180000":{"name":"PixelPainter 95 Demo","type":"demo","prices":[[1798464183,0,0,0]]},
 "5200000":{"name":"TreeShapers: Cozy Botany Sim","type":"game","prices":[[1798464440,2149,2149,0]]},
 "5230000":{"name":"Splash Park Tycoon","type":"game","prices":[[1798464316,0,0,0]]},
@@ -257,7 +257,7 @@
 "5580000":{"name":"Exponata Soundtrack","type":"music","prices":[[1798463896,0,0,0]]},
 "5590000":{"name":"Lily's Little Golf Game","type":"game","prices":[[1798464054,1199,1199,0]]},
 "5650000":{"name":"RunGun Riot Demo","type":"demo","prices":[[1798464258,0,0,0]]},
-"5660000":{"name":"KYIV 2027","type":"game","prices":[[1798464038,3974,5299,25,1798740028]]},
+"5660000":{"name":"KYIV 2027","type":"game","prices":[[1798464038,3974,5299,25,1798740028],[1798761086,5299,5299,0]]},
 "5680000":{"name":"Milky On Air","type":"game","prices":[[1798464092,1549,1549,0]]},
 "5780000":{"name":"Tower vs Zombies Demo","type":"demo","prices":[[1798464429,0,0,0]]}
 }

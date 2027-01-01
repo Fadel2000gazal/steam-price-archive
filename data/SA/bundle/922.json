@@ -42,7 +42,7 @@
 "89227":{"name":"Operator8 X Burkina Faso: Radical Insurgency","type":"bundle","prices":[[1798464152,1551,4021,61,1799085600]]},
 "89228":{"name":"Dicey Bugs x Decklings","type":"bundle","prices":[[1798463835,2940,4612,36,1799085600]]},
 "89229":{"name":"Isle of Swaps x Decklings","type":"bundle","prices":[[1798463835,3840,5912,35,1799085600]]},
-"99220":{"name":"Bogosort x No Blink Allowed","type":"bundle","prices":[[1798463752,1870,1870,0]]},
+"99220":{"name":"Bogosort x No Blink Allowed","type":"bundle","prices":[[1798463752,1870,1870,0],[1798760799,1712,1870,8,1799949600]]},
 "99221":{"name":"Package Piles X At Once, My Lord!","type":"bundle","prices":[[1798463720,1821,2428,25,1799085600]]},
 "99223":{"name":"Rolls and Dungeons & Little Kingdom RTS","type":"bundle","prices":[[1798464057,1204,2375,49,1799085600]]},
 "99224":{"name":"Slice Of Fortune x Fleshborn","type":"bundle","prices":[[1798463925,3328,3328,0]]},
@@ -50,5 +50,7 @@
 "99226":{"name":"Rolls and Dungeons & Moonlight Chess","type":"bundle","prices":[[1798464106,1423,2931,51,1799085600]]},
 "99227":{"name":"Gold Mining Simulator - Definitive Edition and Car Mechanic Simulator 2018","type":"bundle","prices":[[1798463772,5700,11514,50,1799085600]]},
 "99228":{"name":"Gold Mining Simulator - Definitive Edition and Ore Factory Squad","type":"bundle","prices":[[1798463956,7543,10776,30,1799085600]]},
-"99229":{"name":"Rolls and Dungeons & Kingdoms vs Zombies","type":"bundle","prices":[[1798464032,2200,3143,30,1799085600]]}
+"99229":{"name":"Rolls and Dungeons & Kingdoms vs Zombies","type":"bundle","prices":[[1798464032,2200,3143,30,1799085600]]},
+"119221":{"name":"MELT.exe x Tidy Up! Christmas Workshop","type":"bundle","prices":[[1798761129,3586,4093,12,1799085612]]},
+"119223":{"name":"MELT.exe x Cloudy with a Chance of Kittens","type":"bundle","prices":[[1798760843,3526,3742,6,1799085612]]}
 }

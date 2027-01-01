@@ -41,7 +41,7 @@
 "96020":{"name":"FlipFight + Fighter Pack","type":"bundle","prices":[[1798463925,415,831,50,1799085600]]},
 "96021":{"name":"Corporate Cultists","type":"bundle","prices":[[1798463700,2011,2886,30,1799085600]]},
 "96022":{"name":"Balls & Brawls Collection","type":"bundle","prices":[[1798464290,4132,8264,50,1799085600]]},
-"96023":{"name":"Black Sea Studios Collection","type":"bundle","prices":[[1798463747,6523,9355,30,1799085600]]},
+"96023":{"name":"Black Sea Studios Collection","type":"bundle","prices":[[1798463747,6523,9355,30,1799085600],[1798760795,9962,12794,22,1799085600]]},
 "96024":{"name":"Delve Deeper","type":"bundle","prices":[[1798463691,6073,6748,10,1799085600]]},
 "96026":{"name":"Buy Legacy of Defense x Anvira: Forge Defense","type":"bundle","prices":[[1798463710,1855,2829,34,1799085600]]},
 "96027":{"name":"Creator's Toolkit","type":"bundle","prices":[[1798463820,1346,1923,30,1799085600]]},
@@ -50,6 +50,6 @@
 "116022":{"name":"Sort The Mons × BOO & BONES","type":"bundle","prices":[[1798463754,2518,2518,0]]},
 "116024":{"name":"Sort The Mons × Eastenberg's Library","type":"bundle","prices":[[1798464038,2914,3238,10,1798653655],[1798674882,3238,3238,0]]},
 "116025":{"name":"Sort The Mons × Penguin Shop","type":"bundle","prices":[[1798497583,1647,2026,19,1799690421]]},
-"116027":{"name":"Sort The Mons × Sort the Beavers","type":"bundle","prices":[[1798464308,1407,1627,14,1798740002]]},
+"116027":{"name":"Sort The Mons × Sort the Beavers","type":"bundle","prices":[[1798464308,1407,1627,14,1798740002],[1798761344,1627,1627,0]]},
 "116028":{"name":"Planet Harvester x JUST SHOVEL IT!","type":"bundle","prices":[[1798464025,3067,3778,19,1799085600]]}
 }

@@ -177,6 +177,7 @@
 "3799340":{"name":"MARKSMAN VR Demo","type":"demo","prices":[[1798464076,0,0,0]]},
 "3809340":{"name":"星天へ発つ日","type":"game","prices":[[1798464547,1500,1875,20,1799085600]]},
 "3829340":{"name":"Hotel Hideaway: Avatar & Chat","type":"game","prices":[[1798463993,0,0,0]]},
+"3839340":{"name":"HEROIC PVP ONLINE","type":"game","prices":[[1798761027,0,0,0]]},
 "3889340":{"name":"Trails in the Sky 1st Chapter - Droplet Set 1","type":"dlc","prices":[[1798464432,663,663,0]]},
 "3899340":{"name":"Trainz Plus DLC - CP ES44AC 8760-8839","type":"dlc","prices":[[1798464438,1203,2675,55,1799085600]]},
 "3919340":{"name":"Eco Volunteer","type":"game","prices":[[1798463874,2286,3049,25,1799085600]]},
@@ -258,5 +259,6 @@
 "5679340":{"name":"PLEASE CONFIRM THE DECEASED Soundtrack","type":"music","prices":[[1798464186,609,609,0]]},
 "5789340":{"name":"Swarmy Ramy Demo","type":"demo","prices":[[1798464348,0,0,0]]},
 "5819340":{"name":"Sakura Exchange: A Thai in Japan Demo","type":"demo","prices":[[1798464261,0,0,0]]},
-"5829340":{"name":"Light Speed Desert","type":"game","prices":[[1798588469,0,0,0]]}
+"5829340":{"name":"Light Speed Desert","type":"game","prices":[[1798588469,0,0,0]]},
+"5869340":{"name":"Warring States: Path of Power Demo","type":"demo","prices":[[1798761575,0,0,0]]}
 }

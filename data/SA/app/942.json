@@ -226,11 +226,13 @@
 "5509420":{"name":"앨로이스 택틱스(ALOES Tactics)","type":"game","prices":[[1798464567,359,1199,70,1799085600]]},
 "5519420":{"name":"Komorebi Slime Ranch","type":"game","prices":[[1798464035,1199,1199,0]]},
 "5539420":{"name":"Raisin Universe","type":"game","prices":[[1798464215,2399,2399,0]]},
+"5549420":{"name":"ZOO CATCHER / SUNSHARD FARM","type":"game","prices":[[1798761550,909,909,0]]},
 "5589420":{"name":"Mini Crime City - Frog Pack","type":"dlc","prices":[[1798464095,609,609,0]]},
 "5629420":{"name":"FYOF: I Swear I Didn't Download That: Delete Please","type":"dlc","prices":[[1798463940,0,0,0]]},
 "5659420":{"name":"ABYSSAL OVERLOAD","type":"game","prices":[[1798463689,727,909,20,1798653651],[1798674498,909,909,0]]},
 "5669420":{"name":"BENEATH PARADISE Demo","type":"demo","prices":[[1798463740,0,0,0]]},
 "5689420":{"name":"Elemental Shifter Demo","type":"demo","prices":[[1798463880,0,0,0]]},
 "5789420":{"name":"Pocket Post. Demo","type":"demo","prices":[[1798464189,0,0,0]]},
+"5949420":{"name":"Aquavale Demo","type":"demo","prices":[[1798760757,0,0,0]]},
 "5999420":{"name":"Technically Heroes Demo","type":"demo","prices":[[1798675225,0,0,0]]}
 }

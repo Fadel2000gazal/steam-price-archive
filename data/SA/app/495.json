@@ -247,5 +247,6 @@
 "5544950":{"name":"Starward Protocol","type":"game","prices":[[1798464325,609,609,0]]},
 "5654950":{"name":"Texas Hold'em Coach","type":"game","prices":[[1798464362,1079,1199,10,1798999208]]},
 "5734950":{"name":"100 Sloths in Xmas Village","type":"game","prices":[[1798463675,551,551,0]]},
-"5774950":{"name":"Promise Everything","type":"game","prices":[[1798464201,4504,5299,15,1799344803]]}
+"5774950":{"name":"Promise Everything","type":"game","prices":[[1798464201,4504,5299,15,1799344803]]},
+"6044950":{"name":"Pizzeria Simulator Demo","type":"demo","prices":[[1798761222,0,0,0]]}
 }

@@ -1,7 +1,7 @@
 {
 "259220":{"name":"Hacker Evolution Duality: Hardcore Package Part 2 DLC","type":"dlc","prices":[[1798463969,183,525,65,1799085600]]},
 "289220":{"name":"BorderZone","type":"game","prices":[[1798463754,181,909,80,1799085600]]},
-"349220":{"name":"The Black Watchmen","type":"game","prices":[[1798464368,2195,2195,0]]},
+"349220":{"name":"The Black Watchmen","type":"game","prices":[[1798464368,2195,2195,0],[1798761405,548,2195,75,1799085600]]},
 "359220":{"name":"MX vs. ATV Unleashed","type":"game","prices":[[1798464114,825,3300,75,1799085600]]},
 "389220":{"name":"Maximum Override","type":"game","prices":[[1798464081,412,1650,75,1799085600]]},
 "429220":{"name":"FullBlast","type":"game","prices":[[1798463937,597,1195,50,1799085600]]},
@@ -265,6 +265,7 @@
 "5649220":{"name":"Memory Games Spring Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5779220":{"name":"Incremental Boss Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "5849220":{"name":"Rodentonomics Demo","type":"demo","prices":[[1798464240,0,0,0]]},
+"5899220":{"name":"The Boss is Coming","type":"game","prices":[[1798761405,0,0,0]]},
 "5919220":{"name":"Server-Admin Simulator - Orbit","type":"dlc","prices":[[1798588721,909,909,0]]},
 "5969220":{"name":"The Mask Assassin Demo","type":"demo","prices":[[1798464389,0,0,0]]}
 }

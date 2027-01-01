@@ -254,5 +254,7 @@
 "5628310":{"name":"Animal Sokoban Endless Demo","type":"demo","prices":[[1798463705,0,0,0]]},
 "5648310":{"name":"Memory Games Flies Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5698310":{"name":"Frontier Carnage Demo","type":"demo","prices":[[1798463935,0,0,0]]},
-"5808310":{"name":"Yarn Tidy Up Demo","type":"demo","prices":[[1798464509,0,0,0]]}
+"5788310":{"name":"Santa’s Candy Factory Rampage","type":"game","prices":[[1798761302,727,909,20,1799949641]]},
+"5808310":{"name":"Yarn Tidy Up Demo","type":"demo","prices":[[1798464509,0,0,0]]},
+"5828310":{"name":"Tiny Aquarium","type":"game","prices":[[1798761456,727,909,20,1799949626]]}
 }

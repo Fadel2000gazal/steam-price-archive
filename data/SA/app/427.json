@@ -261,7 +261,8 @@
 "5554270":{"name":"Hero DLC","type":"dlc","prices":[[1798463980,1549,1549,0]]},
 "5584270":{"name":"ARSENAL FORGE Demo","type":"demo","prices":[[1798463715,0,0,0]]},
 "5594270":{"name":"Hirelings Demo","type":"demo","prices":[[1798463987,0,0,0]]},
+"5614270":{"name":"Mafia Deal Demo","type":"demo","prices":[[1798761115,0,0,0]]},
 "5624270":{"name":"Star Courier","type":"game","prices":[[1798464322,1529,1799,15,1799344820]]},
-"5694270":{"name":"Sawedoffmysteries: The Dead of Mercy Crossing","type":"game","prices":[[1798464267,545,909,40,1798740016]]},
+"5694270":{"name":"Sawedoffmysteries: The Dead of Mercy Crossing","type":"game","prices":[[1798464267,545,909,40,1798740016],[1798761304,909,909,0]]},
 "5784270":{"name":"Kaiju Ace Demo","type":"demo","prices":[[1798464025,0,0,0]]}
 }

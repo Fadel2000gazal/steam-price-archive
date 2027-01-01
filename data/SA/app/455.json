@@ -258,7 +258,7 @@
 "4964550":{"name":"Placefall Demo","type":"demo","prices":[[1798464183,0,0,0]]},
 "5044550":{"name":"Volatility","type":"game","prices":[[1798464472,1799,1799,0]]},
 "5074550":{"name":"Grayscale Star Demo","type":"demo","prices":[[1798463961,0,0,0]]},
-"5094550":{"name":"Seireihou Academy Story","type":"game","prices":[[1798464558,1199,1199,0]]},
+"5094550":{"name":"Seireihou Academy Story","type":"game","prices":[[1798464558,1199,1199,0],[1798761589,3249,3249,0]]},
 "5114550":{"name":"Procession Engine Demo","type":"demo","prices":[[1798464198,0,0,0]]},
 "5124550":{"name":"NucleoSynthetica","type":"game","prices":[[1798464140,426,609,30,1799085600]]},
 "5134550":{"name":"Blue Hawaii Aniki's Small Celebration vol.3","type":"game","prices":[[1798463752,774,1549,50,1799085600]]},
@@ -287,5 +287,6 @@
 "5564550":{"name":"Glacier Fishing","type":"game","prices":[[1798463951,4299,4299,0]]},
 "5664550":{"name":"Flowbound","type":"game","prices":[[1798463925,0,0,0]]},
 "5694550":{"name":"CangLan Card Chronicle Demo","type":"demo","prices":[[1798463769,0,0,0]]},
-"5774550":{"name":"EGNAR Demo","type":"demo","prices":[[1798463877,0,0,0]]}
+"5774550":{"name":"EGNAR Demo","type":"demo","prices":[[1798463877,0,0,0]]},
+"5924550":{"name":"Spin Towers Demo","type":"demo","prices":[[1798761352,0,0,0]]}
 }

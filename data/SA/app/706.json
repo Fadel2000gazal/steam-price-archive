@@ -205,7 +205,7 @@
 "4547060":{"name":"Linear Chess","type":"game","prices":[[1798464054,1599,1599,0]]},
 "4567060":{"name":"Retro Districts: In-Between Eras","type":"game","prices":[[1798464229,1673,2575,35,1799085600]]},
 "4577060":{"name":"Desktop Maid Haru","type":"game","prices":[[1798463843,2252,2816,20,1799085600]]},
-"4587060":{"name":"SEVENS - Map: Haze","type":"dlc","prices":[[1798464279,599,599,0]]},
+"4587060":{"name":"SEVENS - Map: Haze","type":"dlc","prices":[[1798464279,599,599,0],[1798761313,299,599,50,1799085600]]},
 "4597060":{"name":"The Throwing Pinecones Into A Campfire Game","type":"game","prices":[[1798464401,315,315,0]]},
 "4627060":{"name":"Hint Hop","type":"game","prices":[[1798463985,909,909,0]]},
 "4637060":{"name":"The Underground Press","type":"game","prices":[[1798464401,674,1349,50,1799085600]]},
@@ -258,7 +258,7 @@
 "5767060":{"name":"Moon & Blade","type":"game","prices":[[1798464103,3869,4299,10,1798999200]]},
 "5777060":{"name":"Anomaly Apartment Demo","type":"demo","prices":[[1798463708,0,0,0]]},
 "5797060":{"name":"Fight Every Battle","type":"game","prices":[[1798463917,0,0,0]]},
-"5827060":{"name":"Trench Lord: Eastern Front - Supporter Pack I","type":"dlc","prices":[[1798464440,772,909,15,1798740034]]},
+"5827060":{"name":"Trench Lord: Eastern Front - Supporter Pack I","type":"dlc","prices":[[1798464440,772,909,15,1798740034],[1798761479,909,909,0]]},
 "5907060":{"name":"Melon-Gustard Demo","type":"demo","prices":[[1798588506,0,0,0]]},
 "5937060":{"name":"Frost Survival VR - Royal Court Pack","type":"dlc","prices":[[1798588338,2149,2149,0]]}
 }

@@ -8,7 +8,7 @@
 "229754":{"name":"RPG Maker VX Ace - DS Resource Pack","type":"dlc","prices":[[1798464256,922,6149,85,1799085600]]},
 "229755":{"name":"RPG Maker VX Ace - Cinematic Soundtrack Music Pack","type":"dlc","prices":[[1798464252,1228,4095,70,1799085600]]},
 "339750":{"name":"Nameless ~The one thing you must recall~ Demo","type":"demo","prices":[[1798464121,0,0,0]]},
-"379750":{"name":"The Black Watchmen - Original Soundtrack","type":"dlc","prices":[[1798464368,2195,2195,0]]},
+"379750":{"name":"The Black Watchmen - Original Soundtrack","type":"dlc","prices":[[1798464368,2195,2195,0],[1798761405,1646,2195,25,1799085600]]},
 "389750":{"name":"Support the Developers - Character Skin Bundle","type":"dlc","prices":[[1798464345,3000,3000,0]]},
 "409750":{"name":"Angry Video Game Nerd Adventures Original Soundtrack","type":"music","prices":[[1798463705,685,979,30,1799085600]]},
 "439750":{"name":"The Lost Heir 2: Forging a Kingdom","type":"game","prices":[[1798464389,920,1395,34,1799085600]]},
@@ -231,7 +231,7 @@
 "4839750":{"name":"Singulost Demo","type":"demo","prices":[[1798464290,0,0,0]]},
 "4899750":{"name":"Pocket Aquarium 方寸水族","type":"game","prices":[[1798464189,426,609,30,1799085600]]},
 "4919750":{"name":"Sea of Silence","type":"game","prices":[[1798464273,1199,1199,0]]},
-"4939750":{"name":"Reaper GoStop","type":"game","prices":[[1798464220,2620,3275,20,1798740001]]},
+"4939750":{"name":"Reaper GoStop","type":"game","prices":[[1798464220,2620,3275,20,1798740001],[1798761259,3275,3275,0]]},
 "4979750":{"name":"Fantasy Grounds - Curse of Orthnix","type":"dlc","prices":[[1798463901,2575,2575,0]]},
 "5009750":{"name":"Free Ball: Volleyball","type":"game","prices":[[1798463932,0,0,0]]},
 "5079750":{"name":"修行~shugyo~","type":"game","prices":[[1798464529,281,909,69,1799085600]]},
@@ -257,6 +257,7 @@
 "5659750":{"name":"Chronolith Demo","type":"demo","prices":[[1798463787,0,0,0]]},
 "5719750":{"name":"DoBato: Coo Coo Collector Demo","type":"demo","prices":[[1798463853,0,0,0]]},
 "5819750":{"name":"BID OR DIE Demo","type":"demo","prices":[[1798463742,0,0,0]]},
+"5829750":{"name":"Twas the Sort Before Christmas","type":"game","prices":[[1798761485,1529,1799,15,1799258422]]},
 "5859750":{"name":"Beat-Sensei - Rainbow Pack","type":"dlc","prices":[[1798463737,1799,1799,0]]},
 "5869750":{"name":"High Ground Demo","type":"demo","prices":[[1798463985,0,0,0]]}
 }

@@ -238,7 +238,7 @@
 "5090560":{"name":"Quinn","type":"game","prices":[[1798464212,2099,2099,0]]},
 "5120560":{"name":"ERA-ming（时代：明末）","type":"game","prices":[[1798463885,0,0,0]]},
 "5170560":{"name":"Nocturne - Supporter Pack","type":"dlc","prices":[[1798464135,1349,1349,0]]},
-"5200560":{"name":"FIGHT Demo","type":"demo","prices":[[1798463917,0,0,0]]},
+"5200560":{"name":"FIGHT Demo","type":"demo","prices":[[1798463917,0,0,0],[1798761604,null]]},
 "5220560":{"name":"BOB LOGISTICS Soundtrack","type":"music","prices":[[1798463752,479,599,20,1799085600]]},
 "5230560":{"name":"Project: YGG Demo","type":"demo","prices":[[1798464201,0,0,0]]},
 "5270560":{"name":"Keycap Keycap! Demo","type":"demo","prices":[[1798464030,0,0,0]]},

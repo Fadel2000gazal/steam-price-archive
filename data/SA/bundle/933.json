@@ -8,7 +8,7 @@
 "39332":{"name":"Ice And Fire Bundle","type":"bundle","prices":[[1798464183,2958,5918,50,1799085600]]},
 "39333":{"name":"Elemental Bundle","type":"bundle","prices":[[1798464183,6664,14156,53,1799085600]]},
 "39335":{"name":"The Eagle and Pegasus Combo Pack","type":"bundle","prices":[[1798463980,382,1912,80,1799085600]]},
-"39338":{"name":"From Space - Resistance Bundle","type":"bundle","prices":[[1798463935,4096,11127,63,1798740043]]},
+"39338":{"name":"From Space - Resistance Bundle","type":"bundle","prices":[[1798463935,4096,11127,63,1798740043],[1798760982,4499,11127,60,1799085600]]},
 "49331":{"name":"All the games","type":"bundle","prices":[[1798463880,3727,8695,57,1799085600]]},
 "49332":{"name":"Words & Rogues","type":"bundle","prices":[[1798464500,1797,3235,44,1799085600]]},
 "49333":{"name":"Aaero + Aaero2","type":"bundle","prices":[[1798463689,1639,4717,65,1799085600]]},
@@ -47,6 +47,6 @@
 "99333":{"name":"Burger Horror","type":"bundle","prices":[[1798464032,1557,2289,32,1799085600]]},
 "99335":{"name":"Behind the Counter","type":"bundle","prices":[[1798463799,1803,2428,26,1799085600]]},
 "99337":{"name":"Pickochet X The Big Suck","type":"bundle","prices":[[1798464175,2230,3058,27,1799085600]]},
-"99338":{"name":"Your Party Died Again & No Blink Allowed","type":"bundle","prices":[[1798464132,2410,2410,0]]},
+"99338":{"name":"Your Party Died Again & No Blink Allowed","type":"bundle","prices":[[1798464132,2410,2410,0],[1798761176,2252,2410,7,1799949600]]},
 "99339":{"name":"Wild Growth + ScopeCreep","type":"bundle","prices":[[1798464270,1940,2694,28,1799085600]]}
 }

@@ -228,6 +228,7 @@
 "4644630":{"name":"County Hospital Outbreak Demo","type":"demo","prices":[[1798463810,0,0,0]]},
 "4654630":{"name":"Mothership Down Demo","type":"demo","prices":[[1798464109,0,0,0]]},
 "4674630":{"name":"Automobilista 2 - Historical Endurance Pack Pt2: 2005 Endurance","type":"dlc","prices":[[1798463723,1287,2575,50,1799085600]]},
+"4704630":{"name":"Beer Baron: The Brewery Tycoon","type":"game","prices":[[1798760807,2999,3749,20,1799949646]]},
 "4734630":{"name":"Nerds Revenge Demo","type":"demo","prices":[[1798464127,0,0,0]]},
 "4824630":{"name":"R-Type Final 2 - R-9Aix EXTRA ARROW R-Craft","type":"dlc","prices":[[1798464212,0,0,0]]},
 "4844630":{"name":"Heroes of Science and Fiction - Typhon Map Pack","type":"dlc","prices":[[1798463982,944,1349,30,1799085600]]},
@@ -255,5 +256,7 @@
 "5614630":{"name":"Ragnawake Demo","type":"demo","prices":[[1798464215,0,0,0]]},
 "5634630":{"name":"Deathwake Demo","type":"demo","prices":[[1798463835,0,0,0]]},
 "5644630":{"name":"OmniHaven Demo","type":"demo","prices":[[1798464146,0,0,0]]},
-"5774630":{"name":"Kingsbane Demo","type":"demo","prices":[[1798464032,0,0,0]]}
+"5654630":{"name":"Endless Deep","type":"game","prices":[[1798760927,1719,2149,20,1799949607]]},
+"5774630":{"name":"Kingsbane Demo","type":"demo","prices":[[1798464032,0,0,0]]},
+"5824630":{"name":"Voidstone","type":"game","prices":[[1798761507,1161,1549,25,1799344808]]}
 }

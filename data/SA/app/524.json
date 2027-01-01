@@ -123,7 +123,7 @@
 "1995240":{"name":"Deer Journey","type":"game","prices":[[1798463838,209,1395,85,1799085600]]},
 "2005240":{"name":"Space Shells","type":"game","prices":[[1798464310,674,2249,70,1799085600]]},
 "2015240":{"name":"Dwarven Realms","type":"game","prices":[[1798463872,674,2249,70,1799085600]]},
-"2075240":{"name":"Baby Shark™: Sing & Swim Party","type":"game","prices":[[1798463725,379,7595,95,1799085600]]},
+"2075240":{"name":"Baby Shark™: Sing & Swim Party","type":"game","prices":[[1798463725,379,7595,95,1799085600],[1798761604,null]]},
 "2095240":{"name":"Let's Play! Oink Games - SCOUT","type":"dlc","prices":[[1798464050,1046,1395,25,1799085600]]},
 "2115240":{"name":"Kaichu - A Kaiju Dating Sim Soundtrack","type":"music","prices":[[1798464025,657,1195,45,1799085600]]},
 "2125240":{"name":"Closer Than You Know Demo","type":"demo","prices":[[1798463796,0,0,0]]},
@@ -264,6 +264,7 @@
 "5545240":{"name":"HELLEVATOR Demo","type":"demo","prices":[[1798463980,0,0,0]]},
 "5585240":{"name":"Fairground Online - Valhalla","type":"dlc","prices":[[1798463898,2399,2399,0]]},
 "5635240":{"name":"Desktop Mate hololive Ninomae Ina'nis DLC","type":"dlc","prices":[[1798463843,4095,4095,0]]},
+"5685240":{"name":"The Beauty's Plan - Mahjong","type":"game","prices":[[1798761405,727,909,20,1799258443]]},
 "5695240":{"name":"Society of Braindeads Demo","type":"demo","prices":[[1798464302,0,0,0]]},
 "5715240":{"name":"LittleRacer Demo","type":"demo","prices":[[1798464057,0,0,0]]},
 "5775240":{"name":"Make GAL together! Demo","type":"demo","prices":[[1798464526,0,0,0]]},
@@ -273,5 +274,6 @@
 "5865240":{"name":"Night of the Yokai Demo","type":"demo","prices":[[1798464129,0,0,0]]},
 "5885240":{"name":"Fighter's Quest Demo","type":"demo","prices":[[1798463917,0,0,0]]},
 "5895240":{"name":"The Long Drive GrassLand Demo","type":"demo","prices":[[1798588849,0,0,0]]},
+"5935240":{"name":"R Engine™ MusicPack Vol.2","type":"dlc","prices":[[1798761251,2399,2399,0]]},
 "6025240":{"name":"Glassmith Demo","type":"demo","prices":[[1798674785,0,0,0]]}
 }

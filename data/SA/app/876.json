@@ -119,6 +119,7 @@
 "2508760":{"name":"Hunter Girls Soundtrack","type":"music","prices":[[1798463995,137,275,50,1799085600]]},
 "2518760":{"name":"Automobilista 2 - Adrenaline Pack Pt2","type":"dlc","prices":[[1798463723,555,1850,70,1799085600]]},
 "2538760":{"name":"Victorian Debutante Soundtrack","type":"music","prices":[[1798464467,367,525,30,1799085600]]},
+"2548760":{"name":"Hellmets","type":"game","prices":[[1798761025,0,0,0]]},
 "2588760":{"name":"Lost Recall","type":"game","prices":[[1798464065,795,795,0]]},
 "2608760":{"name":"Fantasy Grounds - Pathfinder RPG - Pathfinder Companion: Familiar Folio","type":"dlc","prices":[[1798463906,1725,2875,40,1799085600]]},
 "2648760":{"name":"Moonbreaker Soundtrack","type":"music","prices":[[1798464106,1347,3849,65,1799085600]]},
@@ -251,5 +252,7 @@
 "5608760":{"name":"Pixel Pushers","type":"game","prices":[[1798464183,609,609,0]]},
 "5638760":{"name":"紫灯 Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5648760":{"name":"Rival Squirrels","type":"game","prices":[[1798464234,1079,1799,40,1798653622],[1798675088,1799,1799,0]]},
+"5778760":{"name":"Spear, Sword & Bow","type":"game","prices":[[1798761349,2418,2949,18,1799949651]]},
+"5798760":{"name":"Hold'em Fold'em Poker - Service Pack '96 Deluxe!","type":"dlc","prices":[[1798761036,545,909,40,1799344829]]},
 "5808760":{"name":"The Thirteenth Ferry Demo","type":"demo","prices":[[1798464401,0,0,0]]}
 }

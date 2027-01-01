@@ -169,7 +169,7 @@
 "3035230":{"name":"Gori: Cuddly Carnage - Catbox Skin Pack","type":"dlc","prices":[[1798463958,0,0,0]]},
 "3055230":{"name":"Sex any cost but free","type":"game","prices":[[1798464279,279,1395,80,1799085600]]},
 "3105230":{"name":"Cybernated Demo","type":"demo","prices":[[1798463822,0,0,0]]},
-"3115230":{"name":"Drop Cooking","type":"game","prices":[[1798464524,898,898,0]]},
+"3115230":{"name":"Drop Cooking","type":"game","prices":[[1798464524,898,898,0],[1798761559,628,898,30,1799085600]]},
 "3125230":{"name":"Landon's Puzzle ParTAY","type":"game","prices":[[1798464040,0,0,0]]},
 "3135230":{"name":"Esteem - The little wolf saga Demo","type":"demo","prices":[[1798463887,0,0,0]]},
 "3155230":{"name":"Card-en-Ciel Demo","type":"demo","prices":[[1798463772,0,0,0]]},
@@ -273,5 +273,6 @@
 "5715230":{"name":"Desperate City Demo","type":"demo","prices":[[1798463843,0,0,0]]},
 "5825230":{"name":"Cambell's Oddity Box - Buddy And God","type":"dlc","prices":[[1798463769,0,0,0]]},
 "5835230":{"name":"Boop Squad","type":"game","prices":[[1798463754,0,0,0]]},
-"5855230":{"name":"Train Trek - Precision Rail & Kinetic Turret Pack","type":"dlc","prices":[[1798464435,1199,1199,0]]}
+"5855230":{"name":"Train Trek - Precision Rail & Kinetic Turret Pack","type":"dlc","prices":[[1798464435,1199,1199,0]]},
+"5935230":{"name":"R Engine™ StarfallVale","type":"dlc","prices":[[1798761251,2949,2949,0]]}
 }

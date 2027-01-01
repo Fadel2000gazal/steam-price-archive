@@ -219,7 +219,7 @@
 "4316570":{"name":"Orbital Upgrade","type":"game","prices":[[1798464152,2149,2149,0]]},
 "4326570":{"name":"Idle Crops","type":"game","prices":[[1798464001,275,275,0]]},
 "4336570":{"name":"Usurper Reborn","type":"game","prices":[[1798464461,876,1349,35,1799085600]]},
-"4386570":{"name":"Click to Medieval Roguelite","type":"game","prices":[[1798463793,734,1185,38,1798740057]]},
+"4386570":{"name":"Click to Medieval Roguelite","type":"game","prices":[[1798463793,734,1185,38,1798740057],[1798760840,1185,1185,0]]},
 "4436570":{"name":"Void Dungeon Demo","type":"demo","prices":[[1798464472,0,0,0]]},
 "4446570":{"name":"Super Video Golf - Putt-Stop in Paradise","type":"dlc","prices":[[1798464342,0,0,0]]},
 "4456570":{"name":"Galaxy Invaders - Eclipse Squadron","type":"game","prices":[[1798463943,539,1349,60,1799085600]]},
@@ -276,5 +276,6 @@
 "5656570":{"name":"T-Shot","type":"game","prices":[[1798464351,0,0,0]]},
 "5766570":{"name":"Knight Sky","type":"game","prices":[[1798674876,4557,5362,15,1799776832]]},
 "5806570":{"name":"Block & Blot: The Magical Misprint","type":"game","prices":[[1798674564,2949,2949,0]]},
-"5846570":{"name":"ABERRATION Demo","type":"demo","prices":[[1798463689,0,0,0]]}
+"5846570":{"name":"ABERRATION Demo","type":"demo","prices":[[1798463689,0,0,0]]},
+"5966570":{"name":"爪爪星途 Demo","type":"demo","prices":[[1798761586,0,0,0]]}
 }

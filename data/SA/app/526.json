@@ -265,7 +265,7 @@
 "5335260":{"name":"Yingtao Inn Demo","type":"demo","prices":[[1798464550,0,0,0]]},
 "5355260":{"name":"Dungeon Troll","type":"game","prices":[[1798463869,609,609,0]]},
 "5385260":{"name":"門 GATE Demo","type":"demo","prices":[[1798464564,0,0,0]]},
-"5395260":{"name":"JAPAN BUS SIMULATOR","type":"game","prices":[[1798464019,5999,7999,25,1798740001]]},
+"5395260":{"name":"JAPAN BUS SIMULATOR","type":"game","prices":[[1798464019,5999,7999,25,1798740001],[1798761065,7999,7999,0]]},
 "5425260":{"name":"Act Normal Demo","type":"demo","prices":[[1798463691,0,0,0]]},
 "5435260":{"name":"Panzer Defence Demo","type":"demo","prices":[[1798464163,0,0,0]]},
 "5455260":{"name":"What's Wrong with My Drawing - Inventory Expansion Pack 2","type":"dlc","prices":[[1798464488,299,299,0]]},
@@ -279,5 +279,6 @@
 "5795260":{"name":"Unknit This Island!","type":"game","prices":[[1798464458,818,909,10,1799604058]]},
 "5815260":{"name":"One Trillion Meters Demo","type":"demo","prices":[[1798464149,0,0,0]]},
 "5855260":{"name":"Train Trek - Escalation I (Tiers 4-5)","type":"dlc","prices":[[1798464435,1549,1549,0]]},
-"5865260":{"name":"Alt-Tab Online","type":"game","prices":[[1798463700,0,0,0]]}
+"5865260":{"name":"Alt-Tab Online","type":"game","prices":[[1798463700,0,0,0]]},
+"5935260":{"name":"R Engine™ AlderQuay","type":"dlc","prices":[[1798761251,2949,2949,0]]}
 }

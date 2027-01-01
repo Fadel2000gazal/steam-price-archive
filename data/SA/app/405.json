@@ -220,7 +220,7 @@
 "4344050":{"name":"Cyclopean Soundtrack","type":"music","prices":[[1798463822,896,1195,25,1799085600]]},
 "4364050":{"name":"Spy Drops Gaiden Demo","type":"demo","prices":[[1798464319,0,0,0]]},
 "4414050":{"name":"Teach Kids Math","type":"game","prices":[[1798464359,4184,4649,10,1799085600]]},
-"4424050":{"name":"Throw a Barrel Down a Hill","type":"game","prices":[[1798464410,1919,2399,20,1798740047]]},
+"4424050":{"name":"Throw a Barrel Down a Hill","type":"game","prices":[[1798464410,1919,2399,20,1798740047],[1798761446,2399,2399,0]]},
 "4434050":{"name":"Corporate Climb","type":"game","prices":[[1798463807,2249,2249,0]]},
 "4484050":{"name":"Havoc Arena","type":"game","prices":[[1798463974,0,0,0]]},
 "4494050":{"name":"Pirates of the 7 Seas Costume Vol.1 - Diego","type":"dlc","prices":[[1798464180,525,525,0]]},
@@ -271,6 +271,6 @@
 "5584050":{"name":"AI Mogul","type":"game","prices":[[1798463696,0,0,0]]},
 "5614050":{"name":"Conveni","type":"game","prices":[[1798463805,1799,1799,0]]},
 "5794050":{"name":"One More Reel Demo","type":"demo","prices":[[1798464149,0,0,0]]},
-"5824050":{"name":"Animal Hunters - Four Kings","type":"dlc","prices":[[1798463705,1239,1549,20,1798740002]]},
+"5824050":{"name":"Animal Hunters - Four Kings","type":"dlc","prices":[[1798463705,1239,1549,20,1798740002],[1798760752,1549,1549,0]]},
 "5984050":{"name":"Cardboard Sellswords Demo","type":"demo","prices":[[1798463772,0,0,0]]}
 }

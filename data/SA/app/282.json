@@ -132,7 +132,7 @@
 "2752820":{"name":"Mortalis Meltdown Soundtrack","type":"music","prices":[[1798464106,1395,1395,0]]},
 "2782820":{"name":"Sneak Out","type":"game","prices":[[1798464299,767,1395,45,1799085600]]},
 "2792820":{"name":"Multicrash!","type":"game","prices":[[1798464111,525,525,0]]},
-"2802820":{"name":"School 666","type":"game","prices":[[1798464267,2249,2249,0]]},
+"2802820":{"name":"School 666","type":"game","prices":[[1798464267,2249,2249,0],[1798761304,1574,2249,30,1799085600]]},
 "2812820":{"name":"Pape Rangers","type":"game","prices":[[1798464163,497,995,50,1799085600]]},
 "2832820":{"name":"Mystic Guardians Slide","type":"game","prices":[[1798464117,165,275,40,1799085600]]},
 "2852820":{"name":"Spirit Summoner Demo","type":"demo","prices":[[1798464316,0,0,0]]},
@@ -246,7 +246,9 @@
 "5512820":{"name":"The Deconsecration Initiative Demo","type":"demo","prices":[[1798464371,0,0,0]]},
 "5592820":{"name":"Greed, the dice game - Jungle Theme Pack","type":"dlc","prices":[[1798588368,299,299,0]]},
 "5652820":{"name":"A Game About Stealing RAM Demo","type":"demo","prices":[[1798463683,0,0,0],[1798498038,null]]},
+"5722820":{"name":"Mutanten Park","type":"game","prices":[[1798761157,4299,4299,0]]},
 "5762820":{"name":"Totally Unstable: Altitude Toxins","type":"game","prices":[[1798464426,0,0,0]]},
 "5822820":{"name":"Slimes: More Firepower! Demo","type":"demo","prices":[[1798464296,0,0,0]]},
-"5852820":{"name":"PuzzleClicks","type":"game","prices":[[1798497625,2359,2949,20,1799690448]]}
+"5852820":{"name":"PuzzleClicks","type":"game","prices":[[1798497625,2359,2949,20,1799690448]]},
+"6042820":{"name":"Dungeon Manager Demo","type":"demo","prices":[[1798760913,0,0,0]]}
 }

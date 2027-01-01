@@ -281,8 +281,9 @@
 "5463190":{"name":"Roomcopter Demo","type":"demo","prices":[[1798464243,0,0,0]]},
 "5563190":{"name":"Merry Mayhem","type":"game","prices":[[1798464087,2949,2949,0]]},
 "5603190":{"name":"失焦 Demo","type":"demo","prices":[[1798464538,0,0,0]]},
-"5663190":{"name":"One Tank Town","type":"game","prices":[[1798464149,2286,3749,39,1798740007]]},
+"5663190":{"name":"One Tank Town","type":"game","prices":[[1798464149,2286,3749,39,1798740007],[1798761192,3749,3749,0]]},
 "5783190":{"name":"Tier List Werewolf","type":"game","prices":[[1798589004,1161,1549,25,1799690404]]},
 "5813190":{"name":"Infernal Trigger Demo","type":"demo","prices":[[1798464009,0,0,0]]},
-"5833190":{"name":"Twisted Survivors Demo","type":"demo","prices":[[1798464449,0,0,0]]}
+"5833190":{"name":"Twisted Survivors Demo","type":"demo","prices":[[1798464449,0,0,0]]},
+"5903190":{"name":"CORRECTOR Demo","type":"demo","prices":[[1798760853,0,0,0]]}
 }

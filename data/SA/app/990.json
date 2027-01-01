@@ -227,7 +227,7 @@
 "4799900":{"name":"Run Chubby Run Demo","type":"demo","prices":[[1798464258,0,0,0]]},
 "4809900":{"name":"Survivors: Become an Immortal DEMO","type":"demo","prices":[[1798464529,0,0,0]]},
 "4819900":{"name":"WOTT Demo","type":"demo","prices":[[1798464503,0,0,0]]},
-"4849900":{"name":"Whenster","type":"game","prices":[[1798464491,2359,2949,20,1798740024]]},
+"4849900":{"name":"Whenster","type":"game","prices":[[1798464491,2359,2949,20,1798740024],[1798761525,2949,2949,0]]},
 "4869900":{"name":"SOMBRAS: negative frames Demo","type":"demo","prices":[[1798464305,0,0,0]]},
 "4879900":{"name":"Grimsorrow Academy","type":"game","prices":[[1798463964,2399,2399,0]]},
 "4889900":{"name":"Taiko no Tatsujin: Rhythm Festival - 2020s Pops Pack Vol. 3","type":"dlc","prices":[[1798464354,2200,2200,0]]},
@@ -260,10 +260,11 @@
 "5439900":{"name":"火柴：异世开拓记","type":"game","prices":[[1798464552,518,518,0]]},
 "5469900":{"name":"Desktop Tower Survivor - Medieval Pack","type":"dlc","prices":[[1798463843,2949,2949,0]]},
 "5499900":{"name":"Nightbound Ledger Demo","type":"demo","prices":[[1798464535,0,0,0]]},
-"5609900":{"name":"Magic Might Demo","type":"demo","prices":[[1798464070,0,0,0]]},
+"5609900":{"name":"Magic Might Demo","type":"demo","prices":[[1798464070,0,0,0],[1798761604,null]]},
 "5719900":{"name":"The House of Tesla: Definitive Edition Soundtrack","type":"music","prices":[[1798464380,1239,1549,20,1798912852]]},
 "5789900":{"name":"Bounty of the Last Sun","type":"game","prices":[[1798463757,828,860,4,1799604044]]},
 "5799900":{"name":"DiceTop - Crimson Court Dice Set","type":"dlc","prices":[[1798463846,487,609,20,1799344813]]},
+"5819900":{"name":"CURSED REELS","type":"game","prices":[[1798760865,935,1199,22,1799949645]]},
 "5879900":{"name":"Handler Demo","type":"demo","prices":[[1798463972,0,0,0]]},
 "5899900":{"name":"Minds & Myths Demo","type":"demo","prices":[[1798464092,0,0,0]]}
 }

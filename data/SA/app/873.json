@@ -67,7 +67,7 @@
 "1148730":{"name":"Errant Kingdom","type":"game","prices":[[1798463885,2166,3095,30,1799085600]]},
 "1158730":{"name":"RESIDENT EVIL 3 - Classic Costume Pack","type":"dlc","prices":[[1798464226,1127,1127,0]]},
 "1168730":{"name":"Fantasy Grounds - A00: Crow's Rest Island (5E)","type":"dlc","prices":[[1798463901,797,1595,50,1799085600]]},
-"1188730":{"name":"Tanks2.DE - T34 Pack","type":"dlc","prices":[[1798675222,1195,1195,0]]},
+"1188730":{"name":"Tanks2.DE - T34 Pack","type":"dlc","prices":[[1798675222,1195,1195,0],[1798761394,1549,1549,0]]},
 "1218730":{"name":"轻梦谭 -瓮之篇- Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "1228730":{"name":"Zulup","type":"game","prices":[[1798464518,238,795,70,1799085600]]},
 "1238730":{"name":"Flowers -Le volume sur automne-","type":"game","prices":[[1798463925,2097,3495,40,1799085600]]},
@@ -257,5 +257,6 @@
 "5658730":{"name":"Cosmic Catastrophe Demo","type":"demo","prices":[[1798463807,0,0,0]]},
 "5778730":{"name":"绍兴十年Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5808730":{"name":"The Thirteenth Ferry","type":"game","prices":[[1798588862,541,902,40,1799776847]]},
-"5928730":{"name":"Summer Snow. Demo","type":"demo","prices":[[1798588790,0,0,0]]}
+"5928730":{"name":"Summer Snow. Demo","type":"demo","prices":[[1798588790,0,0,0]]},
+"5968730":{"name":"FLATBED - OFFLINE","type":"dlc","prices":[[1798760970,1239,1549,20,1799344842]]}
 }

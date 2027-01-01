@@ -240,6 +240,7 @@
 "5460280":{"name":"Dungeon Defenders - Shaman Hero DLC","type":"dlc","prices":[[1798463869,1394,1549,10,1799085600]]},
 "5470280":{"name":"Lung Lab","type":"software","prices":[[1798464067,304,609,50,1799085600]]},
 "5480280":{"name":"East Sea Demo","type":"demo","prices":[[1798463874,0,0,0]]},
+"5500280":{"name":"Let Me Poo! - Roommates","type":"dlc","prices":[[1798761094,179,299,40,1799949635]]},
 "5510280":{"name":"Blooming Courtyard Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5520280":{"name":"Creator Tycoon","type":"game","prices":[[1798463812,2149,2149,0]]},
 "5590280":{"name":"World Trails: Hiking Simulator","type":"game","prices":[[1798464503,3464,3464,0]]},
@@ -247,7 +248,7 @@
 "5630280":{"name":"Parts Survivor Demo","type":"demo","prices":[[1798464166,0,0,0]]},
 "5670280":{"name":"MELD Demo","type":"demo","prices":[[1798464084,0,0,0]]},
 "5720280":{"name":"Scrap Flood Demo","type":"demo","prices":[[1798464270,0,0,0]]},
-"5770280":{"name":"Polybreaker","type":"game","prices":[[1798464192,1019,1199,15,1798740049]]},
+"5770280":{"name":"Polybreaker","type":"game","prices":[[1798464192,1019,1199,15,1798740049],[1798761228,1199,1199,0]]},
 "5780280":{"name":"Growing Mr. Lumber Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "5800280":{"name":"RTS Outpost Demo","type":"demo","prices":[[1798464256,0,0,0]]},
 "5820280":{"name":"Drawn from History","type":"game","prices":[[1798463861,0,0,0]]}

@@ -166,7 +166,7 @@
 "3142520":{"name":"Shujinkou - Select Soundtrack","type":"dlc","prices":[[1798464285,8406,14013,40,1799085600]]},
 "3222520":{"name":"Fortune Crafter","type":"game","prices":[[1798463930,995,995,0]]},
 "3232520":{"name":"Blasted Dice","type":"game","prices":[[1798463747,399,1999,80,1799085600]]},
-"3242520":{"name":"Kelp Keeper Demo","type":"demo","prices":[[1798464030,0,0,0]]},
+"3242520":{"name":"Kelp Keeper Demo","type":"demo","prices":[[1798464030,0,0,0],[1798761604,null]]},
 "3252520":{"name":"Magic Puzzle King","type":"game","prices":[[1798464070,597,995,40,1799085600]]},
 "3262520":{"name":"Victory of Seeker","type":"game","prices":[[1798464467,0,0,0]]},
 "3272520":{"name":"BrokenLore: LOW DEMO","type":"demo","prices":[[1798463762,0,0,0]]},

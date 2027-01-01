@@ -55,7 +55,7 @@
 "1270040":{"name":"QUIZ PRO! - General Knowledge - MOVIE","type":"dlc","prices":[[1798464212,299,599,50,1799085600]]},
 "1290040":{"name":"Intemporel","type":"game","prices":[[1798464011,238,795,70,1799085600]]},
 "1350040":{"name":"Saint Kotar: Supporter Pack","type":"dlc","prices":[[1798464261,0,0,0]]},
-"1360040":{"name":"uVolley","type":"game","prices":[[1798464461,0,0,0]]},
+"1360040":{"name":"uVolley","type":"game","prices":[[1798464461,0,0,0],[1798761604,null]]},
 "1370040":{"name":"Underlings","type":"game","prices":[[1798464455,1097,2195,50,1799085600]]},
 "1380040":{"name":"Hellpoint Digital Artbook","type":"dlc","prices":[[1798463980,198,795,75,1799085600]]},
 "1410040":{"name":"Necro-Matcher","type":"game","prices":[[1798464123,2149,2149,0]]},
@@ -245,9 +245,10 @@
 "5540040":{"name":"The Wee Pier Demo","type":"demo","prices":[[1798464404,0,0,0]]},
 "5580040":{"name":"ClaimSpace","type":"game","prices":[[1798463789,0,0,0]]},
 "5590040":{"name":"Lily's Little Dart Game","type":"game","prices":[[1798464054,1199,1199,0]]},
-"5640040":{"name":"SEND’N’CASE","type":"game","prices":[[1798464276,1529,1799,15,1798740037]]},
+"5640040":{"name":"SEND’N’CASE","type":"game","prices":[[1798464276,1529,1799,15,1798740037],[1798761313,1799,1799,0]]},
 "5650040":{"name":"VAIL VR AESIR 2026 Champion Bundle","type":"dlc","prices":[[1798464461,2949,2949,0]]},
 "5670040":{"name":"Dragonaute Demo","type":"demo","prices":[[1798463861,0,0,0]]},
+"5770040":{"name":"Endless Moes","type":"game","prices":[[1798761578,1679,2399,30,1799949610]]},
 "5800040":{"name":"IsoDead TD Demo","type":"demo","prices":[[1798464017,0,0,0]]},
 "6040040":{"name":"Dawnkeeper Demo","type":"demo","prices":[[1798674652,0,0,0]]}
 }

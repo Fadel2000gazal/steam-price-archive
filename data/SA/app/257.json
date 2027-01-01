@@ -279,5 +279,6 @@
 "5772570":{"name":"Grenouilles 4D: A Frog's Kiss","type":"dlc","prices":[[1798463964,636,909,30,1799604044]]},
 "5822570":{"name":"Dig Until Quiet Demo","type":"demo","prices":[[1798463849,0,0,0]]},
 "5882570":{"name":"CTRL Z Demo","type":"demo","prices":[[1798463817,0,0,0]]},
-"5892570":{"name":"VibeCoding Tycoon Demo","type":"demo","prices":[[1798464467,0,0,0]]}
+"5892570":{"name":"VibeCoding Tycoon Demo","type":"demo","prices":[[1798464467,0,0,0]]},
+"6032570":{"name":"RUN OR RUIN Demo","type":"demo","prices":[[1798761296,0,0,0]]}
 }

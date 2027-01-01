@@ -271,7 +271,7 @@
 "5345860":{"name":"Duckstep Demo","type":"demo","prices":[[1798463866,0,0,0]]},
 "5355860":{"name":"Scawy Game Demo","type":"demo","prices":[[1798464267,0,0,0]]},
 "5365860":{"name":"Zombie BBQ House","type":"game","prices":[[1798464518,1349,1349,0]]},
-"5395860":{"name":"Gnome Cottage Cleanup!","type":"game","prices":[[1798463953,1222,1888,35,1798740001]]},
+"5395860":{"name":"Gnome Cottage Cleanup!","type":"game","prices":[[1798463953,1222,1888,35,1798740001],[1798760998,1408,1888,25,1799085600]]},
 "5415860":{"name":"Beach Volleyball VR","type":"game","prices":[[1798463735,3224,4299,25,1799085600]]},
 "5465860":{"name":"ANOMIA: Listening Post K-7","type":"game","prices":[[1798463708,0,0,0]]},
 "5515860":{"name":"Keeping Up Demo","type":"demo","prices":[[1798464030,0,0,0]]},
@@ -281,5 +281,6 @@
 "5635860":{"name":"Reactor Incremental Demo","type":"demo","prices":[[1798464218,0,0,0]]},
 "5715860":{"name":"Taskbar Quest Demo","type":"demo","prices":[[1798464357,0,0,0]]},
 "5735860":{"name":"Resign to Ascend Demo","type":"demo","prices":[[1798464561,0,0,0]]},
-"5765860":{"name":"Welcome To Earth Demo","type":"demo","prices":[[1798464488,0,0,0]]}
+"5765860":{"name":"Welcome To Earth Demo","type":"demo","prices":[[1798464488,0,0,0]]},
+"5915860":{"name":"Ludus of Shadows Demo","type":"demo","prices":[[1798761110,0,0,0]]}
 }

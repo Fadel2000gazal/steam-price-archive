@@ -56,5 +56,9 @@
 "108636":{"name":"Slimetopia - Ale & Tale Tavern","type":"bundle","prices":[[1798463698,2549,5124,50,1798480817],[1798497053,3197,5124,38,1799085600]]},
 "108637":{"name":"Slimetopia - All Hail the Orb","type":"bundle","prices":[[1798463700,2402,3644,34,1798480817],[1798497055,3050,3644,16,1799085600]]},
 "108638":{"name":"Slimetopia - Auto Sale Life","type":"bundle","prices":[[1798463723,1814,4183,57,1798480817],[1798497081,2462,4183,41,1799085600]]},
-"108639":{"name":"Slimetopia - DAICE","type":"bundle","prices":[[1798463825,2184,4854,55,1798480817],[1798497191,2832,4854,42,1799085600]]}
+"108639":{"name":"Slimetopia - DAICE","type":"bundle","prices":[[1798463825,2184,4854,55,1798480817],[1798497191,2832,4854,42,1799085600]]},
+"118632":{"name":"MELT.exe x Fishy Tidy Up","type":"bundle","prices":[[1798760966,3337,3553,6,1799085612]]},
+"118635":{"name":"MELT.exe x Portrise Idle","type":"bundle","prices":[[1798761129,3022,3238,7,1799085612]]},
+"118636":{"name":"MELT.exe x Fungus Co.","type":"bundle","prices":[[1798760985,3382,3598,6,1799085612]]},
+"118639":{"name":"MELT.exe x KESSLER: Orbital Incremental","type":"bundle","prices":[[1798761075,3076,3778,19,1799085600]]}
 }

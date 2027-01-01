@@ -57,9 +57,10 @@
 "92616":{"name":"Bills Must Be Paid x Can 'Em All","type":"bundle","prices":[[1798463742,2531,3374,25,1799085600]]},
 "102614":{"name":"Desert & Teahouse","type":"bundle","prices":[[1798463713,1133,2268,50,1799085600]]},
 "102615":{"name":"Tidy Mall Together & Mad Smartphone Tycoon","type":"bundle","prices":[[1798464070,2100,4026,48,1799085600]]},
-"102616":{"name":"Incremental December Megabundle","type":"bundle","prices":[[1798463686,14832,15682,5,1799085600]]},
+"102616":{"name":"Incremental December Megabundle","type":"bundle","prices":[[1798463686,14832,15682,5,1799085600],[1798760732,14364,15682,8,1799085600]]},
 "102617":{"name":"Tidy Mall Together & Frontline Crisis","type":"bundle","prices":[[1798463935,2874,2874,0]]},
 "102618":{"name":"Tidy Mall Together & Stray Path","type":"bundle","prices":[[1798464333,2805,4584,39,1799085600]]},
 "102619":{"name":"Yugo Puzzle × PW7A","type":"bundle","prices":[[1798464209,1822,2073,12,1799085600]]},
-"112613":{"name":"The Artisan of Glimmith: Artisan Edition","type":"bundle","prices":[[1798464365,3863,4570,15,1799085600]]}
+"112613":{"name":"The Artisan of Glimmith: Artisan Edition","type":"bundle","prices":[[1798464365,3863,4570,15,1799085600]]},
+"112619":{"name":"DashBreaker x SUPERBOLT","type":"bundle","prices":[[1798760873,1182,1699,30,1799085600]]}
 }

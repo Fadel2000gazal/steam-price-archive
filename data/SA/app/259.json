@@ -227,6 +227,7 @@
 "5192590":{"name":"Painted Crowns","type":"game","prices":[[1798464160,2575,2575,0]]},
 "5202590":{"name":"SlimeBusters","type":"game","prices":[[1798464296,459,1149,60,1799085600]]},
 "5222590":{"name":"Forest Explorer","type":"game","prices":[[1798463930,750,1875,60,1799085600]]},
+"5232590":{"name":"Little Shores","type":"game","prices":[[1798761102,2359,2949,20,1799344817]]},
 "5252590":{"name":"Escape Space 127","type":"game","prices":[[1798463887,2949,2949,0]]},
 "5292590":{"name":"PW7A","type":"game","prices":[[1798464209,909,909,0]]},
 "5302590":{"name":"CLETTER Homophone Word Spelling","type":"game","prices":[[1798463793,0,0,0]]},
@@ -234,7 +235,7 @@
 "5332590":{"name":"Primal Tactica Demo","type":"demo","prices":[[1798464198,0,0,0]]},
 "5362590":{"name":"AI Lab Tycoon Demo","type":"demo","prices":[[1798463696,0,0,0]]},
 "5382590":{"name":"Hunting Contract Demo","type":"demo","prices":[[1798463995,0,0,0]]},
-"5402590":{"name":"Alien War One Demo","type":"demo","prices":[[1798463698,0,0,0]]},
+"5402590":{"name":"Alien War One Demo","type":"demo","prices":[[1798463698,0,0,0],[1798761604,null]]},
 "5422590":{"name":"Memory Games Coniferous Trees","type":"game","prices":[[1798464087,1370,1370,0]]},
 "5432590":{"name":"New York Mysteries: The Undying Demo","type":"demo","prices":[[1798464129,0,0,0]]},
 "5452590":{"name":"Fakutori Soundtrack","type":"music","prices":[[1798463898,1394,1549,10,1798653600],[1798674722,1549,1549,0]]},
@@ -242,5 +243,6 @@
 "5532590":{"name":"Gooney Demo","type":"demo","prices":[[1798463958,0,0,0]]},
 "5572590":{"name":"Hearth Rail","type":"game","prices":[[1798463977,2399,2999,20,1798480848],[1798497363,2999,2999,0]]},
 "5602590":{"name":"OVERSPRAY - Founder's Pack","type":"dlc","prices":[[1798464158,6399,7999,20,1798653615],[1798675007,7999,7999,0]]},
-"5842590":{"name":"Star Realms - Conquest Planets","type":"dlc","prices":[[1798464322,609,609,0]]}
+"5842590":{"name":"Star Realms - Conquest Planets","type":"dlc","prices":[[1798464322,609,609,0]]},
+"5922590":{"name":"Grow Up German: Learn German Like a Child","type":"game","prices":[[1798761012,0,0,0]]}
 }

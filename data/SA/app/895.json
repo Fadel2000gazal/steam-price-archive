@@ -225,7 +225,7 @@
 "5218950":{"name":"Hundredfold: Hero's Ascent Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "5258950":{"name":"A Working Solution","type":"game","prices":[[1798463686,0,0,0]]},
 "5288950":{"name":"CaddiShack Demo","type":"demo","prices":[[1798463767,0,0,0]]},
-"5308950":{"name":"Abyss Driller: An Incremental Mining Game","type":"game","prices":[[1798463689,1349,1349,0]]},
+"5308950":{"name":"Abyss Driller: An Incremental Mining Game","type":"game","prices":[[1798463689,1349,1349,0],[1798760735,1079,1349,20,1799085600]]},
 "5328950":{"name":"Blackwood: A Sétima Safra Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5358950":{"name":"Rune Deep","type":"game","prices":[[1798464258,609,609,0]]},
 "5368950":{"name":"Rise of the Seraphyn","type":"game","prices":[[1798464234,0,0,0]]},
@@ -240,6 +240,7 @@
 "5608950":{"name":"MOONWRIGHT Demo","type":"demo","prices":[[1798464106,0,0,0]]},
 "5628950":{"name":"Final Rider Demo","type":"demo","prices":[[1798463917,0,0,0]]},
 "5648950":{"name":"Memory Games Deciduous Trees Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
+"5658950":{"name":"Xero: From Xéro To Xēro Demo","type":"demo","prices":[[1798761542,0,0,0]]},
 "5668950":{"name":"Gods of Greed Demo","type":"demo","prices":[[1798463956,0,0,0]]},
 "5808950":{"name":"Card Lands","type":"game","prices":[[1798588156,1549,1549,0]]}
 }

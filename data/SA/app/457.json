@@ -156,7 +156,7 @@
 "3184570":{"name":"The Beast in the Silent Valley","type":"game","prices":[[1798464368,795,795,0]]},
 "3194570":{"name":"Backrooms: Step Into The Void Demo","type":"demo","prices":[[1798463728,0,0,0]]},
 "3214570":{"name":"Disconnect","type":"game","prices":[[1798463851,359,599,40,1799085600]]},
-"3234570":{"name":"Deep in Enemy Territory","type":"game","prices":[[1798463835,1395,1395,0]]},
+"3234570":{"name":"Deep in Enemy Territory","type":"game","prices":[[1798463835,1395,1395,0],[1798760883,1799,1799,0]]},
 "3254570":{"name":"Eufloria Classic","type":"game","prices":[[1798463890,277,1850,85,1799085600]]},
 "3264570":{"name":"Last Landlord","type":"game","prices":[[1798464044,3275,3275,0]]},
 "3284570":{"name":"Paradox: The Breaking of Time Demo","type":"demo","prices":[[1798464163,0,0,0]]},
@@ -276,5 +276,6 @@
 "5784570":{"name":"STEEL PRINCESS Demo","type":"demo","prices":[[1798464564,0,0,0]]},
 "5854570":{"name":"FOB Thunder Demo","type":"demo","prices":[[1798463927,0,0,0]]},
 "5884570":{"name":"1000 Princes 2 Demo: Loving You Is My Duty","type":"demo","prices":[[1798463677,0,0,0]]},
+"5904570":{"name":"Inknest Demo","type":"demo","prices":[[1798761057,0,0,0]]},
 "5944570":{"name":"Harvest Millions Idle Farm Demo","type":"demo","prices":[[1798674807,0,0,0]]}
 }

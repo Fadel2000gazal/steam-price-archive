@@ -221,7 +221,7 @@
 "5423480":{"name":"Slime, Get out!","type":"game","prices":[[1798464296,727,909,20,1799085600]]},
 "5433480":{"name":"The Lords Next Door","type":"game","prices":[[1798464389,0,0,0]]},
 "5473480":{"name":"After the Wane Soundtrack","type":"music","prices":[[1798463693,1239,1549,20,1799085600]]},
-"5503480":{"name":"Nine Legion","type":"game","prices":[[1798464132,179,299,40,1798740037]]},
+"5503480":{"name":"Nine Legion","type":"game","prices":[[1798464132,179,299,40,1798740037],[1798761176,299,299,0]]},
 "5523480":{"name":"SALVOR Demo","type":"demo","prices":[[1798464264,0,0,0]]},
 "5543480":{"name":"DEEP FORTRESS Demo","type":"demo","prices":[[1798463835,0,0,0]]},
 "5553480":{"name":"DOMAIN RUSH - MONSTERS, DICE & DOMAINS Demo","type":"demo","prices":[[1798463853,0,0,0]]},
@@ -230,5 +230,6 @@
 "5613480":{"name":"Chip Away Demo","type":"demo","prices":[[1798463784,0,0,0]]},
 "5803480":{"name":"Zombie Cargo Demo","type":"demo","prices":[[1798464518,0,0,0]]},
 "5823480":{"name":"Evertrail Idle Demo","type":"demo","prices":[[1798463890,0,0,0]]},
-"5893480":{"name":"Robbing Hamster Demo","type":"demo","prices":[[1798675088,0,0,0]]}
+"5893480":{"name":"Robbing Hamster Demo","type":"demo","prices":[[1798675088,0,0,0]]},
+"5933480":{"name":"Bleed Out Demo","type":"demo","prices":[[1798760795,0,0,0]]}
 }

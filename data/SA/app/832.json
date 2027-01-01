@@ -171,7 +171,7 @@
 "3888320":{"name":"Trails in the Sky 1st Chapter - Resort Style Swimsuits (Estelle & Joshua)","type":"dlc","prices":[[1798464432,1650,1650,0]]},
 "3938320":{"name":"City Lights, Old Flames Original Soundtrack","type":"music","prices":[[1798463789,525,525,0]]},
 "3948320":{"name":"Jumbot","type":"game","prices":[[1798464022,795,795,0]]},
-"3978320":{"name":"13 柱庭 / Cabal 13","type":"game","prices":[[1798463677,2675,2675,0]]},
+"3978320":{"name":"13 柱庭 / Cabal 13","type":"game","prices":[[1798463677,2675,2675,0],[1798760724,1872,2675,30,1799085600]]},
 "3988320":{"name":"Contractors Showdown : ExfilZone - Stealth Ops Spray Pack","type":"dlc","prices":[[1798463805,995,995,0]]},
 "3998320":{"name":"Coin Idle - Money printer #1","type":"dlc","prices":[[1798463799,525,525,0]]},
 "4038320":{"name":"This Ain’t Even Poker, Ya Joker","type":"game","prices":[[1798464407,1162,2325,50,1799085600]]},
@@ -186,7 +186,7 @@
 "4198320":{"name":"The Girl Walks Back Demo","type":"demo","prices":[[1798464377,0,0,0]]},
 "4208320":{"name":"Synth Riders: Lady Gaga - \"Disease\"","type":"dlc","prices":[[1798464351,487,609,20,1799085600]]},
 "4248320":{"name":"NORSE: Oath of Blood - Special Edition DLC","type":"dlc","prices":[[1798464137,899,2249,60,1799085600]]},
-"4268320":{"name":"Quixotic","type":"game","prices":[[1798464212,7195,7195,0]]},
+"4268320":{"name":"Quixotic","type":"game","prices":[[1798464212,7195,7195,0],[1798761251,3499,3499,0]]},
 "4308320":{"name":"K-CHESS OMEGA","type":"game","prices":[[1798464025,1349,1349,0]]},
 "4408320":{"name":"BATTLE BEARS GOLD","type":"game","prices":[[1798463732,1719,2149,20,1799085600]]},
 "4418320":{"name":"Trombone Rumble","type":"game","prices":[[1798464444,1195,1195,0]]},
@@ -204,6 +204,7 @@
 "4678320":{"name":"Laballatory Demo","type":"demo","prices":[[1798464040,0,0,0]]},
 "4698320":{"name":"Namto (Ñamto) Demo","type":"demo","prices":[[1798464121,0,0,0]]},
 "4718320":{"name":"Mopet Studio","type":"game","prices":[[1798464106,1349,1349,0]]},
+"4778320":{"name":"Aiya Desire","type":"game","prices":[[1798760744,2039,2399,15,1799949604]]},
 "4798320":{"name":"Cook & Click","type":"game","prices":[[1798463805,449,599,25,1799085600]]},
 "4818320":{"name":"Backrooms Anomaly - Supporter Pack","type":"dlc","prices":[[1798463728,636,909,30,1799085600]]},
 "4878320":{"name":"Dotty Bead: Mythical Beasts & Divine Creatures","type":"dlc","prices":[[1798463859,245,315,22,1799085600]]},
@@ -239,5 +240,6 @@
 "5568320":{"name":"Chinese-Style Exams","type":"game","prices":[[1798463784,299,299,0]]},
 "5578320":{"name":"Kukata: Word of Ghosts Demo","type":"demo","prices":[[1798464038,0,0,0]]},
 "5638320":{"name":"ぬいぐるみスラッシュ","type":"game","prices":[[1798464521,299,299,0]]},
-"5788320":{"name":"Tidy Up The Space Station Demo","type":"demo","prices":[[1798464410,0,0,0]]}
+"5788320":{"name":"Tidy Up The Space Station Demo","type":"demo","prices":[[1798464410,0,0,0]]},
+"5948320":{"name":"Beadroom Demo","type":"demo","prices":[[1798760782,0,0,0]]}
 }

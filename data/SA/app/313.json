@@ -141,7 +141,7 @@
 "3063130":{"name":"Coconut","type":"game","prices":[[1798463796,0,0,0]]},
 "3103130":{"name":"The Untethered Void Demo","type":"demo","prices":[[1798464401,0,0,0]]},
 "3113130":{"name":"Ravenswatch - Digital Artbook","type":"dlc","prices":[[1798464218,1276,1595,20,1799085600]]},
-"3143130":{"name":"Lowlands Conquest","type":"game","prices":[[1798464065,1015,1195,15,1798740056]]},
+"3143130":{"name":"Lowlands Conquest","type":"game","prices":[[1798464065,1015,1195,15,1798740056],[1798761110,1195,1195,0]]},
 "3153130":{"name":"Element Warriors","type":"game","prices":[[1798463877,795,795,0]]},
 "3163130":{"name":"Artificial Nexus - Demo","type":"demo","prices":[[1798463715,0,0,0]]},
 "3173130":{"name":"Gun Frog","type":"game","prices":[[1798463966,597,1195,50,1799085600]]},
@@ -252,5 +252,6 @@
 "5663130":{"name":"Boot Loot","type":"game","prices":[[1798463754,1394,1549,10,1798826415]]},
 "5733130":{"name":"My First Tarot Reading! — A Tale from Arcana Academy of Magic · Major Arcana","type":"game","prices":[[1798464570,1549,1549,0]]},
 "5793130":{"name":"Abyssal Starfeast Demo","type":"demo","prices":[[1798463689,0,0,0]]},
-"5823130":{"name":"AIREM SPORTS: Ski Jump Demo","type":"demo","prices":[[1798463696,0,0,0]]}
+"5823130":{"name":"AIREM SPORTS: Ski Jump Demo","type":"demo","prices":[[1798463696,0,0,0]]},
+"5843130":{"name":"SNIPER HILLS","type":"game","prices":[[1798761339,1529,1799,15,1799344848]]}
 }

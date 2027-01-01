@@ -253,8 +253,9 @@
 "5522380":{"name":"Market Fit Demo","type":"demo","prices":[[1798464076,0,0,0]]},
 "5582380":{"name":"Dread Arcana","type":"game","prices":[[1798463861,2949,2949,0]]},
 "5602380":{"name":"Clockwork Battery Demo","type":"demo","prices":[[1798464524,0,0,0]]},
-"5662380":{"name":"Lampkeeper's Workshop: Tower Defense","type":"game","prices":[[1798464040,1919,2399,20,1798740055]]},
+"5662380":{"name":"Lampkeeper's Workshop: Tower Defense","type":"game","prices":[[1798464040,1919,2399,20,1798740055],[1798761089,2399,2399,0]]},
 "5742380":{"name":"Raid Squad RPG","type":"game","prices":[[1798588647,1084,1549,30,1799776826]]},
 "5782380":{"name":"Idle Isle - Port","type":"dlc","prices":[[1798464001,609,609,0]]},
-"5852380":{"name":"Push Their Buttons - Multiplayer","type":"dlc","prices":[[1798675056,1549,1549,0]]}
+"5852380":{"name":"Push Their Buttons - Multiplayer","type":"dlc","prices":[[1798675056,1549,1549,0]]},
+"6042380":{"name":"The Genuine Article Demo","type":"demo","prices":[[1798761414,0,0,0]]}
 }

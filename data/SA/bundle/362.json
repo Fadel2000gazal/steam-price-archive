@@ -41,12 +41,12 @@
 "93624":{"name":"Chained Beasts x Chained Together","type":"bundle","prices":[[1798463782,3579,5259,32,1799085600]]},
 "93625":{"name":"Overhours x Deepstone Rift","type":"bundle","prices":[[1798463838,4390,5488,20,1799085600]]},
 "93626":{"name":"Hotties and Shotties","type":"bundle","prices":[[1798463817,3138,4598,32,1799085600]]},
-"103621":{"name":"Aqua Factory x Farm Factory x Mineral Mining","type":"bundle","prices":[[1798463710,7347,9830,25,1798740042]]},
-"103623":{"name":"Aqua Factory x Farm Factory x Food Processing","type":"bundle","prices":[[1798463710,7218,9830,27,1798740042]]},
-"103624":{"name":"Aqua Factory x Farm Factory x Ranch Farm","type":"bundle","prices":[[1798463710,6959,9830,29,1798740042]]},
-"103625":{"name":"Aqua Factory x Farm Factory x Hydroponics","type":"bundle","prices":[[1798463710,6419,9267,31,1798740042]]},
-"103627":{"name":"Aqua Factory x Farm Factory x Coastal Kitchen","type":"bundle","prices":[[1798463710,6419,9267,31,1798740042]]},
-"103629":{"name":"Aqua Factory x Farm Factory x School Owner","type":"bundle","prices":[[1798463710,8106,10617,24,1798740042]]},
+"103621":{"name":"Aqua Factory x Farm Factory x Mineral Mining","type":"bundle","prices":[[1798463710,7347,9830,25,1798740042],[1798760757,8022,9830,18,1799085600]]},
+"103623":{"name":"Aqua Factory x Farm Factory x Food Processing","type":"bundle","prices":[[1798463710,7218,9830,27,1798740042],[1798760757,7893,9830,20,1799085600]]},
+"103624":{"name":"Aqua Factory x Farm Factory x Ranch Farm","type":"bundle","prices":[[1798463710,6959,9830,29,1798740042],[1798760757,7634,9830,22,1799085600]]},
+"103625":{"name":"Aqua Factory x Farm Factory x Hydroponics","type":"bundle","prices":[[1798463710,6419,9267,31,1798740042],[1798760757,7094,9267,23,1799085600]]},
+"103627":{"name":"Aqua Factory x Farm Factory x Coastal Kitchen","type":"bundle","prices":[[1798463710,6419,9267,31,1798740042],[1798760757,7094,9267,23,1799085600]]},
+"103629":{"name":"Aqua Factory x Farm Factory x School Owner","type":"bundle","prices":[[1798463710,8106,10617,24,1798740042],[1798760757,9456,10617,11,1799085600]]},
 "113623":{"name":"Footbik x Desert Cleaner","type":"bundle","prices":[[1798463840,1897,1897,0]]},
 "113628":{"name":"DELIWHERE? x One More Chest!","type":"bundle","prices":[[1798463838,3135,3135,0]]}
 }

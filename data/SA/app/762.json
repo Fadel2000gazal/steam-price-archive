@@ -121,7 +121,7 @@
 "2677620":{"name":"Spider Inferno","type":"game","prices":[[1798464316,275,275,0]]},
 "2727620":{"name":"Bulwark: Falconeer Chronicles - Dreadnot","type":"dlc","prices":[[1798463764,0,0,0]]},
 "2737620":{"name":"TriviaQuest: Mythic Conquest","type":"game","prices":[[1798464444,2249,2249,0]]},
-"2747620":{"name":"Teacher of prophecy","type":"game","prices":[[1798464359,2495,2495,0]]},
+"2747620":{"name":"Teacher of prophecy","type":"game","prices":[[1798464359,2495,2495,0],[1798761397,3749,3749,0]]},
 "2757620":{"name":"Cosmic Slime Defense","type":"game","prices":[[1798463807,2050,2050,0]]},
 "2817620":{"name":"Machinika: Atlas","type":"game","prices":[[1798464070,1610,4600,65,1799085600]]},
 "2847620":{"name":"Golden Hand","type":"game","prices":[[1798463956,2349,2349,0]]},
@@ -243,5 +243,6 @@
 "5667620":{"name":"SUNSWORN Demo","type":"demo","prices":[[1798464339,0,0,0]]},
 "5677620":{"name":"Squeeze It Out","type":"game","prices":[[1798464319,1549,1549,0]]},
 "5687620":{"name":"CampingSim","type":"game","prices":[[1798463769,3179,5299,40,1798912844]]},
+"5787620":{"name":"Siegeform Demo","type":"demo","prices":[[1798761324,0,0,0]]},
 "5897620":{"name":"One Cue Army Demo","type":"demo","prices":[[1798464146,0,0,0]]}
 }

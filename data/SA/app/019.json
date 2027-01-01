@@ -237,7 +237,7 @@
 "5120190":{"name":"Blackout Route Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5130190":{"name":"The Adventures of Portos","type":"game","prices":[[1798464365,5362,5362,0]]},
 "5160190":{"name":"Don't Read It Demo","type":"demo","prices":[[1798463856,0,0,0]]},
-"5170190":{"name":"SumMon Demo","type":"demo","prices":[[1798464339,0,0,0]]},
+"5170190":{"name":"SumMon Demo","type":"demo","prices":[[1798464339,0,0,0],[1798761604,null]]},
 "5190190":{"name":"五局司 Demo","type":"demo","prices":[[1798464529,0,0,0]]},
 "5210190":{"name":"Offworlders: Galactic Ventures Demo","type":"demo","prices":[[1798464143,0,0,0]]},
 "5230190":{"name":"Daily Botanica - The Living Collection","type":"dlc","prices":[[1798463825,1349,1349,0]]},
@@ -247,7 +247,7 @@
 "5360190":{"name":"Calorie Pinball Demo","type":"demo","prices":[[1798463769,0,0,0]]},
 "5380190":{"name":"Just One More Fly","type":"game","prices":[[1798464025,2099,2099,0]]},
 "5410190":{"name":"All In: Reckoning","type":"game","prices":[[1798463700,299,299,0]]},
-"5450190":{"name":"Miko Rhythm","type":"game","prices":[[1798464092,909,909,0]]},
+"5450190":{"name":"Miko Rhythm","type":"game","prices":[[1798464092,909,909,0],[1798761135,299,299,0]]},
 "5490190":{"name":"Grazed - Supporter Pack","type":"dlc","prices":[[1798463961,487,609,20,1799085600]]},
 "5500190":{"name":"GrassCutting","type":"game","prices":[[1798463961,909,909,0]]},
 "5530190":{"name":"Let's Duck! Demo","type":"demo","prices":[[1798464050,0,0,0]]},
@@ -261,5 +261,6 @@
 "5800190":{"name":"Spectrum HEX","type":"game","prices":[[1798588763,1719,2149,20,1799172040]]},
 "5830190":{"name":"The Fox Exorcist wanted to be respected. - The Harang Observation Diary","type":"dlc","prices":[[1798464377,335,395,15,1799258402]]},
 "5860190":{"name":"Beyond the Gates: Guildmaster Demo","type":"demo","prices":[[1798463740,0,0,0]]},
-"5890190":{"name":"GREYS Demo","type":"demo","prices":[[1798463964,0,0,0]]}
+"5890190":{"name":"GREYS Demo","type":"demo","prices":[[1798463964,0,0,0]]},
+"6010190":{"name":"Big In Belgium: A Record Label Sim Demo","type":"demo","prices":[[1798760790,0,0,0]]}
 }

@@ -226,12 +226,13 @@
 "5360800":{"name":"Magic Kitchen Demo","type":"demo","prices":[[1798464070,0,0,0]]},
 "5370800":{"name":"Cambell’s Oddity Box - The Atlas Pact","type":"dlc","prices":[[1798463769,0,0,0]]},
 "5390800":{"name":"Ricochet: Moonlit Gardens Demo","type":"demo","prices":[[1798464231,0,0,0]]},
-"5410800":{"name":"Forty Days Dark","type":"game","prices":[[1798463930,1079,1199,10,1798740044]]},
+"5410800":{"name":"Forty Days Dark","type":"game","prices":[[1798463930,1079,1199,10,1798740044],[1798760977,1199,1199,0]]},
 "5440800":{"name":"OMSI 2 Add-on O560 III Series","type":"dlc","prices":[[1798464146,3439,4299,20,1799085600]]},
 "5460800":{"name":"Target One - Battle Royale","type":"game","prices":[[1798464357,0,0,0]]},
 "5500800":{"name":"Dwarf Forge Demo","type":"demo","prices":[[1798463872,0,0,0]]},
 "5510800":{"name":"Super Clown Traps","type":"game","prices":[[1798464339,209,909,77,1799085600]]},
 "5650800":{"name":"UNHOLY PEPPERONI Demo","type":"demo","prices":[[1798464455,0,0,0]]},
 "5670800":{"name":"One Long Peel Demo","type":"demo","prices":[[1798464149,0,0,0]]},
-"5820800":{"name":"Cryo Corps Demo","type":"demo","prices":[[1798463817,0,0,0]]}
+"5820800":{"name":"Cryo Corps Demo","type":"demo","prices":[[1798463817,0,0,0]]},
+"5970800":{"name":"Senio Demo","type":"demo","prices":[[1798761313,0,0,0]]}
 }

@@ -247,6 +247,7 @@
 "4684210":{"name":"Puzzling Places - Tokyo","type":"dlc","prices":[[1798464209,1599,1599,0]]},
 "4694210":{"name":"Le Mans Ultimate - US Track Pack 3","type":"dlc","prices":[[1798464044,7499,7499,0]]},
 "4794210":{"name":"Maids of Storm: Love Delivery Pack","type":"dlc","prices":[[1798464073,539,599,10,1799085600]]},
+"4804210":{"name":"Eve Browser","type":"software","prices":[[1798760935,0,0,0]]},
 "4844210":{"name":"Ancient Chinese Grand Strategy","type":"game","prices":[[1798464532,1349,1349,0]]},
 "4854210":{"name":"In Tenebris Demo","type":"demo","prices":[[1798464006,0,0,0]]},
 "4894210":{"name":"The Luraleid","type":"game","prices":[[1798464389,1049,2099,50,1799085600]]},
@@ -284,7 +285,7 @@
 "5664210":{"name":"百鬼夜市 -Yokai Claw Duel-","type":"game","prices":[[1798464556,909,909,0]]},
 "5674210":{"name":"Ping Pong with Augments Demo","type":"demo","prices":[[1798464180,0,0,0]]},
 "5684210":{"name":"Lunia Demo","type":"demo","prices":[[1798464067,0,0,0]]},
-"5734210":{"name":"Mile 47","type":"game","prices":[[1798464092,1439,1799,20,1798740057]]},
+"5734210":{"name":"Mile 47","type":"game","prices":[[1798464092,1439,1799,20,1798740057],[1798761135,1799,1799,0]]},
 "5774210":{"name":"Burn Rate","type":"game","prices":[[1798463764,299,299,0]]},
 "5784210":{"name":"Hapervil Demo","type":"demo","prices":[[1798463972,0,0,0]]}
 }

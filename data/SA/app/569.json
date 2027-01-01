@@ -210,6 +210,7 @@
 "4685690":{"name":"Fantasy Grounds - Delve - How to Build & Survive Deadly Dungeons (5E Compatible)","type":"dlc","prices":[[1798463901,5849,5849,0]]},
 "4705690":{"name":"Galaxiwilds Demo","type":"demo","prices":[[1798463943,0,0,0]]},
 "4725690":{"name":"Parcel Panic Demo","type":"demo","prices":[[1798464163,0,0,0]]},
+"4765690":{"name":"Caravans of the Cutting Sands","type":"game","prices":[[1798760820,608,761,20,1799344820]]},
 "4785690":{"name":"Sixtar Gate: STARTRAIL - Berry Melody Collaboration Pack","type":"dlc","prices":[[1798464290,1469,1469,0]]},
 "4795690":{"name":"Guard Her - Full Version","type":"dlc","prices":[[1798463966,599,599,0]]},
 "4855690":{"name":"Mouse Pointer","type":"software","prices":[[1798464109,0,0,0]]},
@@ -239,12 +240,13 @@
 "5445690":{"name":"Stygian: Outer Gods Digital Artbook","type":"dlc","prices":[[1798464336,1079,1349,20,1799085600]]},
 "5515690":{"name":"Space Defender: Frontier Squadron - Supporter Pack","type":"dlc","prices":[[1798464310,1549,1549,0]]},
 "5535690":{"name":"The Dragon's Mint","type":"game","prices":[[1798464374,1549,1549,0]]},
-"5545690":{"name":"MISHA – Warm & Frosty","type":"dlc","prices":[[1798464098,1619,1799,10,1798740039]]},
+"5545690":{"name":"MISHA – Warm & Frosty","type":"dlc","prices":[[1798464098,1619,1799,10,1798740039],[1798761141,1799,1799,0]]},
 "5595690":{"name":"万仙","type":"game","prices":[[1798464526,0,0,0]]},
 "5635690":{"name":"Own The Map - Grand Getaways","type":"dlc","prices":[[1798464158,1199,1199,0]]},
 "5675690":{"name":"Solarflare - Decks of Destiny","type":"game","prices":[[1798464305,3654,4299,15,1799344856]]},
 "5735690":{"name":"Rastergeist Demo","type":"demo","prices":[[1798464218,0,0,0]]},
 "5745690":{"name":"Rhythm Antics Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5795690":{"name":"Rhyme Invasion","type":"game","prices":[[1798464231,2699,2699,0]]},
+"5835690":{"name":"Angel Legion-DLC Sexy Beach E","type":"dlc","prices":[[1798760752,0,0,0]]},
 "5885690":{"name":"The Last Update Demo","type":"demo","prices":[[1798464387,0,0,0]]}
 }

@@ -195,7 +195,7 @@
 "4297260":{"name":"Syncron Arena Demo","type":"demo","prices":[[1798464535,0,0,0]]},
 "4307260":{"name":"Memories : Silenced","type":"game","prices":[[1798464087,976,1395,30,1799085600]]},
 "4337260":{"name":"SkyCore Demo","type":"demo","prices":[[1798464538,0,0,0]]},
-"4357260":{"name":"DunDie Demo","type":"demo","prices":[[1798463866,0,0,0]]},
+"4357260":{"name":"DunDie Demo","type":"demo","prices":[[1798463866,0,0,0],[1798761604,null]]},
 "4367260":{"name":"The Slayer's Rest","type":"game","prices":[[1798464398,0,0,0]]},
 "4387260":{"name":"Star Child Demo","type":"demo","prices":[[1798464322,0,0,0]]},
 "4417260":{"name":"RPG Maker MZ - Memories In Breeze","type":"dlc","prices":[[1798464252,2759,3449,20,1799085600]]},
@@ -250,6 +250,7 @@
 "5777260":{"name":"Tower Realm : System Cultivating Chapter 2","type":"dlc","prices":[[1798464429,269,299,10,1799431226]]},
 "5787260":{"name":"Do the Dishes - Tidy Up the Restaurant","type":"game","prices":[[1798463853,1195,2203,46,1799085600]]},
 "5797260":{"name":"마법 학교와 차원 침략자 Demo","type":"demo","prices":[[1798464567,0,0,0]]},
+"5817260":{"name":"One More Egg","type":"game","prices":[[1798761192,1316,1549,15,1799344846]]},
 "5837260":{"name":"RETROPULSE Lunar","type":"game","prices":[[1798464229,545,909,40,1799690444]]},
 "5857260":{"name":"TOP DPS Demo","type":"demo","prices":[[1798464426,0,0,0]]}
 }

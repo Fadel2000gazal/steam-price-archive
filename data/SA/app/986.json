@@ -69,7 +69,7 @@
 "1569860":{"name":"BLACK WITCHCRAFT - Digital Artbook","type":"dlc","prices":[[1798463744,1329,1899,30,1799085600]]},
 "1589860":{"name":"MAYBE I CAN","type":"game","prices":[[1798464081,1536,2195,30,1799085600]]},
 "1599860":{"name":"Vanaris Tactics","type":"game","prices":[[1798464464,899,2249,60,1799085600]]},
-"1609860":{"name":"Dungeonite","type":"game","prices":[[1798463869,2195,2195,0]]},
+"1609860":{"name":"Dungeonite","type":"game","prices":[[1798463869,2195,2195,0],[1798760913,1097,2195,50,1799085600]]},
 "1639860":{"name":"Magic Manny","type":"game","prices":[[1798464070,192,275,30,1799085600]]},
 "1649860":{"name":"Krut: The Mythic Wings","type":"game","prices":[[1798464038,548,2195,75,1799085600]]},
 "1669860":{"name":"Rhythium - Support the creator pack - DLC","type":"dlc","prices":[[1798464231,646,995,35,1799085600]]},
@@ -234,6 +234,7 @@
 "5769860":{"name":"Club XV: Rugby Manager Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5829860":{"name":"Goblin Stew","type":"game","prices":[[1798463953,0,0,0]]},
 "5839860":{"name":"Glyphcast Demo","type":"demo","prices":[[1798674785,0,0,0]]},
-"5849860":{"name":"Longbows & Potatoes - Spudjökull","type":"dlc","prices":[[1798464059,818,909,10,1798740037]]},
-"5859860":{"name":"After Dark Street Food Demo","type":"demo","prices":[[1798463693,0,0,0]]}
+"5849860":{"name":"Longbows & Potatoes - Spudjökull","type":"dlc","prices":[[1798464059,818,909,10,1798740037],[1798761104,909,909,0]]},
+"5859860":{"name":"After Dark Street Food Demo","type":"demo","prices":[[1798463693,0,0,0]]},
+"5899860":{"name":"Get Me Off This Rock! Demo","type":"demo","prices":[[1798760994,0,0,0]]}
 }

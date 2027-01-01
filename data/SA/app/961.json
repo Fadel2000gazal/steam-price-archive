@@ -215,11 +215,12 @@
 "4749610":{"name":"Birds of Impalatism Demo","type":"demo","prices":[[1798463742,0,0,0]]},
 "4839610":{"name":"100 Oktoberfest Cats","type":"game","prices":[[1798463675,599,599,0]]},
 "4849610":{"name":"RED FLAG Demo","type":"demo","prices":[[1798464220,0,0,0]]},
+"4859610":{"name":"Unburied","type":"game","prices":[[1798761490,2654,2949,10,1799949635]]},
 "4889610":{"name":"Ice Cream Hero","type":"game","prices":[[1798464001,0,0,0]]},
 "4929610":{"name":"Deliria Soundtrack","type":"music","prices":[[1798463838,1599,1599,0]]},
 "4939610":{"name":"Damage Shogi","type":"game","prices":[[1798463825,1149,1149,0]]},
 "5019610":{"name":"YOU MUST SLEEP: Ravenous Nightmares Demo","type":"demo","prices":[[1798464512,0,0,0]]},
-"5039610":{"name":"Paper Bride 8 Tree of Myriadborn","type":"game","prices":[[1798464558,2654,2949,10,1798740022]]},
+"5039610":{"name":"Paper Bride 8 Tree of Myriadborn","type":"game","prices":[[1798464558,2654,2949,10,1798740022],[1798761589,2949,2949,0]]},
 "5049610":{"name":"The Varitav","type":"game","prices":[[1798464404,1316,1549,15,1799604011]]},
 "5069610":{"name":"Pokoje Demo","type":"demo","prices":[[1798464189,0,0,0]]},
 "5109610":{"name":"Istanbul Cats","type":"game","prices":[[1798464017,299,599,50,1799085600]]},
@@ -227,7 +228,7 @@
 "5149610":{"name":"Phantom Cardia: Astral Card Duel Demo","type":"demo","prices":[[1798464172,0,0,0]]},
 "5199610":{"name":"No Fly Zone","type":"game","prices":[[1798464132,1349,1349,0]]},
 "5259610":{"name":"House Trap Demo","type":"demo","prices":[[1798463993,0,0,0]]},
-"5269610":{"name":"Queen's Blade Re:Build Costume Pack: \"Desired Bunny\" Standard Edition","type":"dlc","prices":[[1798464209,929,1549,40,1798740006]]},
+"5269610":{"name":"Queen's Blade Re:Build Costume Pack: \"Desired Bunny\" Standard Edition","type":"dlc","prices":[[1798464209,929,1549,40,1798740006],[1798761248,1549,1549,0]]},
 "5279610":{"name":"Hot Human Demo","type":"demo","prices":[[1798463993,0,0,0]]},
 "5319610":{"name":"TRY IT","type":"game","prices":[[1798464446,0,0,0]]},
 "5369610":{"name":"Realm Protectors Demo","type":"demo","prices":[[1798464220,0,0,0]]},
@@ -240,6 +241,8 @@
 "5549610":{"name":"Tallymark Demo","type":"demo","prices":[[1798464357,0,0,0]]},
 "5619610":{"name":"One More Shift Demo","type":"demo","prices":[[1798464149,0,0,0]]},
 "5659610":{"name":"MerryMess","type":"game","prices":[[1798464087,1549,1549,0]]},
+"5669610":{"name":"Delveryn","type":"game","prices":[[1798760885,2064,2949,30,1799949632]]},
 "5709610":{"name":"Until the Last Machine Demo","type":"demo","prices":[[1798464458,0,0,0]]},
-"5719610":{"name":"Battle Hanafuda - Original Sound Track","type":"music","prices":[[1798463732,1769,2949,40,1798740045]]}
+"5719610":{"name":"Battle Hanafuda - Original Sound Track","type":"music","prices":[[1798463732,1769,2949,40,1798740045],[1798760780,2949,2949,0]]},
+"5949610":{"name":"SEMONEMO Demo","type":"demo","prices":[[1798761313,0,0,0]]}
 }

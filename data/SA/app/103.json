@@ -169,7 +169,7 @@
 "3221030":{"name":"幽霊写真-GhostShot","type":"game","prices":[[1798464541,1195,1195,0]]},
 "3231030":{"name":"Mountain Hook","type":"game","prices":[[1798464109,795,795,0]]},
 "3241030":{"name":"Hack and Slash Fury","type":"game","prices":[[1798463969,2060,2575,20,1799085600]]},
-"3291030":{"name":"SLASHING NIGHT","type":"game","prices":[[1798464296,839,2099,60,1799085600]]},
+"3291030":{"name":"SLASHING NIGHT","type":"game","prices":[[1798464296,839,2099,60,1799085600],[1798761333,734,2099,65,1799085600]]},
 "3301030":{"name":"ダンジョン人狼 　人狼ジャッジメント　SP2アイコン","type":"dlc","prices":[[1798464524,7195,7195,0]]},
 "3311030":{"name":"Movavi Video Editor 2025 - Text Projection Overlay Pack","type":"dlc","prices":[[1798464109,2037,3395,40,1799085600]]},
 "3331030":{"name":"Annie's School Trip Demo","type":"demo","prices":[[1798463708,0,0,0]]},
@@ -265,5 +265,6 @@
 "5541030":{"name":"POSTGAME Demo","type":"demo","prices":[[1798464192,0,0,0]]},
 "5561030":{"name":"1000 Princes: ChouChou Condo - Desktop Widgets","type":"dlc","prices":[[1798463677,299,299,0]]},
 "5571030":{"name":"Mancalero - Table Tournament","type":"dlc","prices":[[1798464076,609,609,0]]},
-"5671030":{"name":"Baseball Story","type":"game","prices":[[1798463732,3499,3499,0]]}
+"5671030":{"name":"Baseball Story","type":"game","prices":[[1798463732,3499,3499,0]]},
+"5921030":{"name":"Rogue-Bot Factory Demo","type":"demo","prices":[[1798761282,0,0,0]]}
 }

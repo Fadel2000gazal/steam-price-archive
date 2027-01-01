@@ -245,7 +245,7 @@
 "5138850":{"name":"Hodrimeydan","type":"game","prices":[[1798463987,0,0,0]]},
 "5168850":{"name":"Project Poker Demo","type":"demo","prices":[[1798464201,0,0,0]]},
 "5198850":{"name":"Vicelock - Tactical Roguelite RPG Demo","type":"demo","prices":[[1798464467,0,0,0]]},
-"5218850":{"name":"Geo-Political Simulator 2027 Edition","type":"game","prices":[[1798463948,16167,18696,14,1799085600]]},
+"5218850":{"name":"Geo-Political Simulator 2027 Edition","type":"game","prices":[[1798463948,16167,18696,14,1799085600],[1798760994,14311,18696,23,1799085600]]},
 "5228850":{"name":"Go Fish: The Card Game? Demo","type":"demo","prices":[[1798464564,0,0,0]]},
 "5238850":{"name":"Xenogarden Demo","type":"demo","prices":[[1798464505,0,0,0]]},
 "5308850":{"name":"Dispatch Dash Demo","type":"demo","prices":[[1798463851,0,0,0]]},
@@ -260,7 +260,7 @@
 "5628850":{"name":"The Misprint: One in a Million Words","type":"game","prices":[[1798464389,1239,1549,20,1798653602],[1798675258,1549,1549,0]]},
 "5768850":{"name":"InkQuest – Exporter for Android™","type":"dlc","prices":[[1798464009,2699,2699,0]]},
 "5798850":{"name":"Fantasy Grounds - Chaos Rising","type":"dlc","prices":[[1798588297,3749,3749,0]]},
-"5828850":{"name":"Jackpot Jam Demo","type":"demo","prices":[[1798464017,0,0,0]]},
+"5828850":{"name":"DeadleveR Demo","type":"demo","prices":[[1798464017,0,0,0]]},
 "5838850":{"name":"Tainted Grail: The Fall of Avalon - Tuathan Bonus Content","type":"dlc","prices":[[1798464354,0,0,0]]},
 "5848850":{"name":"Doomsday Hotel: Living Guests, Please Sign In Demo","type":"demo","prices":[[1798463856,0,0,0]]}
 }

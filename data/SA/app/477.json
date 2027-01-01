@@ -239,5 +239,6 @@
 "5824770":{"name":"Three Kingdoms: March - Sengoku Japan","type":"dlc","prices":[[1798588872,2249,2249,0]]},
 "5854770":{"name":"Chest & Blade - Treasure Pack","type":"dlc","prices":[[1798463784,299,299,0]]},
 "5864770":{"name":"Money Print Lane Demo","type":"demo","prices":[[1798464100,0,0,0]]},
-"5894770":{"name":"Rat Foods Inc. Demo","type":"demo","prices":[[1798675066,0,0,0]]}
+"5894770":{"name":"Rat Foods Inc. Demo","type":"demo","prices":[[1798675066,0,0,0]]},
+"5904770":{"name":"BarkBar Demo","type":"demo","prices":[[1798760780,0,0,0]]}
 }

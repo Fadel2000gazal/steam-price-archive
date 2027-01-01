@@ -236,10 +236,12 @@
 "5349440":{"name":"Puzzles Meteorites Artbook","type":"dlc","prices":[[1798464209,137,1370,90,1799085600]]},
 "5379440":{"name":"Draw Chess","type":"game","prices":[[1798588253,0,0,0]]},
 "5439440":{"name":"Overexposed Demo","type":"demo","prices":[[1798464158,0,0,0]]},
+"5459440":{"name":"Slow Mowing Demo","type":"demo","prices":[[1798761336,0,0,0]]},
 "5469440":{"name":"Legends Reloaded Demo","type":"demo","prices":[[1798464047,0,0,0]]},
 "5489440":{"name":"A Week Before Autumn Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "5499440":{"name":"Beetleball - The Gluttonous Gourmand's Glorious Gâteau Skin Pack","type":"dlc","prices":[[1798463737,1799,1999,10,1799085600]]},
 "5509440":{"name":"Lofi Drift","type":"game","prices":[[1798464059,909,909,0]]},
+"5529440":{"name":"Movavi Video Editor 2027","type":"software","prices":[[1798761154,19592,24490,20,1799344804]]},
 "5539440":{"name":"Collectible","type":"game","prices":[[1798463799,4299,4299,0]]},
 "5559440":{"name":"Captain Fuor","type":"game","prices":[[1798463772,1549,1549,0]]},
 "5619440":{"name":"Kubb: Viking Throwing Game","type":"game","prices":[[1798464038,909,909,0]]},
@@ -248,6 +250,7 @@
 "5789440":{"name":"Double R: Red Roulette Demo","type":"demo","prices":[[1798463859,0,0,0]]},
 "5799440":{"name":"Mallet Knights: The Puck of Destiny Demo","type":"demo","prices":[[1798464073,0,0,0]]},
 "5819440":{"name":"DP-47 Demo","type":"demo","prices":[[1798463859,0,0,0]]},
+"5839440":{"name":"Killing Free","type":"game","prices":[[1798761078,1919,2399,20,1799344802]]},
 "5869440":{"name":"Until Broken Demo","type":"demo","prices":[[1798464458,0,0,0]]},
 "5899440":{"name":"Cyber Maze Demo","type":"demo","prices":[[1798588211,0,0,0]]}
 }

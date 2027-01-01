@@ -247,7 +247,7 @@
 "5487500":{"name":"Geodancer Demo","type":"demo","prices":[[1798463948,0,0,0]]},
 "5497500":{"name":"Life Well","type":"game","prices":[[1798464054,1679,2399,30,1799085600]]},
 "5527500":{"name":"Trainz 2022 DLC - GySEV SGP Pack","type":"dlc","prices":[[1798464438,2399,2399,0]]},
-"5537500":{"name":"Fable of: Hero's Army","type":"game","prices":[[1798463896,2064,2949,30,1798740026]]},
+"5537500":{"name":"Fable of: Hero's Army","type":"game","prices":[[1798463896,2064,2949,30,1798740026],[1798760943,2949,2949,0]]},
 "5557500":{"name":"Stillwater: Coastal Maine Demo","type":"demo","prices":[[1798464331,0,0,0]]},
 "5647500":{"name":"Memory Games Fairytale Birds Soundtrack","type":"music","prices":[[1798464087,1370,1370,0]]},
 "5677500":{"name":"YOU Demo","type":"demo","prices":[[1798464509,0,0,0]]},
@@ -255,5 +255,6 @@
 "5717500":{"name":"조선 타이쿤 Demo","type":"demo","prices":[[1798464570,0,0,0]]},
 "5767500":{"name":"Hull Down Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "5787500":{"name":"Keysaster Soundtrack","type":"music","prices":[[1798464030,1549,1549,0]]},
-"5837500":{"name":"Whity Falls Demo","type":"demo","prices":[[1798464491,0,0,0]]}
+"5837500":{"name":"Whity Falls Demo","type":"demo","prices":[[1798464491,0,0,0]]},
+"5927500":{"name":"Don't Wake the Babies! Demo","type":"demo","prices":[[1798760900,0,0,0]]}
 }

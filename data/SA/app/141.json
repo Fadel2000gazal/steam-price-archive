@@ -260,8 +260,10 @@
 "5571410":{"name":"SEND MORE MEN","type":"game","prices":[[1798464276,2949,2949,0]]},
 "5601410":{"name":"Mahjong Space","type":"game","prices":[[1798464073,1239,1549,20,1798653636],[1798674914,1549,1549,0]]},
 "5611410":{"name":"Familiar Hotel Demo","type":"demo","prices":[[1798463898,0,0,0]]},
-"5641410":{"name":"Floor Zero: Hunters","type":"game","prices":[[1798463925,1239,1549,20,1798740020]]},
+"5641410":{"name":"Floor Zero: Hunters","type":"game","prices":[[1798463925,1239,1549,20,1798740020],[1798760972,1549,1549,0]]},
 "5691410":{"name":"Moby Donk","type":"game","prices":[[1798464098,0,0,0]]},
 "5881410":{"name":"Lucky Finds Demo","type":"demo","prices":[[1798464065,0,0,0]]},
-"5931410":{"name":"Shovel That Snow - Supporter Edition","type":"dlc","prices":[[1798464285,1199,1999,40,1799604036]]}
+"5931410":{"name":"Shovel That Snow - Supporter Edition","type":"dlc","prices":[[1798464285,1199,1999,40,1799604036]]},
+"5941410":{"name":"游迹成册 Demo","type":"demo","prices":[[1798761583,0,0,0]]},
+"6051410":{"name":"Neon Shapes Demo","type":"demo","prices":[[1798761171,0,0,0]]}
 }

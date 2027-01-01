@@ -76,6 +76,7 @@
 "1678260":{"name":"DCS: F-14A Fear the Bones Campaign","type":"dlc","prices":[[1798463830,3597,4497,20,1799085600]]},
 "1688260":{"name":"The Chameleon Soundtrack","type":"music","prices":[[1798464368,275,275,0]]},
 "1698260":{"name":"Holomento Demo","type":"demo","prices":[[1798463987,0,0,0]]},
+"1728260":{"name":"Veil of the Volcano","type":"game","prices":[[1798761502,3179,5299,40,1799949656]]},
 "1748260":{"name":"Circuit City","type":"game","prices":[[1798463789,795,795,0]]},
 "1758260":{"name":"ToBas Zombies","type":"game","prices":[[1798464423,525,525,0]]},
 "1768260":{"name":"Killer Worm 2","type":"game","prices":[[1798464030,137,2740,95,1799085600]]},
@@ -247,6 +248,7 @@
 "5338260":{"name":"We Roll at Dawn Demo","type":"demo","prices":[[1798464484,0,0,0]]},
 "5398260":{"name":"荒山诡宿 Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5458260":{"name":"모야이게임","type":"game","prices":[[1798464567,454,909,50,1799085600]]},
+"5498260":{"name":"Sort the Penguins","type":"game","prices":[[1798761344,545,909,40,1799949652]]},
 "5508260":{"name":"Reveal & Flip Chess","type":"game","prices":[[1798464229,909,909,0]]},
 "5528260":{"name":"Into the Crypt Original Soundtrack","type":"music","prices":[[1798464011,1549,1549,0]]},
 "5568260":{"name":"Taco Truck Simulator Demo","type":"demo","prices":[[1798464351,0,0,0]]},
@@ -255,6 +257,7 @@
 "5698260":{"name":"NeonWave Casino","type":"game","prices":[[1798588551,4289,5362,20,1799172018]]},
 "5768260":{"name":"Sawedoffmysteries for Kids: The Lost Letter","type":"game","prices":[[1798497692,545,909,40,1799085654]]},
 "5808260":{"name":"Pharm Fun Demo","type":"demo","prices":[[1798464172,0,0,0]]},
+"5828260":{"name":"The Cursed Hour – The Plague Pilgrim","type":"dlc","prices":[[1798761408,1549,1549,0]]},
 "5858260":{"name":"SWEEP A BILLION DEMO","type":"demo","prices":[[1798464348,0,0,0]]},
 "5888260":{"name":"Leyfall Demo","type":"demo","prices":[[1798464050,0,0,0]]}
 }

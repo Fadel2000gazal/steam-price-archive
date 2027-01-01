@@ -275,5 +275,6 @@
 "5820660":{"name":"Skyvar Idle Demo","type":"demo","prices":[[1798464293,0,0,0]]},
 "5850660":{"name":"Throne and Liberty Character Boost","type":"dlc","prices":[[1798464410,18995,18995,0]]},
 "5880660":{"name":"OverlayBoard - Daily Flow","type":"dlc","prices":[[1798464158,487,609,20,1799344814]]},
-"5890660":{"name":"Proxima Pilot Demo","type":"demo","prices":[[1798464204,0,0,0]]}
+"5890660":{"name":"Proxima Pilot Demo","type":"demo","prices":[[1798464204,0,0,0]]},
+"5930660":{"name":"WebHack Demo","type":"demo","prices":[[1798761521,0,0,0]]}
 }

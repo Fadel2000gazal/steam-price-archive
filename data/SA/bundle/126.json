@@ -51,8 +51,8 @@
 "91265":{"name":"X  Christmas Magic  Bundle 4 in 1","type":"bundle","prices":[[1798463787,6967,11860,41,1799085600]]},
 "91266":{"name":"Pack a Plush! x Folded Fables","type":"bundle","prices":[[1798463927,2487,3126,20,1799085600]]},
 "91268":{"name":"Bandit Simulator TD - Deluxe Edition","type":"bundle","prices":[[1798464535,5041,5295,5,1799085600]]},
-"111260":{"name":"Mudheim x Desert Cleaner","type":"bundle","prices":[[1798463840,2896,3283,12,1798740013]]},
+"111260":{"name":"Mudheim x Desert Cleaner","type":"bundle","prices":[[1798463840,2896,3283,12,1798740013],[1798760888,3283,3283,0]]},
 "111266":{"name":"Marble Mill x Desert Cleaner","type":"bundle","prices":[[1798463840,2167,2167,0]]},
-"111267":{"name":"Fungus Co. x Desert Cleaner","type":"bundle","prices":[[1798463840,2356,2788,15,1798740014]]},
-"111268":{"name":"KALAT x Desert Cleaner","type":"bundle","prices":[[1798463840,3090,3283,6,1798740023]]}
+"111267":{"name":"Fungus Co. x Desert Cleaner","type":"bundle","prices":[[1798463840,2356,2788,15,1798740014],[1798760888,2788,2788,0]]},
+"111268":{"name":"KALAT x Desert Cleaner","type":"bundle","prices":[[1798463840,3090,3283,6,1798740023],[1798760888,3283,3283,0]]}
 }

@@ -219,6 +219,7 @@
 "4956200":{"name":"The Hunter","type":"game","prices":[[1798464380,631,1149,45,1799085600]]},
 "4966200":{"name":"Marrow of Y","type":"game","prices":[[1798464076,257,2575,90,1799085600]]},
 "4986200":{"name":"Background RPG: Supporter Pack","type":"dlc","prices":[[1798463728,454,909,50,1799085600]]},
+"5086200":{"name":"Water & Healing","type":"game","prices":[[1798761519,3749,3749,0]]},
 "5096200":{"name":"Get Outta My Gut Demo","type":"demo","prices":[[1798463948,0,0,0]]},
 "5146200":{"name":"Greenhouse: Tidy Up!","type":"game","prices":[[1798463964,1079,1349,20,1799085600]]},
 "5156200":{"name":"Shanhai Exorcist: Yin-Yang Chronicles Demo","type":"demo","prices":[[1798464541,0,0,0]]},
@@ -241,8 +242,9 @@
 "5676200":{"name":"Idle Legions - 30 Pet Stones","type":"dlc","prices":[[1798464001,299,299,0]]},
 "5696200":{"name":"Your New Family Demo","type":"demo","prices":[[1798464512,0,0,0]]},
 "5796200":{"name":"Ability Roulette - Last Round Express - Night Express Bosses","type":"dlc","prices":[[1798463689,609,609,0]]},
-"5816200":{"name":"Kebab Shop Simulator Demo","type":"demo","prices":[[1798464027,0,0,0]]},
+"5816200":{"name":"Kebab Time Simulator Demo","type":"demo","prices":[[1798464027,0,0,0]]},
 "5906200":{"name":"I, Crafter #48: World #13","type":"dlc","prices":[[1798497391,0,0,0]]},
+"5936200":{"name":"R Engine™ Temple Pack","type":"dlc","prices":[[1798761251,5299,5299,0]]},
 "5956200":{"name":"Blacksmith Desktop Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5966200":{"name":"桌面幻想乡：自动躲弹幕，到点开饭 Demo","type":"demo","prices":[[1798464550,0,0,0]]}
 }

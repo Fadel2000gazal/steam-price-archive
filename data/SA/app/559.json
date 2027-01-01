@@ -236,6 +236,7 @@
 "5235590":{"name":"HITMAN WOA - The Host Pack","type":"dlc","prices":[[1798463987,1679,2099,20,1799085600]]},
 "5245590":{"name":"Sand Horde","type":"game","prices":[[1798464264,1349,1349,0]]},
 "5255590":{"name":"Parry X Break","type":"game","prices":[[1798464166,599,599,0]]},
+"5265590":{"name":"VoxelShooters","type":"game","prices":[[1798761510,2575,2575,0]]},
 "5275590":{"name":"Dirt Town","type":"game","prices":[[1798463849,6699,6699,0]]},
 "5285590":{"name":"SAM Arena Demo","type":"demo","prices":[[1798464264,0,0,0]]},
 "5305590":{"name":"Foxalot - Steal Together Demo","type":"demo","prices":[[1798463932,0,0,0]]},
@@ -257,7 +258,7 @@
 "5645590":{"name":"Puzzle Fossils Artbook","type":"dlc","prices":[[1798464207,1370,1370,0]]},
 "5675590":{"name":"TRACK RECORD: Music Career Tycoon Demo","type":"demo","prices":[[1798464432,0,0,0]]},
 "5735590":{"name":"KOMMUNALKA Soundtrack","type":"music","prices":[[1798464035,299,299,0]]},
-"5765590":{"name":"履歴書書き山雛!!","type":"game","prices":[[1798464541,1934,2149,10,1798740022]]},
+"5765590":{"name":"履歴書書き山雛!!","type":"game","prices":[[1798464541,1934,2149,10,1798740022],[1798761572,2149,2149,0]]},
 "5825590":{"name":"The Last Seed Demo","type":"demo","prices":[[1798464387,0,0,0]]},
 "5865590":{"name":"Lacuna CCG","type":"game","prices":[[1798464040,0,0,0]]}
 }

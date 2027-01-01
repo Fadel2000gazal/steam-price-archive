@@ -244,7 +244,7 @@
 "5131260":{"name":"Lone Lines: RPG Demo","type":"demo","prices":[[1798464059,0,0,0]]},
 "5141260":{"name":"The Plague Lords: Black Death Demo","type":"demo","prices":[[1798464395,0,0,0]]},
 "5161260":{"name":"Corgi Corgi Cor! : Home...sweet home.","type":"dlc","prices":[[1798463807,449,599,25,1799085600]]},
-"5171260":{"name":"Second Stage Demo","type":"demo","prices":[[1798464273,0,0,0]]},
+"5171260":{"name":"Second Stage Demo","type":"demo","prices":[[1798464273,0,0,0],[1798761604,null]]},
 "5201260":{"name":"Alchemy Master","type":"game","prices":[[1798463698,1500,1875,20,1799085600]]},
 "5271260":{"name":"DRAGONBOMB","type":"game","prices":[[1798463861,0,0,0]]},
 "5291260":{"name":"Choc Tactic for Chess Master - Song of FreeStyle","type":"dlc","prices":[[1798463787,1599,1599,0]]},

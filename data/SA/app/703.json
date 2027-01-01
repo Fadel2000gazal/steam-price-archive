@@ -267,5 +267,6 @@
 "5607030":{"name":"Mini Golf Shop Simulator Demo","type":"demo","prices":[[1798464095,0,0,0]]},
 "5697030":{"name":"Pocket Platoon","type":"game","prices":[[1798464189,0,0,0]]},
 "5737030":{"name":"RPG Maker MZ - Stat and Skill Levels","type":"dlc","prices":[[1798464252,3499,3499,0]]},
-"5817030":{"name":"Bus Driving Game: Hamanodai City Bus","type":"game","prices":[[1798588147,4769,5299,10,1799172037]]}
+"5817030":{"name":"Bus Driving Game: Hamanodai City Bus","type":"game","prices":[[1798588147,4769,5299,10,1799172037]]},
+"5827030":{"name":"SteadySight","type":"software","prices":[[1798761364,959,1199,20,1799949605]]}
 }

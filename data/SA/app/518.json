@@ -278,5 +278,6 @@
 "5615180":{"name":"The Final Gold Material Supply","type":"dlc","prices":[[1798464552,2699,2699,0]]},
 "5635180":{"name":"S.A.M. - Stasis Asset Management Case File","type":"dlc","prices":[[1798464261,909,909,0]]},
 "5655180":{"name":"Drunk Woodcutter Soundtrack","type":"music","prices":[[1798463866,609,609,0]]},
-"5765180":{"name":"The Ancients","type":"game","prices":[[1798464365,1316,1549,15,1798740033]]}
+"5765180":{"name":"The Ancients","type":"game","prices":[[1798464365,1316,1549,15,1798740033],[1798761403,1549,1549,0]]},
+"6015180":{"name":"Knightmaster Demo","type":"demo","prices":[[1798761083,0,0,0]]}
 }

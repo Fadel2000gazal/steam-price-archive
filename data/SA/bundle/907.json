@@ -1,6 +1,6 @@
 {
 "9072":{"name":"Apollo 11 VR & Apollo 11 VR HD","type":"bundle","prices":[[1798463710,1723,3447,50,1799085600]]},
-"9075":{"name":"NITE Team 4: Deluxe Edition","type":"bundle","prices":[[1798464132,4417,4417,0]]},
+"9075":{"name":"NITE Team 4: Deluxe Edition","type":"bundle","prices":[[1798464132,4417,4417,0],[1798761176,2544,4417,42,1799085600]]},
 "9076":{"name":"Agarest War + Mariage Set","type":"bundle","prices":[[1798463693,1695,5596,70,1799085600]]},
 "9077":{"name":"Agarest Series Complete Set","type":"bundle","prices":[[1798463693,2331,9597,76,1799085600]]},
 "39070":{"name":"Barnfinders and Robin Barnkeepers","type":"bundle","prices":[[1798463732,1237,8679,86,1799085600]]},
@@ -48,5 +48,6 @@
 "99076":{"name":"A Diamond Display × Monster and Snakes 1.1","type":"bundle","prices":[[1798464100,3335,60419,94,1799085600]]},
 "99077":{"name":"Soy Boy Incremental Bundle","type":"bundle","prices":[[1798463777,2311,2878,20,1799085600]]},
 "99079":{"name":"Cozy Forest Adventures","type":"bundle","prices":[[1798464380,2773,4094,32,1799085600]]},
-"119073":{"name":"An Incremental Game About Poo x Desert Cleaner","type":"bundle","prices":[[1798674515,2325,2743,15,1799863202]]}
+"119073":{"name":"An Incremental Game About Poo x Desert Cleaner","type":"bundle","prices":[[1798674515,2325,2743,15,1799863202]]},
+"119074":{"name":"Fluffs & Resources & Survivors - Flufftopia: Fluffmazing Edition & Just Keep Defending And Mining & Spooky Survivors","type":"bundle","prices":[[1798760972,1757,2869,39,1799085600]]}
 }

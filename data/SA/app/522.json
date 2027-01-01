@@ -282,5 +282,6 @@
 "5685220":{"name":"City Bus Manager - Tram Expansion","type":"dlc","prices":[[1798463789,4769,5299,10,1798480829],[1798497155,5299,5299,0]]},
 "5715220":{"name":"Crusaders vs One Billion Demons Demo","type":"demo","prices":[[1798463817,0,0,0]]},
 "5855220":{"name":"Train Trek - Heavy Ordnance Turret Pack","type":"dlc","prices":[[1798464435,1199,1199,0]]},
-"5915220":{"name":"GearBash Demo","type":"demo","prices":[[1798463945,0,0,0]]}
+"5915220":{"name":"GearBash Demo","type":"demo","prices":[[1798463945,0,0,0]]},
+"5935220":{"name":"R Engine™ Menu SFX","type":"dlc","prices":[[1798761251,1549,1549,0]]}
 }

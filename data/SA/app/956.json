@@ -256,8 +256,9 @@
 "5589560":{"name":"Sumi - Night In","type":"dlc","prices":[[1798464336,909,909,0]]},
 "5629560":{"name":"fogpost Demo","type":"demo","prices":[[1798463927,0,0,0]]},
 "5639560":{"name":"Rank the zombie triple pack Demo","type":"demo","prices":[[1798464218,0,0,0]]},
-"5699560":{"name":"Doodles Quiz Game Soundtrack","type":"music","prices":[[1798463856,224,299,25,1798740059]]},
+"5699560":{"name":"Doodles Quiz Game Soundtrack","type":"music","prices":[[1798463856,224,299,25,1798740059],[1798760900,299,299,0]]},
 "5799560":{"name":"The Quiet Empire Demo","type":"demo","prices":[[1798464395,0,0,0]]},
+"5819560":{"name":"Kid on Couch Quest Demo","type":"demo","prices":[[1798761078,0,0,0]]},
 "5869560":{"name":"A Luxury Apartment, Trust Me Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "6009560":{"name":"Trinketeers Demo","type":"demo","prices":[[1798497892,0,0,0]]}
 }

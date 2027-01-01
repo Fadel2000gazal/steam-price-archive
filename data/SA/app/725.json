@@ -259,7 +259,7 @@
 "5487250":{"name":"Warframe: Kullervo Prime Access - Complete Pack","type":"dlc","prices":[[1798464478,52000,52000,0]]},
 "5497250":{"name":"VoidHorde Demo","type":"demo","prices":[[1798464472,0,0,0]]},
 "5517250":{"name":"Shadow Realms RPG - Character Slot III","type":"dlc","prices":[[1798464279,1549,1549,0]]},
-"5547250":{"name":"Pufu","type":"game","prices":[[1798464204,1478,2957,50,1798740000]]},
+"5547250":{"name":"Pufu","type":"game","prices":[[1798464204,1478,2957,50,1798740000],[1798761241,2957,2957,0]]},
 "5557250":{"name":"赛勒帝国：遗迹 Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "5587250":{"name":"Deepest Maze","type":"game","prices":[[1798463838,0,0,0]]},
 "5597250":{"name":"The Witch Is Out","type":"game","prices":[[1798464404,2359,2949,20,1798826413]]},
@@ -269,6 +269,7 @@
 "5677250":{"name":"Questwing - Priest","type":"dlc","prices":[[1798464212,239,299,20,1798826454]]},
 "5707250":{"name":"Salt & Iron: Last Freight Demo","type":"demo","prices":[[1798464264,0,0,0]]},
 "5787250":{"name":"Marchlands: A Tactical Adventure Demo","type":"demo","prices":[[1798464076,0,0,0]]},
+"5797250":{"name":"Borderless Lite","type":"software","prices":[[1798760802,909,909,0]]},
 "5817250":{"name":"Aidacra","type":"game","prices":[[1798463696,0,0,0]]},
 "5837250":{"name":"Keep on Printing Demo","type":"demo","prices":[[1798464027,0,0,0]]}
 }

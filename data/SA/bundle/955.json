@@ -47,5 +47,8 @@
 "89558":{"name":"Museologist x Cellar Keeper","type":"bundle","prices":[[1798463779,2001,2653,25,1799085600]]},
 "89559":{"name":"Let's Tidy Up! X Tidy Up Together","type":"bundle","prices":[[1798464050,2164,2801,23,1799085600]]},
 "99556":{"name":"Wand Keeper X Lifespan.exe","type":"bundle","prices":[[1798464054,2167,2653,18,1799085600]]},
-"99559":{"name":"Toy Shop & Cat Chaos","type":"bundle","prices":[[1798463777,2061,2608,21,1799085600]]}
+"99559":{"name":"Toy Shop & Cat Chaos","type":"bundle","prices":[[1798463777,2061,2608,21,1799085600]]},
+"119550":{"name":"Veinrider x Mining Miner","type":"bundle","prices":[[1798761141,1807,2653,32,1799085600]]},
+"119555":{"name":"Mining Shift x Mining Miner","type":"bundle","prices":[[1798761141,1050,2289,54,1799085600]]},
+"119556":{"name":"Idle Rat: Island Digger x Mining Miner","type":"bundle","prices":[[1798761049,1265,2289,45,1799085600]]}
 }

@@ -204,7 +204,7 @@
 "4345020":{"name":"百尺様","type":"game","prices":[[1798464556,1218,1875,35,1799085600]]},
 "4385020":{"name":"Cursed Isle","type":"game","prices":[[1798463820,0,0,0]]},
 "4415020":{"name":"SymmetryCats Demo","type":"demo","prices":[[1798464351,0,0,0]]},
-"4425020":{"name":"Kosmass Demo","type":"demo","prices":[[1798464038,0,0,0]]},
+"4425020":{"name":"Kosmass Demo","type":"demo","prices":[[1798464038,0,0,0],[1798761604,null]]},
 "4435020":{"name":"Unsound Love Demo","type":"demo","prices":[[1798464458,0,0,0]]},
 "4485020":{"name":"The Crimson Hunt","type":"game","prices":[[1798464371,1981,3049,35,1799085600]]},
 "4495020":{"name":"Happy Wedding Costume Vol.1 - Leifang","type":"dlc","prices":[[1798463972,525,525,0]]},

@@ -36,12 +36,14 @@
 "89581":{"name":"Floor 9 & Scary Game 2","type":"bundle","prices":[[1798463925,593,1358,56,1799085600]]},
 "89587":{"name":"Aussie Tidy Dev Duo","type":"bundle","prices":[[1798463943,2568,3463,26,1799085600]]},
 "89589":{"name":"Explorers of Palan × Commit!!!","type":"bundle","prices":[[1798463802,1999,3576,44,1799085600]]},
-"99580":{"name":"Incremental RTS + No Blink Allowed","type":"bundle","prices":[[1798464006,2356,2356,0]]},
-"99581":{"name":"Pool of Madness Bundle","type":"bundle","prices":[[1798464192,3103,3103,0]]},
+"99580":{"name":"Incremental RTS + No Blink Allowed","type":"bundle","prices":[[1798464006,2356,2356,0],[1798761054,2198,2356,7,1799949600]]},
+"99581":{"name":"Pool of Madness Bundle","type":"bundle","prices":[[1798464192,3103,3103,0],[1798761230,2901,3103,7,1799575200]]},
 "99583":{"name":"Control Issues","type":"bundle","prices":[[1798463744,4285,5912,28,1799085600]]},
-"99584":{"name":"InCowMental + No Blink Allowed","type":"bundle","prices":[[1798464006,2005,2410,17,1799085600]]},
+"99584":{"name":"InCowMental + No Blink Allowed","type":"bundle","prices":[[1798464006,2005,2410,17,1799085600],[1798761054,1847,2410,23,1799085600]]},
 "99585":{"name":"The Coin Keeper : Tidy Up! x Cellar Keeper","type":"bundle","prices":[[1798463779,2001,2653,25,1799085600]]},
 "99587":{"name":"What the Buck?! x The Coin Keeper : Tidy Up!","type":"bundle","prices":[[1798464371,2163,3126,31,1799085600]]},
 "99588":{"name":"HEXFORGE + Please Proceed To The Dungeon","type":"bundle","prices":[[1798463982,1085,2174,50,1799085600]]},
-"99589":{"name":"Infi-Knight X Just Keep Defending And Mining","type":"bundle","prices":[[1798464009,2020,2766,27,1799085600]]}
+"99589":{"name":"Infi-Knight X Just Keep Defending And Mining","type":"bundle","prices":[[1798464009,2020,2766,27,1799085600]]},
+"119581":{"name":"Climber Animals × Double Dealers","type":"bundle","prices":[[1798760843,1832,3054,40,1799085600]]},
+"119589":{"name":"稀里糊涂的游戏们","type":"bundle","prices":[[1798760892,8234,9217,11,1799085600]]}
 }

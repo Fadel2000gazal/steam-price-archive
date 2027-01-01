@@ -1,6 +1,6 @@
 {
 "9660":{"name":"Enclave - Complete","type":"bundle","prices":[[1798463882,1775,3551,50,1799085600]]},
-"9661":{"name":"Hacknet NT4 Cyber Bundle","type":"bundle","prices":[[1798463969,3767,5393,30,1799085600]]},
+"9661":{"name":"Hacknet NT4 Cyber Bundle","type":"bundle","prices":[[1798463969,3767,5393,30,1799085600],[1798761017,2026,5393,62,1799085600]]},
 "9663":{"name":"Disassembly Ultimate Edition","type":"bundle","prices":[[1798463849,4226,7042,40,1799085600]]},
 "9667":{"name":"The Undergroundies Bundle","type":"bundle","prices":[[1798464444,5262,5262,0]]},
 "29661":{"name":"PD Howler 21 to 2023 Upgrade","type":"bundle","prices":[[1798464169,9230,9230,0]]},
@@ -55,5 +55,7 @@
 "99662":{"name":"Gallery Organizer × The Coin Keeper","type":"bundle","prices":[[1798463943,2302,2878,20,1799085600]]},
 "99663":{"name":"The Coin Keeper : Tidy Up ! x Tidy Tails","type":"bundle","prices":[[1798464371,2302,2878,20,1799085600]]},
 "99666":{"name":"Fishing The Abyss + Heartreasure: Stellar Journey","type":"bundle","prices":[[1798463922,1893,2924,35,1799085600]]},
-"99667":{"name":"There is Cake in the Break Room 🎂 + Studio Sim: The Painting Game 🖼️","type":"bundle","prices":[[1798464336,1261,1806,30,1799085600]]}
+"99667":{"name":"There is Cake in the Break Room 🎂 + Studio Sim: The Painting Game 🖼️","type":"bundle","prices":[[1798464336,1261,1806,30,1799085600]]},
+"119665":{"name":"Xiaozhu Studio Buy-to-Play Collection","type":"bundle","prices":[[1798761089,3670,4318,15,1799949610]]},
+"119668":{"name":"Pidgeon Ball","type":"bundle","prices":[[1798760888,1632,2095,22,1799085600]]}
 }

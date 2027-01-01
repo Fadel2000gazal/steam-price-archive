@@ -39,7 +39,7 @@
 "88595":{"name":"Paver: Tidy Up Together & Stickman Strikes: Conquer Fantasy World","type":"bundle","prices":[[1798464166,1332,3621,63,1799085600]]},
 "88597":{"name":"Paver: Tidy Up Together & I Am Legion: Stand Survivors","type":"bundle","prices":[[1798463998,1893,3059,38,1799085600]]},
 "88599":{"name":"Paver: Tidy Up Together & Monster Battles","type":"bundle","prices":[[1798464100,1860,4179,55,1799085600]]},
-"98590":{"name":"Mechabellum: Dieselpunk Battle Contract Bundle","type":"bundle","prices":[[1798464081,15392,18353,16,1798740023]]},
+"98590":{"name":"Mechabellum: Dieselpunk Battle Contract Bundle","type":"bundle","prices":[[1798464081,15392,18353,16,1798740023],[1798761126,15912,18353,13,1799085600]]},
 "98591":{"name":"Backpack Battles X Dungeonbound","type":"bundle","prices":[[1798463728,4891,6114,20,1799085600]]},
 "98592":{"name":"Mind Massage","type":"bundle","prices":[[1798464152,3902,4319,10,1799085600]]},
 "98594":{"name":"Message & Voice Collection","type":"bundle","prices":[[1798464073,3865,3865,0]]},
@@ -54,5 +54,6 @@
 "108597":{"name":"Buy Cabin Crew Life Simulator x Artillery Miner","type":"bundle","prices":[[1798463715,3244,4476,28,1799085600]]},
 "108598":{"name":"GONE DIGGING - Auto Sale Life","type":"bundle","prices":[[1798463723,884,2919,70,1798480834],[1798497081,1198,2919,59,1799085600]]},
 "108599":{"name":"GONE DIGGING - DAICE","type":"bundle","prices":[[1798463825,1254,3590,65,1798480834],[1798497191,1568,3590,56,1799085600]]},
+"118591":{"name":"MELT.exe x HordeFall","type":"bundle","prices":[[1798761038,3013,3229,7,1799085612]]},
 "118595":{"name":"MELT.exe x Idle Game Dev Studio","type":"bundle","prices":[[1798674841,2761,2977,7,1799085612]]}
 }

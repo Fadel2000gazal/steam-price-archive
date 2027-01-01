@@ -12,7 +12,7 @@
 "49302":{"name":"Deep Rock Galactic: Survivor + Jotunnslayer","type":"bundle","prices":[[1798463835,2955,5912,50,1799085600]]},
 "49303":{"name":"Neo Harbor Rescue Squad + Soundtrack","type":"bundle","prices":[[1798464123,3100,4667,34,1799085600]]},
 "49307":{"name":"Doki Doki Literature Club Plus! + MiSide","type":"bundle","prices":[[1798463853,5227,7020,26,1799085600]]},
-"49308":{"name":"Parasite Black - Premium Supporter Edition","type":"bundle","prices":[[1798464163,1851,2469,25,1798740019]]},
+"49308":{"name":"Parasite Black - Premium Supporter Edition","type":"bundle","prices":[[1798464163,1851,2469,25,1798740019],[1798761206,2200,2469,11,1799085600]]},
 "49309":{"name":"Sword of the Necromancer - Special Bundle","type":"bundle","prices":[[1798464348,4358,7329,41,1799085600]]},
 "59301":{"name":"LovelyGames Promotions","type":"bundle","prices":[[1798463998,6093,7447,18,1799085600]]},
 "59302":{"name":"Bipolar Disorder","type":"bundle","prices":[[1798464135,3789,4989,24,1799085600]]},
@@ -45,5 +45,6 @@
 "99305":{"name":"Mine It, Unbox It!","type":"bundle","prices":[[1798464100,3328,3328,0]]},
 "99306":{"name":"The Althea Games Incremental Collection","type":"bundle","prices":[[1798463835,7920,8230,4,1799085600]]},
 "99307":{"name":"Farm Harbeest X Just Keep Defending And Mining","type":"bundle","prices":[[1798463911,1605,2293,30,1799085600]]},
-"99309":{"name":"Silicon Sprint: Data Center Incremental X Just Keep Defending And Mining","type":"bundle","prices":[[1798464025,1409,1897,26,1799085600]]}
+"99309":{"name":"Silicon Sprint: Data Center Incremental X Just Keep Defending And Mining","type":"bundle","prices":[[1798464025,1409,1897,26,1799085600]]},
+"119303":{"name":"MELT.exe x Sad Virus Sci-Fi","type":"bundle","prices":[[1798761129,2104,2428,13,1799085612]]}
 }

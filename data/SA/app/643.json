@@ -19,7 +19,7 @@
 "486430":{"name":"Sphoxie","type":"game","prices":[[1798464316,286,795,64,1799085600]]},
 "496431":{"name":"Fishing Planet Anniversary Pack","type":"dlc","prices":[[1798463922,4399,4399,0]]},
 "496432":{"name":"Fishing Planet: Lucky Start Pack","type":"dlc","prices":[[1798463922,2199,2199,0]]},
-"496438":{"name":"Fishing Planet: Winter Pike Pack","type":"dlc","prices":[[1798463922,4399,4399,0]]},
+"496438":{"name":"Fishing Planet: Winter Pike Pack","type":"dlc","prices":[[1798463922,4399,4399,0],[1798760966,3079,4399,30,1799665200]]},
 "496439":{"name":"Fishing Planet: Crappie Valentine Pack","type":"dlc","prices":[[1798463922,3799,3799,0]]},
 "516430":{"name":"Ruin of the Reckless","type":"game","prices":[[1798464256,3300,3300,0]]},
 "526430":{"name":"Project \"Fire\"","type":"game","prices":[[1798464198,0,0,0]]},
@@ -267,6 +267,7 @@
 "5656430":{"name":"Mossgrave Demo","type":"demo","prices":[[1798464106,0,0,0]]},
 "5696430":{"name":"Who Smashed My Car? Demo","type":"demo","prices":[[1798464491,0,0,0]]},
 "5766430":{"name":"Abyssal Station Demo","type":"demo","prices":[[1798463689,0,0,0]]},
+"5806430":{"name":"Hold'em Fold'em Poker - Blackjack","type":"dlc","prices":[[1798761036,299,299,0]]},
 "5836430":{"name":"Minipia Demo","type":"demo","prices":[[1798464558,0,0,0]]},
 "5846430":{"name":"Pardon My French Toast Soundtrack","type":"music","prices":[[1798675013,681,909,25,1799863219]]},
 "6016430":{"name":"Green Horizon Demo","type":"demo","prices":[[1798674796,0,0,0]]}

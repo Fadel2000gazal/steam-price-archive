@@ -195,7 +195,7 @@
 "3862760":{"name":"Wheelborne","type":"game","prices":[[1798464488,157,315,50,1799085600]]},
 "3872760":{"name":"Devour Three Kingdoms","type":"game","prices":[[1798464535,1526,2349,35,1799085600]]},
 "3902760":{"name":"Bye Sweet Carole - Original Soundtrack","type":"music","prices":[[1798463767,1048,1165,10,1799085600]]},
-"3922760":{"name":"Claws of the Forest","type":"game","prices":[[1798463793,525,525,0]]},
+"3922760":{"name":"Claws of the Forest","type":"game","prices":[[1798463793,525,525,0],[1798760840,262,525,50,1799967600]]},
 "3942760":{"name":"Dwarf Brew Master Demo","type":"demo","prices":[[1798463872,0,0,0]]},
 "3952760":{"name":"Fuga: Melodies of Steel (Manga) Vol. 8","type":"dlc","prices":[[1798463937,1665,1665,0]]},
 "3962760":{"name":"Quess","type":"game","prices":[[1798464209,4095,4095,0]]},
@@ -218,7 +218,7 @@
 "4322760":{"name":"Fantasy Grounds - HellMarch Mass Combat for Shadowdark RPG","type":"dlc","prices":[[1798463904,3295,3295,0]]},
 "4342760":{"name":"Custom Cursor","type":"software","prices":[[1798463820,0,0,0]]},
 "4362760":{"name":"The Forgotten Nightmare Series","type":"game","prices":[[1798464377,190,909,79,1799085600]]},
-"4382760":{"name":"EonDeluge","type":"game","prices":[[1798463885,1259,2099,40,1798740042]]},
+"4382760":{"name":"EonDeluge","type":"game","prices":[[1798463885,1259,2099,40,1798740042],[1798760930,2099,2099,0]]},
 "4422760":{"name":"Hidden Pets: 101 Cats in Rio de Janeiro","type":"game","prices":[[1798463985,262,525,50,1799085600]]},
 "4432760":{"name":"Project Titan: The Redacted Files Demo","type":"demo","prices":[[1798464201,0,0,0]]},
 "4482760":{"name":"Synthwave Dice TD Demo","type":"demo","prices":[[1798464351,0,0,0]]},
@@ -268,5 +268,6 @@
 "5762760":{"name":"Flake It Till You Make It","type":"game","prices":[[1798674752,1439,1799,20,1799863234]]},
 "5842760":{"name":"Wuchang: Three Kingdoms Survivors Demo","type":"demo","prices":[[1798464505,0,0,0]]},
 "5882760":{"name":"Domainfall Demo","type":"demo","prices":[[1798463853,0,0,0]]},
-"5902760":{"name":"Project Redline Revolt Demo","type":"demo","prices":[[1798464201,0,0,0]]}
+"5902760":{"name":"Project Redline Revolt Demo","type":"demo","prices":[[1798464201,0,0,0]]},
+"5922760":{"name":"Cheap MIDI Player - Original MIDI file","type":"dlc","prices":[[1798760830,0,0,0]]}
 }

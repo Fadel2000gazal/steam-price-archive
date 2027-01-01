@@ -230,7 +230,7 @@
 "4270730":{"name":"Concerto on White: Cajon Story - PYKAMIA Music Pack Vol.2","type":"dlc","prices":[[1798463802,636,795,20,1799085600]]},
 "4280730":{"name":"Royal Dice Bingo","type":"game","prices":[[1798464247,597,1195,50,1799085600]]},
 "4310730":{"name":"100 Summer Cats","type":"game","prices":[[1798463675,236,525,55,1799085600]]},
-"4320730":{"name":"Super Onslaught","type":"game","prices":[[1798464342,909,909,0]]},
+"4320730":{"name":"Super Onslaught","type":"game","prices":[[1798464342,909,909,0],[1798761378,309,909,66,1799949600]]},
 "4350730":{"name":"Trainz 2022 DLC - OBB Infra SGP Pack","type":"dlc","prices":[[1798464438,773,3095,75,1799085600]]},
 "4360730":{"name":"One Mind Demo","type":"demo","prices":[[1798464149,0,0,0]]},
 "4390730":{"name":"Ovation Demo","type":"demo","prices":[[1798464158,0,0,0]]},
@@ -279,5 +279,6 @@
 "5660730":{"name":"Yuzan's Drive: First Gear Demo","type":"demo","prices":[[1798464512,0,0,0]]},
 "5830730":{"name":"ARC SEED Soundtrack","type":"music","prices":[[1798463710,1394,1549,10,1799344813]]},
 "5860730":{"name":"Gubble II Demo","type":"demo","prices":[[1798463966,0,0,0]]},
-"5900730":{"name":"Crownibble - Story Campaign","type":"dlc","prices":[[1798463815,2949,2949,0]]}
+"5900730":{"name":"Crownibble - Story Campaign","type":"dlc","prices":[[1798463815,2949,2949,0]]},
+"6050730":{"name":"Era of Dinosaurs: Extinction Canceled Demo","type":"demo","prices":[[1798760932,0,0,0]]}
 }

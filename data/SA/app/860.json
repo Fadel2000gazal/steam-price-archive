@@ -252,6 +252,7 @@
 "4998600":{"name":"Ludos Will Demo","type":"demo","prices":[[1798464541,0,0,0]]},
 "5028600":{"name":"Dungeons of Dreadmoor","type":"game","prices":[[1798463869,599,599,0]]},
 "5078600":{"name":"Load Factor","type":"game","prices":[[1798464059,1611,2149,25,1799085600]]},
+"5088600":{"name":"Eternal Versus","type":"game","prices":[[1798760935,2811,3749,25,1799949640]]},
 "5128600":{"name":"Raging Blasters 2 Demo","type":"demo","prices":[[1798464215,0,0,0]]},
 "5198600":{"name":"Click-A-Bao Demo","type":"demo","prices":[[1798463793,0,0,0]]},
 "5218600":{"name":"Cozy Fishing Life: Supporter Pack","type":"dlc","prices":[[1798463810,1349,1349,0]]},
@@ -265,6 +266,7 @@
 "5508600":{"name":"Madness Survivors: A Case Gone Dark Demo","type":"demo","prices":[[1798464070,0,0,0]]},
 "5518600":{"name":"Hungry Hoist Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "5598600":{"name":"Pub Brawl","type":"game","prices":[[1798464204,2399,2399,0]]},
-"5768600":{"name":"The Blackiron Tithe","type":"game","prices":[[1798464368,1611,2149,25,1798740036]]},
+"5688600":{"name":"Frost Slide","type":"game","prices":[[1798760982,299,299,0]]},
+"5768600":{"name":"The Blackiron Tithe","type":"game","prices":[[1798464368,1611,2149,25,1798740036],[1798761405,2149,2149,0]]},
 "5918600":{"name":"Rapine Fragments Demo","type":"demo","prices":[[1798464218,0,0,0]]}
 }
