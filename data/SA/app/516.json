@@ -222,7 +222,7 @@
 "5175160":{"name":"Sort The Toys","type":"game","prices":[[1798464308,1079,1349,20,1799085600]]},
 "5195160":{"name":"Burdock 2 Demo","type":"demo","prices":[[1798463764,0,0,0]]},
 "5205160":{"name":"Fairy Forge Demo","type":"demo","prices":[[1798463898,0,0,0]]},
-"5215160":{"name":"Corporate Corp Incorporated","type":"game","prices":[[1798463807,2449,3499,30,1798826400]]},
+"5215160":{"name":"Corporate Corp Incorporated","type":"game","prices":[[1798463807,2449,3499,30,1798826400],[1798847703,3499,3499,0]]},
 "5245160":{"name":"RPG Maker MZ - Fantasy Dreamland - World Pack","type":"dlc","prices":[[1798464252,1439,1599,10,1799085600]]},
 "5255160":{"name":"Hookeye Demo","type":"demo","prices":[[1798463990,0,0,0]]},
 "5285160":{"name":"Silk Collector: Tidy Up the Clothing Store!","type":"game","prices":[[1798464288,681,1049,35,1799085600]]},
@@ -249,5 +249,6 @@
 "5825160":{"name":"Baron Nebula Demo","type":"demo","prices":[[1798463732,0,0,0]]},
 "5875160":{"name":"试炼 Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "5885160":{"name":"The Dream Hold Demo","type":"demo","prices":[[1798464374,0,0,0]]},
-"5895160":{"name":"DFC : Desktop Football Club - Uniform Pack","type":"dlc","prices":[[1798674668,909,909,0]]}
+"5895160":{"name":"DFC : Desktop Football Club - Uniform Pack","type":"dlc","prices":[[1798674668,909,909,0]]},
+"5925160":{"name":"The Blight Incident Demo","type":"demo","prices":[[1798848300,0,0,0]]}
 }

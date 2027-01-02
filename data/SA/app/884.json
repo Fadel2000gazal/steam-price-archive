@@ -196,7 +196,7 @@
 "4158840":{"name":"Soul Reflex","type":"game","prices":[[1798464308,2399,2399,0]]},
 "4188840":{"name":"Glyph Gambit","type":"game","prices":[[1798463953,315,315,0]]},
 "4218840":{"name":"Gamblers Table - Supporter Pack","type":"dlc","prices":[[1798463943,824,1099,25,1799085600]]},
-"4228840":{"name":"Gaksu: Crafting Woodblock Prints","type":"game","prices":[[1798463940,1819,2274,20,1798826445]]},
+"4228840":{"name":"Gaksu: Crafting Woodblock Prints","type":"game","prices":[[1798463940,1819,2274,20,1798826445],[1798847845,2274,2274,0]]},
 "4238840":{"name":"一ノ一 Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "4258840":{"name":"Pixel Valkyrie Demo","type":"demo","prices":[[1798464183,0,0,0]]},
 "4268840":{"name":"Wonderlanders","type":"game","prices":[[1798464500,2249,2249,0]]},
@@ -249,5 +249,6 @@
 "5668840":{"name":"Hollow Depths","type":"game","prices":[[1798463987,609,609,0]]},
 "5678840":{"name":"THE RED ACE: Jasta 11","type":"game","prices":[[1798464395,3749,3749,0]]},
 "5818840":{"name":"A Game About Pulling A Rope Demo","type":"demo","prices":[[1798463683,0,0,0]]},
+"5868840":{"name":"Rampart Knights Demo","type":"demo","prices":[[1798848136,0,0,0]]},
 "5888840":{"name":"Ilumar: Last Ward","type":"game","prices":[[1798464003,0,0,0]]}
 }

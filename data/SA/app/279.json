@@ -175,7 +175,7 @@
 "4012790":{"name":"YURU-ETO Card Battle","type":"game","prices":[[1798464512,1799,2249,20,1799085600]]},
 "4032790":{"name":"Mary's Quest","type":"game","prices":[[1798464078,0,0,0]]},
 "4042790":{"name":"Lyrvane Park","type":"game","prices":[[1798464067,359,1799,80,1799085600]]},
-"4072790":{"name":"Lily's Lil Barn Yard!","type":"game","prices":[[1798464054,995,995,0]]},
+"4072790":{"name":"Lily's Lil Barn Yard!","type":"game","prices":[[1798464054,995,995,0],[1798847964,1199,1199,0]]},
 "4082790":{"name":"Crimson Apostle Demo","type":"demo","prices":[[1798463812,0,0,0]]},
 "4162790":{"name":"Project Corner","type":"game","prices":[[1798464201,1931,2575,25,1799085600]]},
 "4172790":{"name":"Firefly Shelter","type":"game","prices":[[1798463919,137,275,50,1799085600]]},
@@ -230,5 +230,6 @@
 "5582790":{"name":"Competition","type":"game","prices":[[1798463802,1493,1799,17,1798740053],[1798760848,1799,1799,0]]},
 "5592790":{"name":"Terradune: Reclamation Demo","type":"demo","prices":[[1798464362,0,0,0]]},
 "5602790":{"name":"An Incremental Game About Poo","type":"game","prices":[[1798674515,1084,1549,30,1799863202]]},
-"5662790":{"name":"K-POP 티켓팅 시뮬레이터","type":"game","prices":[[1798464025,299,299,0]]}
+"5662790":{"name":"K-POP 티켓팅 시뮬레이터","type":"game","prices":[[1798464025,299,299,0]]},
+"6062790":{"name":"Heliobound Demo","type":"demo","prices":[[1798847884,0,0,0]]}
 }

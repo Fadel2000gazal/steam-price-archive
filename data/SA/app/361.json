@@ -282,11 +282,12 @@
 "5513610":{"name":"LOOPLINE","type":"game","prices":[[1798464062,1239,1549,20,1799085600]]},
 "5543610":{"name":"Glyphwild - Mage","type":"dlc","prices":[[1798463953,239,299,20,1799085600]]},
 "5553610":{"name":"Grandpa's Farm (Part One)","type":"game","prices":[[1798463961,0,0,0]]},
-"5613610":{"name":"Pocket Armies","type":"game","prices":[[1798464189,703,879,20,1798826400]]},
+"5613610":{"name":"Pocket Armies","type":"game","prices":[[1798464189,703,879,20,1798826400],[1798848106,879,879,0]]},
 "5623610":{"name":"SUPER FIGHTERS -LEGENDS- | Character - Abby (EPIC)","type":"dlc","prices":[[1798464339,909,909,0]]},
 "5663610":{"name":"World War II TCG","type":"game","prices":[[1798464503,0,0,0]]},
 "5683610":{"name":"Slimecity Demo","type":"demo","prices":[[1798464296,0,0,0]]},
 "5733610":{"name":"IRON RAIL GIRLS : 最終列車のドライジーネ Soundtrack","type":"music","prices":[[1798464014,909,909,0]]},
+"5783610":{"name":"BLINDAGE","type":"game","prices":[[1798847642,2359,2949,20,1800036014]]},
 "5803610":{"name":"Keep the Corpsy Rollin' Demo","type":"demo","prices":[[1798464027,0,0,0]]},
 "5863610":{"name":"Cutline Demo","type":"demo","prices":[[1798463820,0,0,0]]}
 }

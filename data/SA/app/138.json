@@ -172,7 +172,7 @@
 "3421380":{"name":"Luciferian - The Conjuring Book - Demo","type":"demo","prices":[[1798464065,0,0,0]]},
 "3431380":{"name":"Dark Genesis","type":"game","prices":[[1798463825,1395,1395,0]]},
 "3451380":{"name":"Game of Grass","type":"game","prices":[[1798463943,825,1650,50,1799085600]]},
-"3471380":{"name":"Star Purr","type":"game","prices":[[1798464322,1349,1349,0]]},
+"3471380":{"name":"Star Purr","type":"game","prices":[[1798464322,1349,1349,0],[1798848252,944,1349,30,1799431200]]},
 "3481380":{"name":"EscapeGameShow: THE TIMELINE","type":"game","prices":[[1798463887,2249,2249,0]]},
 "3551380":{"name":"Sisyphus Demo","type":"demo","prices":[[1798464561,0,0,0]]},
 "3561380":{"name":"Galactic Prospectors","type":"game","prices":[[1798463940,674,1349,50,1799085600]]},
@@ -241,7 +241,7 @@
 "5031380":{"name":"Arch Rogue","type":"game","prices":[[1798463713,0,0,0]]},
 "5041380":{"name":"Essence Harvest Demo","type":"demo","prices":[[1798463887,0,0,0]]},
 "5051380":{"name":"Memory Cyphers Demo","type":"demo","prices":[[1798464087,0,0,0]]},
-"5061380":{"name":"New Dawn Protocol","type":"game","prices":[[1798464129,7199,7999,10,1798826454]]},
+"5061380":{"name":"New Dawn Protocol","type":"game","prices":[[1798464129,7199,7999,10,1798826454],[1798848042,7999,7999,0]]},
 "5081380":{"name":"FreshSheets Demo","type":"demo","prices":[[1798463935,0,0,0]]},
 "5101380":{"name":"Sideways Motorways Demo","type":"demo","prices":[[1798464288,0,0,0]]},
 "5151380":{"name":"She Who Comes From Another World","type":"game","prices":[[1798464550,599,599,0]]},
@@ -265,5 +265,6 @@
 "5691380":{"name":"Tengri Survivors Soundtrack","type":"music","prices":[[1798464362,609,609,0]]},
 "5771380":{"name":"Echo Gambit Demo","type":"demo","prices":[[1798463874,0,0,0]]},
 "5781380":{"name":"Stretch King","type":"game","prices":[[1798588786,1549,1549,0]]},
-"5791380":{"name":"Visions of Green Demo","type":"demo","prices":[[1798464469,0,0,0]]}
+"5791380":{"name":"Visions of Green Demo","type":"demo","prices":[[1798464469,0,0,0]]},
+"5841380":{"name":"ダンジョンゲート","type":"game","prices":[[1798848470,2699,2699,0]]}
 }

@@ -231,8 +231,9 @@
 "5450080":{"name":"The President Goes Live Demo","type":"demo","prices":[[1798464544,0,0,0]]},
 "5480080":{"name":"Undrift Demo","type":"demo","prices":[[1798464455,0,0,0]]},
 "5580080":{"name":"Void Drive","type":"game","prices":[[1798464472,2150,2150,0]]},
-"5590080":{"name":"Cannon Keep Soundtrack","type":"music","prices":[[1798463769,1619,1799,10,1798826419]]},
+"5590080":{"name":"Cannon Keep Soundtrack","type":"music","prices":[[1798463769,1619,1799,10,1798826419],[1798847668,1799,1799,0]]},
 "5800080":{"name":"Hearthrealm Idle - Full Game","type":"dlc","prices":[[1798588383,2359,2949,20,1799085614]]},
 "5820080":{"name":"Pixel & Packs","type":"game","prices":[[1798675028,3374,3749,10,1799258426]]},
-"5890080":{"name":"Typoet - Watercolor Theme Pack","type":"dlc","prices":[[1798464449,299,299,0]]}
+"5890080":{"name":"Typoet - Watercolor Theme Pack","type":"dlc","prices":[[1798464449,299,299,0]]},
+"5900080":{"name":"My first harvest Demo","type":"demo","prices":[[1798848031,0,0,0]]}
 }

@@ -4,7 +4,7 @@
 "29811":{"name":"Babooshka's Strategy Bundle","type":"bundle","prices":[[1798464152,786,786,0]]},
 "29814":{"name":"I Am Sakuya + Reimu DLC Bundle","type":"bundle","prices":[[1798463998,939,2380,61,1799085600]]},
 "39810":{"name":"Morels Bundle with Soundtrack","type":"bundle","prices":[[1798464106,1420,7468,81,1799085600]]},
-"39818":{"name":"X8 - Ultimate Edition Bundle","type":"bundle","prices":[[1798464505,7990,7990,0]]},
+"39818":{"name":"X8 - Ultimate Edition Bundle","type":"bundle","prices":[[1798464505,7990,7990,0],[1798848520,null]]},
 "39819":{"name":"Bronzebeard's Tavern - Support Bundle","type":"bundle","prices":[[1798463762,3316,3316,0]]},
 "49810":{"name":"AK-xolotl & Below the Stone","type":"bundle","prices":[[1798463698,2623,5939,56,1799085600]]},
 "49815":{"name":"Mining Merchant - Supporter","type":"bundle","prices":[[1798464095,1299,2690,52,1799085600]]},
@@ -39,5 +39,6 @@
 "99814":{"name":"Train Sim World® 7: Thanksgiving Loco Expansion Bundle","type":"bundle","prices":[[1798464435,8850,17934,51,1799085600]]},
 "99815":{"name":"Train Sim World® 7: Airedale & Wharfedale Network Layering Bundle","type":"bundle","prices":[[1798464435,8294,23619,65,1799085600]]},
 "99817":{"name":"Train Sim World® 7: Bahnstrecke Nürnberg - Würzburg Route Layering Bundle","type":"bundle","prices":[[1798464435,16877,37479,55,1799085600]]},
-"99819":{"name":"海岛机器人农场 X 海钓物语","type":"bundle","prices":[[1798463922,1732,2046,15,1799085600]]}
+"99819":{"name":"海岛机器人农场 X 海钓物语","type":"bundle","prices":[[1798463922,1732,2046,15,1799085600]]},
+"119811":{"name":"Cozy but Not Easy","type":"bundle","prices":[[1798847571,3562,4453,20,1799085600]]}
 }

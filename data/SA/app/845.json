@@ -36,7 +36,7 @@
 "898450":{"name":"UBERMOSH:SANTICIDE","type":"game","prices":[[1798464449,137,1370,90,1799085600]]},
 "918450":{"name":"Dumb Little Creatures","type":"game","prices":[[1798463866,1595,1595,0]]},
 "938450":{"name":"Varenje Soundtrack Vol.2 - Sandwich Edition","type":"dlc","prices":[[1798464464,197,2195,91,1799085600]]},
-"978450":{"name":"Data mining 3","type":"game","prices":[[1798463827,609,609,0]]},
+"978450":{"name":"Data mining 3","type":"game","prices":[[1798463827,609,609,0],[1798847727,182,609,70,1800036000]]},
 "988450":{"name":"ENDLESS Legend™ - Symbiosis","type":"dlc","prices":[[1798463882,762,3049,75,1799085600]]},
 "1008450":{"name":"Maze Quest 2: The Desert","type":"game","prices":[[1798464081,137,275,50,1799085600]]},
 "1028450":{"name":"Epic Food Fight Demo","type":"demo","prices":[[1798463885,0,0,0]]},
@@ -233,5 +233,6 @@
 "5528450":{"name":"Ninja Kaeru","type":"game","prices":[[1798464132,48999,48999,0]]},
 "5548450":{"name":"PAYDAY 3: Tom Clancy's Ghost Recon Crimebond","type":"dlc","prices":[[1798464169,2349,2349,0]]},
 "5628450":{"name":"Ballpeak Demo","type":"demo","prices":[[1798463730,0,0,0]]},
-"5788450":{"name":"Wireburst: Vector Squadron Demo","type":"demo","prices":[[1798464496,0,0,0]]}
+"5788450":{"name":"Wireburst: Vector Squadron Demo","type":"demo","prices":[[1798464496,0,0,0]]},
+"6028450":{"name":"Flash Curtain: Nuclear Bomber Simulator Demo","type":"demo","prices":[[1798847826,0,0,0]]}
 }

@@ -276,7 +276,8 @@
 "5644030":{"name":"Tontics: Gallery Heist","type":"game","prices":[[1798464423,2149,2149,0]]},
 "5674030":{"name":"Elsher","type":"game","prices":[[1798463880,4399,5499,20,1799604047]]},
 "5704030":{"name":"Party Party Time Super","type":"game","prices":[[1798464166,1525,2149,29,1799258407]]},
-"5784030":{"name":"Keepers of the Crown","type":"game","prices":[[1798464030,2359,2949,20,1798826419]]},
+"5784030":{"name":"Keepers of the Crown","type":"game","prices":[[1798464030,2359,2949,20,1798826419],[1798847938,2949,2949,0]]},
+"5804030":{"name":"Amsterdam Rampage Demo","type":"demo","prices":[[1798847597,0,0,0]]},
 "5874030":{"name":"Survive The Squallies (Original Soundtrack)","type":"music","prices":[[1798464345,299,299,0]]},
 "5924030":{"name":"Wordy Wars Demo","type":"demo","prices":[[1798675395,0,0,0]]},
 "6014030":{"name":"Pewmageddon Demo","type":"demo","prices":[[1798761214,0,0,0]]}

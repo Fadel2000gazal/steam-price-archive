@@ -175,7 +175,7 @@
 "3548060":{"name":"湖中天空 ：CAELUM IN LACU","type":"game","prices":[[1798464552,0,0,0]]},
 "3578060":{"name":"Synthetic Hopes","type":"game","prices":[[1798464351,691,1975,65,1799085600]]},
 "3608060":{"name":"Elegy Of St. Godhrkar Demo","type":"demo","prices":[[1798464535,0,0,0]]},
-"3618060":{"name":"Astro Busters","type":"game","prices":[[1798463720,2249,2249,0]]},
+"3618060":{"name":"Astro Busters","type":"game","prices":[[1798463720,2249,2249,0],[1798847614,1124,2249,50,1799085600]]},
 "3628060":{"name":"The Fortress of Dr. Radiaki - Fancy Edition","type":"game","prices":[[1798464377,348,1395,75,1799085600]]},
 "3658060":{"name":"Rest Point","type":"game","prices":[[1798464229,995,995,0]]},
 "3668060":{"name":"Down with the Ship Demo","type":"demo","prices":[[1798463859,0,0,0]]},
@@ -260,5 +260,6 @@
 "5688060":{"name":"Crown of Rust Demo","type":"demo","prices":[[1798674635,0,0,0]]},
 "5778060":{"name":"KeyPet - Zhu Ge Liang","type":"dlc","prices":[[1798464030,460,460,0]]},
 "5808060":{"name":"Red Riding Hood: The Crimson Path Demo","type":"demo","prices":[[1798464223,0,0,0]]},
+"5848060":{"name":"200 Cats in a Pile: A Cluster Puzzle","type":"game","prices":[[1798847571,959,1199,20,1799431203]]},
 "5858060":{"name":"Reflektor Demo","type":"demo","prices":[[1798464223,0,0,0]]}
 }

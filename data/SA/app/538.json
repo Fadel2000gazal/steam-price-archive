@@ -141,7 +141,7 @@
 "2585380":{"name":"BLOKI","type":"game","prices":[[1798463749,0,0,0]]},
 "2615380":{"name":"The Legend of Yan Loong 1+2","type":"game","prices":[[1798464387,1983,2875,31,1799085600]]},
 "2625380":{"name":"Draft Day Sports: Pro Basketball 2024","type":"game","prices":[[1798463859,2949,2949,0]]},
-"2635380":{"name":"Duel of Honor","type":"game","prices":[[1798463866,238,795,70,1798826400]]},
+"2635380":{"name":"Duel of Honor","type":"game","prices":[[1798463866,238,795,70,1798826400],[1798847768,795,795,0]]},
 "2665380":{"name":"Camping Vlog Simulator 2024","type":"game","prices":[[1798463769,395,879,55,1799085600]]},
 "2675380":{"name":"Tower! Simulator 3 - KFLL Airport","type":"dlc","prices":[[1798464429,2189,3649,40,1799085600]]},
 "2685380":{"name":"CHAIRS","type":"game","prices":[[1798463782,956,1195,20,1799085600]]},
@@ -273,7 +273,7 @@
 "5635380":{"name":"Couch Potato Demo","type":"demo","prices":[[1798463810,0,0,0]]},
 "5655380":{"name":"You Don't Have to Be a Hero! Demo","type":"demo","prices":[[1798464512,0,0,0]]},
 "5665380":{"name":"Fallen Heroes: The Last Light of a Fallen Crown","type":"game","prices":[[1798463898,2949,2949,0]]},
-"5745380":{"name":"I Grew a Planet Demo","type":"demo","prices":[[1798464556,0,0,0],[1798675482,null]]},
+"5745380":{"name":"I Grew a Planet Demo","type":"demo","prices":[[1798464556,0,0,0],[1798675482,null],[1798848503,0,0,0]]},
 "5785380":{"name":"War Thunder – MiG-29M2 Pack","type":"dlc","prices":[[1798464478,29900,29900,0]]},
 "5805380":{"name":"TRAUMA Broken Paradise Deluxe Edition","type":"dlc","prices":[[1798464440,2149,2149,0]]}
 }

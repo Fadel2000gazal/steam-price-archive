@@ -223,5 +223,6 @@
 "5652010":{"name":"Incense Inc.","type":"game","prices":[[1798464006,1199,1199,0]]},
 "5702010":{"name":"Filibustero Demo","type":"demo","prices":[[1798463917,0,0,0]]},
 "5782010":{"name":"PAWS PLEASE Demo","type":"demo","prices":[[1798464169,0,0,0]]},
-"5792010":{"name":"TM: 14-in-1 3D No-Code Game Engine Studio","type":"software","prices":[[1798497867,11599,14499,20,1799690422]]}
+"5792010":{"name":"TM: 14-in-1 3D No-Code Game Engine Studio","type":"software","prices":[[1798497867,11599,14499,20,1799690422]]},
+"5902010":{"name":"Unbox Mart Simulator Demo","type":"demo","prices":[[1798848393,0,0,0]]}
 }

@@ -244,7 +244,7 @@
 "5338650":{"name":"Breakneck Transmission","type":"game","prices":[[1798463759,0,0,0]]},
 "5358650":{"name":"The Edge of the Backrooms Demo","type":"demo","prices":[[1798464374,0,0,0]]},
 "5398650":{"name":"TRACE IT","type":"game","prices":[[1798464432,1079,1349,20,1799085600]]},
-"5418650":{"name":"Metal Naval Combat: Saturation Strike","type":"game","prices":[[1798464089,774,1549,50,1799456742]]},
+"5418650":{"name":"Metal Naval Combat: Saturation Strike","type":"game","prices":[[1798464089,774,1549,50,1799456742],[1798848001,304,609,50,1799456742]]},
 "5428650":{"name":"Bouture - African violet","type":"dlc","prices":[[1798463757,299,299,0]]},
 "5468650":{"name":"Cozy Cat Room: Focus Time with Your Cat","type":"game","prices":[[1798463810,1439,2399,40,1799085600]]},
 "5488650":{"name":"Guildamation: Tidy - Cat Girl Follower","type":"dlc","prices":[[1798463966,774,1549,50,1799085600]]},
@@ -259,5 +259,6 @@
 "5698650":{"name":"They Are Zombies Demo","type":"demo","prices":[[1798464407,0,0,0]]},
 "5738650":{"name":"Y2K Meter - Supporter Pack","type":"dlc","prices":[[1798464509,909,909,0]]},
 "5778650":{"name":"The Last Blizzard","type":"game","prices":[[1798464383,517,609,15,1799431230]]},
-"5828650":{"name":"Monster Master TD Demo","type":"demo","prices":[[1798464103,0,0,0]]}
+"5828650":{"name":"Monster Master TD Demo","type":"demo","prices":[[1798464103,0,0,0]]},
+"5928650":{"name":"Idle Exile Demo","type":"demo","prices":[[1798847910,0,0,0]]}
 }

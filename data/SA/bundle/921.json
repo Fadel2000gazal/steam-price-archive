@@ -50,5 +50,6 @@
 "99217":{"name":"Flat Head Bundle","type":"bundle","prices":[[1798463832,1416,3148,55,1799085600]]},
 "99218":{"name":"Star Trucker x Hardspace: Shipbreaker","type":"bundle","prices":[[1798463974,5413,18044,70,1799085600]]},
 "119213":{"name":"MELT.exe x DashBreaker","type":"bundle","prices":[[1798760873,2597,2977,13,1799085600]]},
-"119215":{"name":"MELT.exe x Carnival Catastrophe","type":"bundle","prices":[[1798760822,3238,3778,14,1798806595]]}
+"119215":{"name":"MELT.exe x Carnival Catastrophe","type":"bundle","prices":[[1798760822,3238,3778,14,1798806595],[1798847671,3562,3778,6,1799085612]]},
+"119217":{"name":"MELT.exe x Candy Factory","type":"bundle","prices":[[1798847665,2761,2977,7,1799085612]]}
 }

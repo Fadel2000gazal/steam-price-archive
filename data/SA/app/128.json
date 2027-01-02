@@ -267,5 +267,7 @@
 "5711280":{"name":"Vampire Party","type":"game","prices":[[1798464464,349,349,0]]},
 "5731280":{"name":"Spark Chamber Demo","type":"demo","prices":[[1798464313,0,0,0]]},
 "5801280":{"name":"Weird? Hired! - Our Village Is About to Disappear! Demo","type":"demo","prices":[[1798464488,0,0,0]]},
-"5851280":{"name":"Alchemental Demo","type":"demo","prices":[[1798674509,0,0,0]]}
+"5841280":{"name":"Iron Lord","type":"game","prices":[[1798847924,2506,2949,15,1799344810]]},
+"5851280":{"name":"Alchemental Demo","type":"demo","prices":[[1798674509,0,0,0]]},
+"5951280":{"name":"Industrialis Demo","type":"demo","prices":[[1798847916,0,0,0]]}
 }

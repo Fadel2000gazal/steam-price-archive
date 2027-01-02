@@ -204,7 +204,7 @@
 "4679370":{"name":"Train Sim World® 7: Cajon Pass: Barstow - San Bernardino Route Add-On","type":"dlc","prices":[[1798464435,2609,8699,70,1799085600]]},
 "4699370":{"name":"Crown Tactics","type":"game","prices":[[1798463815,2249,2249,0]]},
 "4729370":{"name":"VoidCraft","type":"game","prices":[[1798464472,0,0,0]]},
-"4739370":{"name":"Brick Builds","type":"game","prices":[[1798463759,1161,1549,25,1798826481]]},
+"4739370":{"name":"Brick Builds","type":"game","prices":[[1798463759,1161,1549,25,1798826481],[1798847655,1549,1549,0]]},
 "4769370":{"name":"中等生 Demo","type":"demo","prices":[[1798464529,0,0,0]]},
 "4789370":{"name":"Cursor Flux","type":"software","prices":[[1798463820,252,315,20,1799085600]]},
 "4829370":{"name":"Arcade 80's Racing","type":"game","prices":[[1798463710,315,315,0]]},
@@ -234,7 +234,7 @@
 "5469370":{"name":"Gacha Dog Demo","type":"demo","prices":[[1798463940,0,0,0]]},
 "5479370":{"name":"APPENDIX C","type":"game","prices":[[1798463710,2000,2500,20,1799085600]]},
 "5519370":{"name":"Moonkey Demo","type":"demo","prices":[[1798464106,0,0,0]]},
-"5539370":{"name":"Bankside","type":"game","prices":[[1798463730,1919,2399,20,1798999241]]},
+"5539370":{"name":"Bankside","type":"game","prices":[[1798463730,1919,2399,20,1798999241],[1798847624,1439,1799,20,1798999241]]},
 "5589370":{"name":"Gloomy Clues: Fall of Blackport","type":"dlc","prices":[[1798463953,179,299,40,1798740041],[1798760998,299,299,0]]},
 "5599370":{"name":"Tulpa - Supporter Pack","type":"dlc","prices":[[1798464446,1199,1199,0]]},
 "5619370":{"name":"Still Winter","type":"game","prices":[[1798588780,0,0,0]]},
@@ -246,5 +246,6 @@
 "5869370":{"name":"Forge & Fealty Demo","type":"demo","prices":[[1798463930,0,0,0]]},
 "5879370":{"name":"MENU MISSION Demo","type":"demo","prices":[[1798464087,0,0,0]]},
 "5889370":{"name":"Arctico Soundtrack","type":"music","prices":[[1798463713,299,299,0]]},
-"5949370":{"name":"Close the Sky - Early Access Ring Tower","type":"dlc","prices":[[1798588181,0,0,0]]}
+"5949370":{"name":"Close the Sky - Early Access Ring Tower","type":"dlc","prices":[[1798588181,0,0,0]]},
+"6059370":{"name":"Just One More Box Demo","type":"demo","prices":[[1798847935,0,0,0]]}
 }

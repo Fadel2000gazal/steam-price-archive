@@ -256,5 +256,6 @@
 "5781120":{"name":"Glitch: Living Patch — Hero Pack: Kubo","type":"dlc","prices":[[1798463951,449,449,0]]},
 "5811120":{"name":"NEONOVA Puzzle: Yellow","type":"game","prices":[[1798464127,545,909,40,1799604052]]},
 "5831120":{"name":"Augmented Alkagi Demo","type":"demo","prices":[[1798463723,0,0,0]]},
-"5881120":{"name":"Patternima Demo","type":"demo","prices":[[1798464166,0,0,0]]}
+"5881120":{"name":"Patternima Demo","type":"demo","prices":[[1798464166,0,0,0]]},
+"6061120":{"name":"The Last Call Protocol Demo","type":"demo","prices":[[1798848321,0,0,0]]}
 }

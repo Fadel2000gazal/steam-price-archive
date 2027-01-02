@@ -210,7 +210,7 @@
 "4327360":{"name":"Halcyon Days at Taoyuan - Golden Snake Pack","type":"dlc","prices":[[1798463969,525,525,0]]},
 "4357360":{"name":"A Stray Line Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "4367360":{"name":"Incremental Ragebait Demo","type":"demo","prices":[[1798464006,0,0,0]]},
-"4397360":{"name":"The Flying Feather Shotgun","type":"game","prices":[[1798464377,2349,2349,0]]},
+"4397360":{"name":"The Flying Feather Shotgun","type":"game","prices":[[1798464377,2349,2349,0],[1798848309,2114,2349,10,1799431200]]},
 "4447360":{"name":"Cyberphobia: Prologue - Expansion Pass 37","type":"dlc","prices":[[1798463822,48999,48999,0]]},
 "4487360":{"name":"Spinova","type":"game","prices":[[1798464316,778,973,20,1799085600]]},
 "4497360":{"name":"[Revival] Maid Costume - Honoka","type":"dlc","prices":[[1798463683,525,525,0]]},
@@ -257,8 +257,9 @@
 "5557360":{"name":"Formula Rogue Demo","type":"demo","prices":[[1798463930,0,0,0]]},
 "5567360":{"name":"Summonforge: Idle RPG","type":"game","prices":[[1798464339,0,0,0]]},
 "5687360":{"name":"Plushy Store Tidy Up - Style Studio","type":"dlc","prices":[[1798464189,299,299,0]]},
-"5737360":{"name":"LIEDOKU","type":"game","prices":[[1798464050,1394,1549,10,1798826414]]},
+"5737360":{"name":"LIEDOKU","type":"game","prices":[[1798464050,1394,1549,10,1798826414],[1798847961,1549,1549,0]]},
 "5817360":{"name":"Taskbar Town Demo","type":"demo","prices":[[1798464357,0,0,0]]},
+"5827360":{"name":"Telos","type":"game","prices":[[1798848293,269,299,10,1799949634]]},
 "5837360":{"name":"Krasivsk Demo","type":"demo","prices":[[1798464038,0,0,0]]},
 "5927360":{"name":"Cinder Vigil - Bat Pip","type":"dlc","prices":[[1798463789,299,299,0]]}
 }

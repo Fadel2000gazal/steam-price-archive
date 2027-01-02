@@ -25,7 +25,7 @@
 "789840":{"name":"A Dream of Burning Sand","type":"game","prices":[[1798463683,2195,2195,0]]},
 "799840":{"name":"Life and Debt: A Real Life Simulator","type":"game","prices":[[1798464050,191,1195,84,1799085600]]},
 "809840":{"name":"Anime show 动漫时装秀","type":"game","prices":[[1798463708,659,3295,80,1799085600]]},
-"819840":{"name":"Super Seducer - Bonus Video 5: Nighttime Strategy","type":"dlc","prices":[[1798464342,1195,1195,0]]},
+"819840":{"name":"Super Seducer - Bonus Video 5: Nighttime Strategy","type":"dlc","prices":[[1798464342,1195,1195,0],[1798848273,370,1195,69,1799431200]]},
 "849840":{"name":"Imperi II","type":"game","prices":[[1798464003,151,275,45,1799085600]]},
 "869840":{"name":"羽翼的祈愿 - Feather Of Praying","type":"game","prices":[[1798464558,262,525,50,1799085600]]},
 "889840":{"name":"Pure Farming 2018 - Zetor Major CL 80","type":"dlc","prices":[[1798464207,0,0,0]]},
@@ -208,7 +208,7 @@
 "4529840":{"name":"Desktop Driller","type":"game","prices":[[1798463843,0,0,0]]},
 "4549840":{"name":"The Cinder Pact: Bunny twins Flash - Cosmetic Skin Pack","type":"dlc","prices":[[1798464371,3295,3295,0]]},
 "4579840":{"name":"Guillopomo","type":"software","prices":[[1798463966,636,909,30,1799085600]]},
-"4589840":{"name":"Star Scrap Demo","type":"demo","prices":[[1798464322,0,0,0]]},
+"4589840":{"name":"Star Scrap Demo","type":"demo","prices":[[1798464322,0,0,0],[1798848520,null]]},
 "4619840":{"name":"Path of Exile 2 - Divinity Supporter Pack","type":"dlc","prices":[[1798464166,11246,11246,0]]},
 "4639840":{"name":"Tartaria: Frozen Frontier Demo","type":"demo","prices":[[1798464357,0,0,0]]},
 "4679840":{"name":"Train Sim World® 7: East Coast Main Line: Peterborough - Doncaster Route Add-On","type":"dlc","prices":[[1798464435,2174,8699,75,1799085600]]},
@@ -250,7 +250,7 @@
 "5499840":{"name":"Deepworks Demo","type":"demo","prices":[[1798463838,0,0,0]]},
 "5519840":{"name":"Claimbreaker","type":"game","prices":[[1798463789,2149,2149,0]]},
 "5539840":{"name":"Wizardry: The Five Ordeals - Collaboration Portraits \"Marfusha:Sentinel Girls\"","type":"dlc","prices":[[1798464496,2654,2949,10,1799085600]]},
-"5619840":{"name":"Inner Sky","type":"game","prices":[[1798464009,2039,2399,15,1798826434]]},
+"5619840":{"name":"Inner Sky","type":"game","prices":[[1798464009,2039,2399,15,1798826434],[1798847918,2399,2399,0]]},
 "5649840":{"name":"Dismal Night Demo","type":"demo","prices":[[1798463851,0,0,0]]},
 "5849840":{"name":"ASSEMBDLE","type":"game","prices":[[1798463718,0,0,0]]}
 }

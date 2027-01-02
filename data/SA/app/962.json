@@ -211,7 +211,7 @@
 "3979620":{"name":"Transport Fever 3: Deluxe Upgrade","type":"dlc","prices":[[1798464440,5219,5799,10,1799085600]]},
 "3989620":{"name":"Color a Cube - On The Move Pack #1","type":"dlc","prices":[[1798463799,262,525,50,1799085600]]},
 "3999620":{"name":"Tell Me Owl Demo","type":"demo","prices":[[1798464359,0,0,0]]},
-"4049620":{"name":"Weasel Wes's Cycling Simulator","type":"game","prices":[[1798464484,525,525,0]]},
+"4049620":{"name":"Weasel Wes's Cycling Simulator","type":"game","prices":[[1798464484,525,525,0],[1798848430,393,525,25,1799085600]]},
 "4059620":{"name":"PixelHeroScramble Plus","type":"game","prices":[[1798464183,1599,1599,0]]},
 "4099620":{"name":"RPG Maker MZ - Rhythm Game Maker","type":"dlc","prices":[[1798464252,2636,3295,20,1799085600]]},
 "4109620":{"name":"Chaosborn Demo","type":"demo","prices":[[1798463782,0,0,0]]},
@@ -272,5 +272,6 @@
 "5789620":{"name":"Micro Bench","type":"game","prices":[[1798464089,3654,4299,15,1799431257]]},
 "5819620":{"name":"Sojourn Demo","type":"demo","prices":[[1798464302,0,0,0]]},
 "5829620":{"name":"The Monster Game","type":"game","prices":[[1798464389,0,0,0]]},
-"5839620":{"name":"Desktop Seasons Demo","type":"demo","prices":[[1798463843,0,0,0]]}
+"5839620":{"name":"Desktop Seasons Demo","type":"demo","prices":[[1798463843,0,0,0]]},
+"5889620":{"name":"Nightmop Demo","type":"demo","prices":[[1798848048,0,0,0]]}
 }

@@ -90,7 +90,7 @@
 "1804070":{"name":"Asteroids Extreme","type":"game","prices":[[1798463718,0,0,0]]},
 "1824070":{"name":"Rejoinder","type":"game","prices":[[1798464223,1195,1195,0]]},
 "1834070":{"name":"Fish Story: Gourmet Puzzle Soundtrack","type":"music","prices":[[1798463922,157,315,50,1799085600]]},
-"1844070":{"name":"Nero The Sniper Soundtrack","type":"music","prices":[[1798464127,238,795,70,1798826400]]},
+"1844070":{"name":"Nero The Sniper Soundtrack","type":"music","prices":[[1798464127,238,795,70,1798826400],[1798848042,795,795,0]]},
 "1874070":{"name":"Blobbs: Elemental Mayhem","type":"dlc","prices":[[1798463747,206,275,25,1799085600]]},
 "1874071":{"name":"Blobbs: Mad Science","type":"dlc","prices":[[1798463747,206,275,25,1799085600]]},
 "1884070":{"name":"Marinette Demo","type":"demo","prices":[[1798464076,0,0,0]]},
@@ -269,5 +269,5 @@
 "5554070":{"name":"暴走拆城 (Rampage Demolition) Demo","type":"demo","prices":[[1798464547,0,0,0]]},
 "5564070":{"name":"Eldritch Descent X","type":"game","prices":[[1798463877,542,1549,65,1799258400]]},
 "5614070":{"name":"Pixel Game Maker MV - Kawaii Retro Sounds","type":"dlc","prices":[[1798464183,4749,4749,0]]},
-"5644070":{"name":"The Peninsula's Downfall Demo","type":"demo","prices":[[1798464392,0,0,0]]}
+"5644070":{"name":"The Peninsula's Downfall Demo","type":"demo","prices":[[1798464392,0,0,0],[1798848520,null]]}
 }

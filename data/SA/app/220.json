@@ -29,7 +29,7 @@
 "652200":{"name":"Chromaestro","type":"game","prices":[[1798463787,275,275,0]]},
 "662200":{"name":"Swim Out","type":"game","prices":[[1798464348,399,1599,75,1799085600]]},
 "672200":{"name":"Astoria: The Holders of Power Saga Demo","type":"demo","prices":[[1798463718,0,0,0]]},
-"692200":{"name":"aMAZE Dark Times","type":"game","prices":[[1798463703,609,609,0]]},
+"692200":{"name":"aMAZE Dark Times","type":"game","prices":[[1798463703,609,609,0],[1798847597,182,609,70,1800036000]]},
 "702200":{"name":"Lost with Dinosaurs","type":"game","prices":[[1798464065,137,275,50,1799085600]]},
 "712201":{"name":"We Were Here Too: The Soundtrack","type":"music","prices":[[1798464484,262,525,50,1799085600]]},
 "722200":{"name":"EEP TSM Gotthardbahn Nordrampe Modul Erstfeld","type":"game","prices":[[1798463877,3995,3995,0]]},
@@ -285,5 +285,6 @@
 "5772200":{"name":"ClockRoom Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "5812200":{"name":"Shelves In Scifi Demo","type":"demo","prices":[[1798464282,0,0,0]]},
 "5822200":{"name":"Viral Creator Tycoon Demo","type":"demo","prices":[[1798464469,0,0,0]]},
+"5952200":{"name":"Cozy Demo","type":"demo","prices":[[1798847705,0,0,0]]},
 "5962200":{"name":"LingoCrew - AMD ROCm Acceleration Pack","type":"dlc","prices":[[1798674896,0,0,0]]}
 }

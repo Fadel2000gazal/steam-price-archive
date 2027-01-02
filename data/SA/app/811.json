@@ -262,6 +262,7 @@
 "5628110":{"name":"OneShot: The Pancake Episode","type":"game","prices":[[1798464149,0,0,0]]},
 "5658110":{"name":"HUEMBLEM Demo","type":"demo","prices":[[1798463995,0,0,0]]},
 "5688110":{"name":"Bun Voyage Demo","type":"demo","prices":[[1798463764,0,0,0]]},
-"5768110":{"name":"100% Orange Juice - Audio Drama EP 1: Sora and the Sunflower","type":"dlc","prices":[[1798463675,1079,1199,10,1798826433]]},
+"5768110":{"name":"100% Orange Juice - Audio Drama EP 1: Sora and the Sunflower","type":"dlc","prices":[[1798463675,1079,1199,10,1798826433],[1798847568,1199,1199,0]]},
+"5818110":{"name":"Dundustry","type":"game","prices":[[1798847768,2429,2699,10,1799431210]]},
 "5828110":{"name":"Cromania – Defensive Auto-Clicker","type":"dlc","prices":[[1798463815,1549,1549,0]]}
 }

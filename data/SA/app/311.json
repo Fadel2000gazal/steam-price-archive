@@ -248,7 +248,7 @@
 "5163110":{"name":"Magic Puzzle: Dark Secrets","type":"game","prices":[[1798464070,154,2575,94,1799085600]]},
 "5183110":{"name":"My Captain, O' Captain","type":"game","prices":[[1798464114,0,0,0]]},
 "5203110":{"name":"March and Conquer Demo","type":"demo","prices":[[1798464076,0,0,0]]},
-"5223110":{"name":"Zynthronauts","type":"game","prices":[[1798464518,929,1549,40,1798826418]]},
+"5223110":{"name":"Zynthronauts","type":"game","prices":[[1798464518,929,1549,40,1798826418],[1798848464,1549,1549,0]]},
 "5233110":{"name":"Card Miner Demo","type":"demo","prices":[[1798463772,0,0,0]]},
 "5243110":{"name":"Break Even:The Grind","type":"game","prices":[[1798463759,0,0,0]]},
 "5273110":{"name":"Apewar - Emperor Tamarin Monkey","type":"dlc","prices":[[1798463710,299,299,0]]},
@@ -267,5 +267,6 @@
 "5643110":{"name":"VVid - Music 3D Pack","type":"dlc","prices":[[1798464475,1549,1549,0]]},
 "5733110":{"name":"Knallbunt – Comic Arena Shooter","type":"game","prices":[[1798464035,0,0,0]]},
 "5773110":{"name":"CORE SIEGE","type":"game","prices":[[1798760853,1826,2149,15,1799344844]]},
+"5883110":{"name":"Cannon Drift Demo","type":"demo","prices":[[1798847668,0,0,0]]},
 "5963110":{"name":"Last Light of Innsmouth Demo","type":"demo","prices":[[1798497442,0,0,0]]}
 }

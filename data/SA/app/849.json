@@ -196,7 +196,7 @@
 "4068490":{"name":"Culinary Wizard - Seasonal Selection Wardrobe Expansion","type":"dlc","prices":[[1798463820,525,525,0]]},
 "4108490":{"name":"Morkull Ascend to the Gods","type":"game","prices":[[1798464106,1647,3295,50,1799085600]]},
 "4118490":{"name":"Contractors Showdown : ExfilZone - The October Omen","type":"dlc","prices":[[1798463805,1650,1650,0]]},
-"4148490":{"name":"Sweetie Candy Maze: Yellow Lemon","type":"game","prices":[[1798464348,609,609,0]]},
+"4148490":{"name":"Sweetie Candy Maze: Yellow Lemon","type":"game","prices":[[1798464348,609,609,0],[1798848277,182,609,70,1800036000]]},
 "4158490":{"name":"Deck of Treads Demo","type":"demo","prices":[[1798463835,0,0,0]]},
 "4198490":{"name":"Astral Eden [CHAPTER 1]","type":"game","prices":[[1798463720,525,525,0]]},
 "4228490":{"name":"Pionero Capital Demo","type":"demo","prices":[[1798464180,0,0,0]]},
@@ -249,6 +249,7 @@
 "5648490":{"name":"Memory Games Horses Artbook","type":"dlc","prices":[[1798464087,1370,1370,0]]},
 "5798490":{"name":"Tiara Soundtrack","type":"music","prices":[[1798588872,1049,1049,0]]},
 "5818490":{"name":"AMBER LOOP Demo","type":"demo","prices":[[1798463703,0,0,0]]},
+"5858490":{"name":"Dragon Gold Demo","type":"demo","prices":[[1798847760,0,0,0]]},
 "5868490":{"name":"Nightwall Zombie Demo","type":"demo","prices":[[1798674977,0,0,0]]},
 "5888490":{"name":"Chroma: Tidy Up The Paint Store! Demo","type":"demo","prices":[[1798463787,0,0,0]]},
 "5968490":{"name":"Matryx Demo","type":"demo","prices":[[1798464081,0,0,0]]}

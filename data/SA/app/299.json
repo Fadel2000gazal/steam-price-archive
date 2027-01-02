@@ -76,7 +76,7 @@
 "1572990":{"name":"Twilight Town: A Cyberpunk Day In Life","type":"game","prices":[[1798464449,262,795,67,1799085600]]},
 "1582990":{"name":"Blon","type":"game","prices":[[1798463749,239,1195,80,1799085600]]},
 "1592990":{"name":"Raccoon Arrival","type":"game","prices":[[1798464212,1795,1795,0]]},
-"1602990":{"name":"POG","type":"game","prices":[[1798464189,609,609,0]]},
+"1602990":{"name":"POG","type":"game","prices":[[1798464189,609,609,0],[1798848106,182,609,70,1800036000]]},
 "1622990":{"name":"Dr. Byte","type":"game","prices":[[1798463859,375,375,0]]},
 "1632990":{"name":"The last tank fight","type":"game","prices":[[1798464547,275,275,0]]},
 "1652990":{"name":"HABITAT: Race To Mars","type":"game","prices":[[1798463969,995,995,0]]},
@@ -232,7 +232,7 @@
 "4972990":{"name":"Strike Suit Zero: Director's Cut Soundtrack","type":"music","prices":[[1798464333,272,909,70,1799085600]]},
 "4982990":{"name":"Nova Survivors","type":"game","prices":[[1798464137,674,1349,50,1799085600]]},
 "5012990":{"name":"Magic Mess: Restore Order to the Wizard's Tower!","type":"game","prices":[[1798464070,674,1349,50,1799085600]]},
-"5062990":{"name":"Shatranj Puzzles","type":"game","prices":[[1798464282,899,1199,25,1798836310]]},
+"5062990":{"name":"Shatranj Puzzles","type":"game","prices":[[1798464282,899,1199,25,1798836310],[1798848206,1199,1199,0]]},
 "5082990":{"name":"PROJEVERSE - ROOMMATE","type":"dlc","prices":[[1798464201,1149,1149,0]]},
 "5092990":{"name":"The Veiled Moon: Tengu Demo","type":"demo","prices":[[1798464529,0,0,0]]},
 "5132990":{"name":"Puppet Mall - Chapter 1: Lost Friend","type":"game","prices":[[1798464207,839,1199,30,1799085600]]},
@@ -260,5 +260,6 @@
 "5652990":{"name":"Oceans Empire: Twilight of Sail - The Priced Name","type":"dlc","prices":[[1798464143,299,299,0]]},
 "5772990":{"name":"Salty Pop!","type":"game","prices":[[1798464264,299,299,0]]},
 "5792990":{"name":"Project Seaborne Demo","type":"demo","prices":[[1798464201,0,0,0]]},
+"5882990":{"name":"CAROUSE: Bassline Brawl Demo","type":"demo","prices":[[1798847671,0,0,0]]},
 "6002990":{"name":"LIGHTBAIT Demo","type":"demo","prices":[[1798464054,0,0,0]]}
 }

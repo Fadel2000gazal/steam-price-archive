@@ -269,5 +269,6 @@
 "5611700":{"name":"The Gloaming Hand - Daybreak","type":"dlc","prices":[[1798464377,2949,2949,0]]},
 "5631700":{"name":"Pixel Tank 2","type":"game","prices":[[1798464183,1549,1549,0]]},
 "5651700":{"name":"Dwarf Explorers","type":"game","prices":[[1798463872,2699,2699,0]]},
-"5711700":{"name":"LobbyVerse","type":"game","prices":[[1798464059,1919,2399,20,1799431244]]}
+"5711700":{"name":"LobbyVerse","type":"game","prices":[[1798464059,1919,2399,20,1799431244]]},
+"5771700":{"name":"Blacksmith Desktop","type":"game","prices":[[1798847639,1504,2149,30,1799949602]]}
 }

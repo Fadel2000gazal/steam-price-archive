@@ -147,7 +147,7 @@
 "2905150":{"name":"遗忘魔塔","type":"game","prices":[[1798464564,795,795,0]]},
 "2945150":{"name":"Feline Forensics and the Meowseum Mystery","type":"game","prices":[[1798463914,1802,2575,30,1799085600]]},
 "2985150":{"name":"Trainz 2022 DLC - BR Diesel Brake Tenders","type":"dlc","prices":[[1798464438,899,2249,60,1799085600]]},
-"3015150":{"name":"Daily Climb","type":"game","prices":[[1798463825,1650,1650,0]]},
+"3015150":{"name":"Daily Climb","type":"game","prices":[[1798463825,1650,1650,0],[1798847722,495,1650,70,1799085600]]},
 "3025150":{"name":"King of Snatchers","type":"game","prices":[[1798464032,525,525,0]]},
 "3045150":{"name":"MareScape","type":"game","prices":[[1798464076,275,275,0]]},
 "3065150":{"name":"SEIDEN","type":"game","prices":[[1798464276,795,795,0]]},
@@ -265,6 +265,7 @@
 "5585150":{"name":"Erebus Expedition Demo","type":"demo","prices":[[1798463885,0,0,0]]},
 "5635150":{"name":"仙途牌局 Demo","type":"demo","prices":[[1798464529,0,0,0]]},
 "5695150":{"name":"Gun for Your Life Demo","type":"demo","prices":[[1798463966,0,0,0]]},
+"5825150":{"name":"ZorcMaw","type":"game","prices":[[1798848464,1769,2949,40,1800036052]]},
 "5885150":{"name":"Rustborn Demo","type":"demo","prices":[[1798464258,0,0,0]]},
 "5895150":{"name":"DFC : Desktop Football Club - Stadium Pack","type":"dlc","prices":[[1798674668,909,909,0]]},
 "5945150":{"name":"その許嫁は初恋を知らない - The Complete Bride - Demo","type":"demo","prices":[[1798675421,0,0,0]]}

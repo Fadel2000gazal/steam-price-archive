@@ -113,7 +113,7 @@
 "2606330":{"name":"Reach to Tsukuyomi","type":"game","prices":[[1798464547,697,1395,50,1799085600]]},
 "2616330":{"name":"Dreadhunter Soundtrack","type":"music","prices":[[1798463861,1320,1650,20,1799085600]]},
 "2676330":{"name":"Fantasy Grounds - Pathfinder RPG - Pathfinder Companion: Heroes of Golarion","type":"dlc","prices":[[1798463906,2306,3295,30,1799085600]]},
-"2686330":{"name":"NOCLIP","type":"game","prices":[[1798464135,597,995,40,1798826400]]},
+"2686330":{"name":"NOCLIP","type":"game","prices":[[1798464135,597,995,40,1798826400],[1798848051,995,995,0]]},
 "2706330":{"name":"Tivick'ing! Chronicles -Another Story- Upgrade","type":"dlc","prices":[[1798464423,262,525,50,1799085600]]},
 "2726330":{"name":"Walkabout Mini Golf: Around the World in 80 Days","type":"dlc","prices":[[1798464478,995,995,0]]},
 "2736330":{"name":"PowerWash Simulator – Muckingham Files – Part 4","type":"dlc","prices":[[1798464195,0,0,0]]},
@@ -229,5 +229,6 @@
 "5736330":{"name":"Last Civilization: Inherited Flame - Eastern Journey","type":"dlc","prices":[[1798464040,909,909,0]]},
 "5756330":{"name":"CINEGAME DRIVERS Demo","type":"demo","prices":[[1798463789,0,0,0]]},
 "5766330":{"name":"Dungeon Tavern - Classic Chunky Pixel Characters","type":"dlc","prices":[[1798463869,0,0,0]]},
+"5786330":{"name":"Dusk of Descent Demo","type":"demo","prices":[[1798847771,0,0,0]]},
 "5796330":{"name":"The Regreening Soundtrack","type":"music","prices":[[1798464395,2102,2102,0]]}
 }

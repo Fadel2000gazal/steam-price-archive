@@ -223,7 +223,7 @@
 "5281450":{"name":"100s Fishing","type":"game","prices":[[1798463677,1599,1599,0]]},
 "5301450":{"name":"Zombie Lab Demo","type":"demo","prices":[[1798464518,0,0,0]]},
 "5381450":{"name":"渊生 ABYSSAL","type":"game","prices":[[1798464552,1049,1049,0]]},
-"5391450":{"name":"The Waking Deep - No Gods Above Nor Below","type":"game","prices":[[1798464404,1036,1295,20,1798786800]]},
+"5391450":{"name":"The Waking Deep - No Gods Above Nor Below","type":"game","prices":[[1798464404,1036,1295,20,1798786800],[1798848339,1295,1295,0]]},
 "5401450":{"name":"Ashplate","type":"game","prices":[[1798463718,2949,2949,0]]},
 "5411450":{"name":"The Legend of the Awakened Super M Hero","type":"game","prices":[[1798464387,1826,2149,15,1799085600]]},
 "5421450":{"name":"MechWarrior Online™ - Perseus Booster Pack","type":"dlc","prices":[[1798464084,4769,5299,10,1799085600]]},
@@ -236,5 +236,6 @@
 "5601450":{"name":"WW2:THE GREAT PATRIOTIC WAR DEMO","type":"demo","prices":[[1798464529,0,0,0]]},
 "5641450":{"name":"Gacha Gacha Pon: Capsule Roguelite Demo","type":"demo","prices":[[1798463940,0,0,0]]},
 "5661450":{"name":"Hulin Backrooms RPG","type":"game","prices":[[1798463995,1619,1799,10,1798480843],[1798497385,1799,1799,0]]},
-"5711450":{"name":"NÖBET Demo","type":"demo","prices":[[1798464140,0,0,0]]}
+"5711450":{"name":"NÖBET Demo","type":"demo","prices":[[1798464140,0,0,0]]},
+"5911450":{"name":"Pixel Kitten Desktop Soundtrack","type":"music","prices":[[1798848100,959,1199,20,1799949655]]}
 }

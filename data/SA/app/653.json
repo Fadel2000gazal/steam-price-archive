@@ -283,5 +283,6 @@
 "5626530":{"name":"Realm Lords","type":"game","prices":[[1798464220,4999,4999,0]]},
 "5676530":{"name":"Don't Splash! - FUNROOMS","type":"dlc","prices":[[1798463856,0,0,0]]},
 "5766530":{"name":"Pass the Collage Demo","type":"demo","prices":[[1798464166,0,0,0]]},
-"5786530":{"name":"Repotted Demo","type":"demo","prices":[[1798464226,0,0,0]]}
+"5786530":{"name":"Repotted Demo","type":"demo","prices":[[1798464226,0,0,0]]},
+"5926530":{"name":"Bob & Tessel: Rift Relay Demo","type":"demo","prices":[[1798847647,0,0,0]]}
 }

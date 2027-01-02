@@ -295,5 +295,6 @@
 "5610340":{"name":"RIHTIM: Istanbul Kiosk Simulator Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5620340":{"name":"Three Kingdoms: Command the Warlords Demo","type":"demo","prices":[[1798464526,0,0,0]]},
 "5800340":{"name":"Escalation Zero Demo","type":"demo","prices":[[1798463885,0,0,0]]},
-"5910340":{"name":"FUNROOMS - Supporter Pack","type":"dlc","prices":[[1798463940,609,609,0]]}
+"5910340":{"name":"FUNROOMS - Supporter Pack","type":"dlc","prices":[[1798463940,609,609,0]]},
+"5970340":{"name":"INCORP: 4  NEW RACES","type":"dlc","prices":[[1798847916,1769,2949,40,1800036011]]}
 }

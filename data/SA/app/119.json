@@ -96,7 +96,7 @@
 "1971190":{"name":"风墓战记","type":"game","prices":[[1798464567,275,275,0]]},
 "1981190":{"name":"Equinox","type":"game","prices":[[1798463885,0,0,0]]},
 "2001190":{"name":"Zombie Spree: The Dawn","type":"game","prices":[[1798464518,275,275,0]]},
-"2011190":{"name":"Doodle Drive","type":"game","prices":[[1798463856,137,275,50,1799085600]]},
+"2011190":{"name":"Doodle Drive","type":"game","prices":[[1798463856,137,275,50,1799085600],[1798847757,0,0,0]]},
 "2021190":{"name":"Pimania","type":"game","prices":[[1798464175,397,795,50,1799085600]]},
 "2061190":{"name":"Koumajou Remilia: Scarlet Symphony Original Soundtrack 【Reprint】","type":"music","prices":[[1798464570,1756,2195,20,1799085600]]},
 "2091190":{"name":"Path","type":"game","prices":[[1798464166,909,909,0]]},
@@ -264,6 +264,7 @@
 "5631190":{"name":"Eastenberg's Library","type":"game","prices":[[1798464038,2039,2399,15,1798653655],[1798674882,2399,2399,0]]},
 "5681190":{"name":"BetterAtGambling Demo","type":"demo","prices":[[1798463740,0,0,0]]},
 "5841190":{"name":"Project Open Wingsuit - Uncut","type":"dlc","prices":[[1798464201,0,0,0]]},
+"5861190":{"name":"The Path Against Death","type":"game","prices":[[1798848509,2159,2699,20,1800036043]]},
 "5871190":{"name":"Guard Room Demo","type":"demo","prices":[[1798463966,0,0,0]]},
 "5881190":{"name":"Bullet Breakfast Demo","type":"demo","prices":[[1798463764,0,0,0]]}
 }

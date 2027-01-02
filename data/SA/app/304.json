@@ -246,7 +246,7 @@
 "5353040":{"name":"CastleWright","type":"game","prices":[[1798463777,0,0,0]]},
 "5373040":{"name":"The Big Grab Demo","type":"demo","prices":[[1798464368,0,0,0]]},
 "5413040":{"name":"Jigsaw Masterpieces : Owl","type":"dlc","prices":[[1798464019,532,795,33,1799085600]]},
-"5423040":{"name":"Ashes of the Swarm","type":"game","prices":[[1798463718,879,879,0]]},
+"5423040":{"name":"Ashes of the Swarm","type":"game","prices":[[1798463718,879,879,0],[1798847612,299,299,0]]},
 "5453040":{"name":"Type It!!","type":"game","prices":[[1798464449,261,435,40,1799085612]]},
 "5493040":{"name":"GRIMBLE Demo","type":"demo","prices":[[1798463964,0,0,0]]},
 "5503040":{"name":"Misfit: The ReBirth of Death - The Hallowed Eve DLC","type":"dlc","prices":[[1798464095,0,0,0]]},
@@ -260,5 +260,6 @@
 "5733040":{"name":"黄泉ノ関 Demo","type":"demo","prices":[[1798761597,0,0,0]]},
 "5793040":{"name":"The Incredible Gizmo","type":"game","prices":[[1798497823,2359,2949,20,1799085620]]},
 "5833040":{"name":"DOTO","type":"game","prices":[[1798463859,0,0,0]]},
-"5903040":{"name":"Legend Of Broken Pieces Demo","type":"demo","prices":[[1798675428,0,0,0]]}
+"5903040":{"name":"Legend Of Broken Pieces Demo","type":"demo","prices":[[1798675428,0,0,0]]},
+"6013040":{"name":"Loam Colony Demo","type":"demo","prices":[[1798847967,0,0,0]]}
 }

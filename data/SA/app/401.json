@@ -236,7 +236,7 @@
 "4214010":{"name":"A.I. P.I.","type":"game","prices":[[1798463689,192,275,30,1799085600]]},
 "4244010":{"name":"Bomb Vehicle The Idle Clicker - Scarlet Wolf","type":"dlc","prices":[[1798463752,206,275,25,1799085600]]},
 "4254010":{"name":"The Charity Shop Demo","type":"demo","prices":[[1798464368,0,0,0]]},
-"4264010":{"name":"尋聲 Demo","type":"demo","prices":[[1798464538,0,0,0]]},
+"4264010":{"name":"尋聲 Demo","type":"demo","prices":[[1798464538,0,0,0],[1798848520,null]]},
 "4274010":{"name":"The Witch of Isso","type":"game","prices":[[1798464404,925,1850,50,1799085600]]},
 "4304010":{"name":"Super-Duper Slider","type":"game","prices":[[1798464342,272,909,70,1799085600]]},
 "4314010":{"name":"Command by Voice: World Conquest","type":"game","prices":[[1798463802,1802,2575,30,1799085600]]},

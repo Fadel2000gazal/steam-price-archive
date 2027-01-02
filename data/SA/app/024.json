@@ -290,6 +290,7 @@
 "5480240":{"name":"Throw The Snot","type":"game","prices":[[1798761446,772,909,15,1799344839]]},
 "5500240":{"name":"Creative Racers","type":"game","prices":[[1798463812,0,0,0]]},
 "5520240":{"name":"[Room Escape] Two World","type":"game","prices":[[1798463683,1242,1242,0]]},
+"5530240":{"name":"Ashen Rain","type":"game","prices":[[1798847612,1799,2399,25,1799431230]]},
 "5540240":{"name":"Man Behind the Door — Part I Demo","type":"demo","prices":[[1798464073,0,0,0]]},
 "5560240":{"name":"PacketFlow","type":"software","prices":[[1798464160,609,609,0]]},
 "5580240":{"name":"내일의 챔피언 (Tomorrow's Champion) Demo","type":"demo","prices":[[1798464567,0,0,0]]},
@@ -298,5 +299,6 @@
 "5670240":{"name":"Push It Forever – Dungeon Edition Demo","type":"demo","prices":[[1798464207,0,0,0]]},
 "5700240":{"name":"A Town Takes Shape Demo","type":"demo","prices":[[1798463686,0,0,0]]},
 "5800240":{"name":"Putting You Through Demo","type":"demo","prices":[[1798464207,0,0,0]]},
-"5870240":{"name":"Rookie on Duty! The Next Story Demo","type":"demo","prices":[[1798464558,0,0,0]]}
+"5870240":{"name":"Rookie on Duty! The Next Story Demo","type":"demo","prices":[[1798464558,0,0,0]]},
+"5890240":{"name":"哈基咪妄想症 Demo","type":"demo","prices":[[1798848479,0,0,0]]}
 }

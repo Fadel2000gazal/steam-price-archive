@@ -181,7 +181,7 @@
 "3493150":{"name":"Rival Roads Car Racing","type":"game","prices":[[1798464234,262,525,50,1799085600]]},
 "3513150":{"name":"CLOWNOUT Demo","type":"demo","prices":[[1798463796,0,0,0]]},
 "3533150":{"name":"Cosmic Fear Demo","type":"demo","prices":[[1798463807,0,0,0]]},
-"3553150":{"name":"The Cascadier","type":"game","prices":[[1798464368,2575,2575,0]]},
+"3553150":{"name":"The Cascadier","type":"game","prices":[[1798464368,2575,2575,0],[1798848302,2399,2399,0]]},
 "3573150":{"name":"Party Party Time 3 - Party Smile Pack","type":"dlc","prices":[[1798464166,477,795,40,1799085600]]},
 "3583150":{"name":"Ghouls & Guardians Demo","type":"demo","prices":[[1798463951,0,0,0]]},
 "3593150":{"name":"Astro Fighters Demo","type":"demo","prices":[[1798463720,0,0,0]]},
@@ -265,5 +265,6 @@
 "5673150":{"name":"Fail Forward","type":"game","prices":[[1798463898,2359,2949,20,1798480822],[1798497272,2949,2949,0]]},
 "5733150":{"name":"Faunavera Valley Demo","type":"demo","prices":[[1798463914,0,0,0]]},
 "5823150":{"name":"Click Start Demo","type":"demo","prices":[[1798463793,0,0,0]]},
-"5913150":{"name":"Melon Clicker - The Sand Sea","type":"dlc","prices":[[1798588506,839,1199,30,1799085635]]}
+"5913150":{"name":"Melon Clicker - The Sand Sea","type":"dlc","prices":[[1798588506,839,1199,30,1799085635]]},
+"6063150":{"name":"Speedtickers 1st World Demo","type":"demo","prices":[[1798848242,0,0,0]]}
 }

@@ -113,7 +113,7 @@
 "1884422":{"name":"Sexy Money!","type":"dlc","prices":[[1798464279,220,275,20,1799085600]]},
 "1914420":{"name":"The Fermi Paradox Soundtrack","type":"music","prices":[[1798464377,1600,2000,20,1799085600]]},
 "1934420":{"name":"Die Die Die And Try","type":"game","prices":[[1798463846,275,275,0]]},
-"1954420":{"name":"[Riichi City] × [Kaiji: Against All Rules] Collab Confirmed!","type":"game","prices":[[1798464521,0,0,0]]},
+"1954420":{"name":"[Riichi City] × [Rikorisu Rikoiru] Collab Confirmed!","type":"game","prices":[[1798464521,0,0,0]]},
 "1964420":{"name":"MAZAICA","type":"game","prices":[[1798464081,397,795,50,1799085600]]},
 "1974420":{"name":"Wathitdew Record™ Game Studio BATTLEFIELD Bonus Contents","type":"dlc","prices":[[1798464484,210,525,60,1799085600]]},
 "2004420":{"name":"Escape the Ether Soundtrack","type":"music","prices":[[1798463887,275,275,0]]},
@@ -270,6 +270,6 @@
 "5634420":{"name":"Midnight Wok: Asian Restaurant Simulator Demo","type":"demo","prices":[[1798464092,0,0,0]]},
 "5654420":{"name":"Volume Zero","type":"game","prices":[[1798464472,0,0,0]]},
 "5694420":{"name":"Incredig Demo","type":"demo","prices":[[1798464006,0,0,0]]},
-"5784420":{"name":"That Mini Putt Game","type":"game","prices":[[1798464365,2654,2949,10,1798826458]]},
+"5784420":{"name":"That Mini Putt Game","type":"game","prices":[[1798464365,2654,2949,10,1798826458],[1798848296,2949,2949,0]]},
 "5904420":{"name":"畸变象棋 Demo","type":"demo","prices":[[1798464556,0,0,0]]}
 }

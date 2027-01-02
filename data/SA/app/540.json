@@ -242,7 +242,7 @@
 "5545400":{"name":"Auction House 2","type":"game","prices":[[1798463723,1549,1549,0]]},
 "5555400":{"name":"Kingdomsweeper","type":"game","prices":[[1798464032,1504,2149,30,1799051740]]},
 "5565400":{"name":"Two Happy Geese Demo","type":"demo","prices":[[1798464449,0,0,0]]},
-"5605400":{"name":"Arkheron Supporter Night's Advocate Pack","type":"dlc","prices":[[1798463715,0,0,0]]},
+"5605400":{"name":"Arkheron Supporter Night's Advocate Pack","type":"dlc","prices":[[1798463715,0,0,0],[1798848520,null]]},
 "5625400":{"name":"Accordspire Demo","type":"demo","prices":[[1798463689,0,0,0]]},
 "5635400":{"name":"Kill the Kings Demo","type":"demo","prices":[[1798464030,0,0,0]]},
 "5655400":{"name":"GOLDEN ERA GE-87","type":"software","prices":[[1798588359,14499,14499,0]]},

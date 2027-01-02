@@ -255,5 +255,6 @@
 "5573650":{"name":"ProtoForge","type":"software","prices":[[1798464204,365,609,40,1799517608]]},
 "5603650":{"name":"Pawn Shop Demo","type":"demo","prices":[[1798464169,0,0,0]]},
 "5653650":{"name":"Out Of The Woods Demo","type":"demo","prices":[[1798464158,0,0,0]]},
-"5663650":{"name":"Idle World: Trucks","type":"game","prices":[[1798464003,2149,2149,0],[1798674841,1971,2811,30,1799085600]]}
+"5663650":{"name":"Idle World: Trucks","type":"game","prices":[[1798464003,2149,2149,0],[1798674841,1971,2811,30,1799085600]]},
+"5883650":{"name":"Space Outbreak Demo","type":"demo","prices":[[1798848239,0,0,0]]}
 }

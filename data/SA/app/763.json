@@ -228,6 +228,7 @@
 "5027630":{"name":"Gendo The Gatherer Demo","type":"demo","prices":[[1798463945,0,0,0]]},
 "5057630":{"name":"UNLISTED","type":"game","prices":[[1798464458,909,909,0]]},
 "5097630":{"name":"Swarm Idle","type":"game","prices":[[1798464348,1214,1349,10,1799085600]]},
+"5127630":{"name":"Nostalgiallo","type":"game","prices":[[1798848054,1079,1199,10,1799431248]]},
 "5137630":{"name":"Desktop Pet Aquarium - CYBER","type":"dlc","prices":[[1798463843,220,315,30,1799085600]]},
 "5147630":{"name":"Wreckcore Demo","type":"demo","prices":[[1798464503,0,0,0]]},
 "5187630":{"name":"Roll for Order: Sort Every Set! Demo","type":"demo","prices":[[1798464243,0,0,0]]},
@@ -252,5 +253,6 @@
 "5687630":{"name":"The Outpost: Outer Frontier Demo","type":"demo","prices":[[1798464392,0,0,0]]},
 "5797630":{"name":"Smash To Riches Demo","type":"demo","prices":[[1798464299,0,0,0]]},
 "5807630":{"name":"Vector Siege","type":"game","prices":[[1798464464,2359,2949,20,1799517607]]},
-"5847630":{"name":"Ponkoro: A crowd game about climbing Demo","type":"demo","prices":[[1798464192,0,0,0]]}
+"5847630":{"name":"Ponkoro: A crowd game about climbing Demo","type":"demo","prices":[[1798464192,0,0,0]]},
+"5877630":{"name":"Sunwash","type":"game","prices":[[1798848266,1934,2149,10,1800036004]]}
 }

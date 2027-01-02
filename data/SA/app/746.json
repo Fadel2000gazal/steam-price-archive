@@ -221,7 +221,7 @@
 "4797460":{"name":"Smashville Detective Agency Demo","type":"demo","prices":[[1798464299,0,0,0]]},
 "4807460":{"name":"Synth Riders: Linkin Park - \"Papercut\"","type":"dlc","prices":[[1798464351,487,609,20,1799085600]]},
 "4817460":{"name":"Maid Cafe Simulator: Spring Sunshine Garden (Omu)","type":"dlc","prices":[[1798464073,2456,3275,25,1799085600]]},
-"4827460":{"name":"Gridiron Manager","type":"game","prices":[[1798463964,1146,1349,15,1798826447]]},
+"4827460":{"name":"Gridiron Manager","type":"game","prices":[[1798463964,1146,1349,15,1798826447],[1798847867,1349,1349,0]]},
 "4857460":{"name":"Handoff Required","type":"game","prices":[[1798463972,909,909,0]]},
 "4887460":{"name":"Digital Romance Memoir","type":"game","prices":[[1798463849,674,1349,50,1799085600]]},
 "4907460":{"name":"PlayVoice","type":"software","prices":[[1798464186,475,609,22,1799085600]]},
@@ -256,6 +256,7 @@
 "5657460":{"name":"Sort Them Bears Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "5677460":{"name":"Meme City Mayhem Gold Edition","type":"dlc","prices":[[1798464084,365,609,40,1798912824]]},
 "5697460":{"name":"ACE – Tennis is Life Demo","type":"demo","prices":[[1798463689,0,0,0]]},
+"5717460":{"name":"Forge and Empire","type":"game","prices":[[1798847831,1316,1549,15,1799690441]]},
 "5817460":{"name":"Azure Ironwing Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5877460":{"name":"Present Company Excepted Demo","type":"demo","prices":[[1798464195,0,0,0]]},
 "6007460":{"name":"底牌 Demo","type":"demo","prices":[[1798589024,0,0,0]]}

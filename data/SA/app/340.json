@@ -26,7 +26,7 @@
 "763400":{"name":"Cave Runner","type":"game","prices":[[1798463779,2495,2495,0]]},
 "783400":{"name":"Lexie The Takeover","type":"game","prices":[[1798464050,795,795,0]]},
 "793400":{"name":"Fist of Brave","type":"game","prices":[[1798463922,1195,1195,0]]},
-"813400":{"name":"在这个世界的尽头，你与我被遗忘的传说","type":"game","prices":[[1798464535,525,525,0]]},
+"813400":{"name":"在这个世界的尽头，你与我被遗忘的传说","type":"game","prices":[[1798464535,525,525,0],[1798848482,210,525,60,1799085600]]},
 "823400":{"name":"Fantasy Grounds - The Claws of Madness (5E)","type":"dlc","prices":[[1798463909,1195,1195,0]]},
 "833400":{"name":"Corral","type":"game","prices":[[1798463807,2195,2195,0]]},
 "843400":{"name":"Distant castle","type":"game","prices":[[1798463851,525,525,0]]},
@@ -231,5 +231,6 @@
 "5663400":{"name":"Boot Loot Demo","type":"demo","prices":[[1798463754,0,0,0]]},
 "5783400":{"name":"Seoul, The Night - Polish Office Forms","type":"dlc","prices":[[1798464276,0,0,0]]},
 "5793400":{"name":"GOLODETS Demo","type":"demo","prices":[[1798463956,0,0,0]]},
+"5863400":{"name":"Sorry, Boki!","type":"game","prices":[[1798848233,1934,2149,10,1800036029]]},
 "5873400":{"name":"Mega 2612 Sound Former Demo","type":"demo","prices":[[1798464084,0,0,0]]}
 }

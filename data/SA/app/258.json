@@ -137,7 +137,7 @@
 "2862580":{"name":"Polyrhythm Lab","type":"software","prices":[[1798464192,1195,1195,0]]},
 "2872580":{"name":"Water Festa","type":"game","prices":[[1798464484,478,1195,60,1799085600]]},
 "2882580":{"name":"OG Puzzlers: Synthwave Astronauts","type":"game","prices":[[1798464143,299,299,0]]},
-"2902580":{"name":"Containment Corp, Inc.","type":"game","prices":[[1798463805,1650,1650,0]]},
+"2902580":{"name":"Containment Corp, Inc.","type":"game","prices":[[1798463805,1650,1650,0],[1798847700,2949,2949,0]]},
 "2932580":{"name":"Tiny Glade Demo","type":"demo","prices":[[1798464420,0,0,0]]},
 "2952580":{"name":"Archipelago","type":"game","prices":[[1798463713,0,0,0]]},
 "2982580":{"name":"The Island - Escape Room Demo","type":"demo","prices":[[1798464383,0,0,0]]},
@@ -250,5 +250,6 @@
 "5612580":{"name":"Simple Voice Changer — Demo","type":"demo","prices":[[1798464290,0,0,0]]},
 "5642580":{"name":"Hampters","type":"game","prices":[[1798463972,0,0,0]]},
 "5672580":{"name":"Dungeons by the Book Demo","type":"demo","prices":[[1798463869,0,0,0]]},
-"5762580":{"name":"Fantasy Grounds - Pathfinder RPG - Ironfang Invasion AP 6: Vault of the Onyx Citadel","type":"dlc","prices":[[1798463906,6699,6699,0]]}
+"5762580":{"name":"Fantasy Grounds - Pathfinder RPG - Ironfang Invasion AP 6: Vault of the Onyx Citadel","type":"dlc","prices":[[1798463906,6699,6699,0]]},
+"5932580":{"name":"Lived Again Demo","type":"demo","prices":[[1798847967,0,0,0]]}
 }

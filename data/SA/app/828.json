@@ -131,7 +131,7 @@
 "2828280":{"name":"Honor Bound Demo","type":"demo","prices":[[1798463990,0,0,0]]},
 "2838280":{"name":"Beat Saber - Daft Punk - \"Lose Yourself to Dance (feat. Pharrell Williams)\"","type":"dlc","prices":[[1798463737,745,745,0]]},
 "2878280":{"name":"Imitosis","type":"game","prices":[[1798464003,0,0,0]]},
-"2888280":{"name":"X8 - Fallen Angel DLC","type":"dlc","prices":[[1798464505,4095,4095,0]]},
+"2888280":{"name":"X8 - Fallen Angel DLC","type":"dlc","prices":[[1798464505,4095,4095,0],[1798848520,null]]},
 "2908280":{"name":"Kebab Simulator VR","type":"game","prices":[[1798464027,1046,1395,25,1799085600]]},
 "2928280":{"name":"Crime Simulator: Playgrounds","type":"game","prices":[[1798463812,210,525,60,1799085600]]},
 "2958280":{"name":"Beasties of Greenhollow Demo","type":"demo","prices":[[1798463735,0,0,0]]},

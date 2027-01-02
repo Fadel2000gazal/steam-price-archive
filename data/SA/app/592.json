@@ -27,7 +27,7 @@
 "645920":{"name":"Dreamstones","type":"game","prices":[[1798463864,998,2495,60,1799085600]]},
 "665920":{"name":"SHOWMAKER","type":"software","prices":[[1798464285,2995,2995,0]]},
 "685920":{"name":"Angry Gnome","type":"game","prices":[[1798463705,839,1199,30,1799085600]]},
-"695920":{"name":"Super Seducer : How to Talk to Girls","type":"game","prices":[[1798464342,2695,2695,0]]},
+"695920":{"name":"Super Seducer : How to Talk to Girls","type":"game","prices":[[1798464342,2695,2695,0],[1798848273,835,2695,69,1799431200]]},
 "705920":{"name":"Empress of Gold","type":"game","prices":[[1798463882,157,315,50,1799085600]]},
 "715920":{"name":"Starpoint Gemini Warlords: Cycle of Warfare","type":"dlc","prices":[[1798464325,548,2195,75,1799085600]]},
 "725920":{"name":"If Only...","type":"game","prices":[[1798464003,0,0,0]]},
@@ -253,5 +253,6 @@
 "5685920":{"name":"DETONUMBER! Demo","type":"demo","prices":[[1798463843,0,0,0]]},
 "5715920":{"name":"VPuppet Demo","type":"demo","prices":[[1798464475,0,0,0]]},
 "5805920":{"name":"PinDonDracula Demo","type":"demo","prices":[[1798464180,0,0,0]]},
-"5835920":{"name":"Escape from Kepler Demo","type":"demo","prices":[[1798463887,0,0,0]]}
+"5835920":{"name":"Escape from Kepler Demo","type":"demo","prices":[[1798463887,0,0,0]]},
+"5865920":{"name":"Gilded Vigil","type":"game","prices":[[1798847853,1079,1199,10,1799431204]]}
 }

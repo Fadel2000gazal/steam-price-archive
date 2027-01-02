@@ -121,7 +121,7 @@
 "2860070":{"name":"Real-Gostop VR","type":"game","prices":[[1798464220,2249,2249,0]]},
 "2870070":{"name":"My Grandpa's Haunted House","type":"game","prices":[[1798464114,164,1175,86,1799085600]]},
 "2880070":{"name":"SEARCH ALL - BALLS","type":"game","prices":[[1798464273,183,525,65,1799085600]]},
-"2920070":{"name":"The Croaker","type":"game","prices":[[1798464371,275,275,0]]},
+"2920070":{"name":"The Croaker","type":"game","prices":[[1798464371,275,275,0],[1798848302,137,275,50,1800003600]]},
 "2930070":{"name":"Balance","type":"game","prices":[[1798463728,262,525,50,1799085600]]},
 "2940070":{"name":"Parlor Board 3D","type":"game","prices":[[1798464166,0,0,0]]},
 "2960070":{"name":"The Limb","type":"game","prices":[[1798464387,995,995,0]]},
@@ -245,5 +245,6 @@
 "5820070":{"name":"The Hole Is Hungry Demo","type":"demo","prices":[[1798464380,0,0,0]]},
 "5870070":{"name":"深掘矿工 Demo","type":"demo","prices":[[1798464552,0,0,0]]},
 "5920070":{"name":"Enderball Demo","type":"demo","prices":[[1798463882,0,0,0]]},
-"6000070":{"name":"Chrysabliss Demo","type":"demo","prices":[[1798497152,0,0,0]]}
+"6000070":{"name":"Chrysabliss Demo","type":"demo","prices":[[1798497152,0,0,0]]},
+"6050070":{"name":"The Adversary Demo","type":"demo","prices":[[1798848296,0,0,0]]}
 }

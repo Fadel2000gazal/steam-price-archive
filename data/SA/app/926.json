@@ -235,7 +235,7 @@
 "4909260":{"name":"Line Go Up","type":"game","prices":[[1798464054,0,0,0]]},
 "4919260":{"name":"浩游超超超变","type":"game","prices":[[1798464552,0,0,0]]},
 "4929260":{"name":"PROBABILITY WORKSHOP","type":"game","prices":[[1798464550,674,1349,50,1799085600]]},
-"4949260":{"name":"Silk Road Defenders","type":"game","prices":[[1798464288,1149,1149,0]]},
+"4949260":{"name":"Silk Road Defenders","type":"game","prices":[[1798464288,1149,1149,0],[1798848215,299,299,0]]},
 "4959260":{"name":"INKUBO Demo","type":"demo","prices":[[1798464009,0,0,0]]},
 "4979260":{"name":"Beat Slicer Demo","type":"demo","prices":[[1798463737,0,0,0]]},
 "4999260":{"name":"Sixth Force - Candy Cane Supporter Pack","type":"dlc","prices":[[1798464290,1214,1349,10,1799085600]]},
@@ -269,6 +269,6 @@
 "5679260":{"name":"Echoes of Liangzhou","type":"game","prices":[[1798463874,0,0,0]]},
 "5809260":{"name":"Cambell's Oddity Box - Swordstress","type":"dlc","prices":[[1798463769,0,0,0]]},
 "5819260":{"name":"Pluck Off","type":"game","prices":[[1798761225,935,1199,22,1799949612]]},
-"5879260":{"name":"The Adventurer's Guild Idler - Supporter Pack","type":"dlc","prices":[[1798464365,681,909,25,1798826402]]},
+"5879260":{"name":"The Adventurer's Guild Idler - Supporter Pack","type":"dlc","prices":[[1798464365,681,909,25,1798826402],[1798848296,909,909,0]]},
 "6039260":{"name":"Spirit Oath Demo","type":"demo","prices":[[1798761352,0,0,0]]}
 }

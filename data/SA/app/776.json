@@ -222,7 +222,7 @@
 "4367760":{"name":"The Ice is Watching","type":"game","prices":[[1798464380,574,1149,50,1799085600]]},
 "4397760":{"name":"Sweet Swipe Soundtrack","type":"music","prices":[[1798464348,909,909,0]]},
 "4407760":{"name":"Bake Neko Love Demo","type":"demo","prices":[[1798463728,0,0,0]]},
-"4417760":{"name":"Snotty's Sewer Reflushed","type":"game","prices":[[1798464302,517,609,15,1798826400]]},
+"4417760":{"name":"Snotty's Sewer Reflushed","type":"game","prices":[[1798464302,517,609,15,1798826400],[1798848227,609,609,0]]},
 "4427760":{"name":"SoulBite","type":"game","prices":[[1798464308,1395,1395,0]]},
 "4437760":{"name":"The Game Has Started Demo","type":"demo","prices":[[1798464377,0,0,0]]},
 "4467760":{"name":"Choc Tactic 4 Chess Master - Strategy of Pawn","type":"dlc","prices":[[1798463787,1395,1395,0]]},
@@ -266,5 +266,6 @@
 "5647760":{"name":"Memory Games Aquarium Fish Soundtrack","type":"music","prices":[[1798464087,1370,1370,0]]},
 "5667760":{"name":"Toadled: Eating Frenzy Artbook","type":"dlc","prices":[[1798464423,1199,1199,0]]},
 "5767760":{"name":"Screen Nook Supporter Pack","type":"dlc","prices":[[1798464270,1199,1199,0]]},
-"5867760":{"name":"Cube Cruiser Demo","type":"demo","prices":[[1798463817,0,0,0]]}
+"5867760":{"name":"Cube Cruiser Demo","type":"demo","prices":[[1798463817,0,0,0]]},
+"6057760":{"name":"Morang: clean and sort Demo","type":"demo","prices":[[1798848021,0,0,0]]}
 }

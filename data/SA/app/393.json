@@ -249,6 +249,7 @@
 "5433930":{"name":"Christmas VHS Store Tidy Up","type":"game","prices":[[1798463787,1549,1549,0]]},
 "5443930":{"name":"Idle Dojo","type":"game","prices":[[1798464544,2039,2399,15,1799431244]]},
 "5473930":{"name":"Follyvale","type":"game","prices":[[1798463927,2949,2949,0]]},
+"5493930":{"name":"KINGS LEGACY","type":"game","prices":[[1798848500,839,1199,30,1800036025]]},
 "5513930":{"name":"TASMON: Convenience Pack","type":"dlc","prices":[[1798464357,727,909,20,1799085600]]},
 "5543930":{"name":"Santa's Workshop: Tidy Up Together!","type":"game","prices":[[1798464264,2149,2149,0]]},
 "5553930":{"name":"Fuse Bead Sorting Simulator Demo","type":"demo","prices":[[1798463940,0,0,0]]},
@@ -256,6 +257,7 @@
 "5583930":{"name":"Andromeda Universe","type":"software","prices":[[1798463705,6699,6699,0]]},
 "5613930":{"name":"RPG Maker MZ - Fantasy Creature Pixel Art Pack [Forest and Creature] by Canary","type":"dlc","prices":[[1798464252,5299,5299,0]]},
 "5623930":{"name":"POTUS Election Sim - The Margin","type":"dlc","prices":[[1798464195,1316,1549,15,1798567240],[1798588624,1549,1549,0],[1798761233,1199,1199,0]]},
+"5633930":{"name":"White Wake Demo","type":"demo","prices":[[1798848436,0,0,0]]},
 "5643930":{"name":"Take the Cards Demo","type":"demo","prices":[[1798464354,0,0,0]]},
 "5653930":{"name":"Furball Frenzy Demo","type":"demo","prices":[[1798463940,0,0,0]]},
 "5773930":{"name":"Hit the Fly Demo","type":"demo","prices":[[1798463987,0,0,0]]}

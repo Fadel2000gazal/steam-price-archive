@@ -220,6 +220,7 @@
 "4630270":{"name":"The Long Drive Badland AWP","type":"dlc","prices":[[1798464389,789,3949,80,1799085600]]},
 "4640270":{"name":"(TwwwT) The Witches Who Weave Timelines Demo","type":"demo","prices":[[1798464567,0,0,0]]},
 "4680270":{"name":"Train Sim World® 7: DB BR 111 & n-Wagen Pack","type":"dlc","prices":[[1798464435,639,1599,60,1799085600]]},
+"4690270":{"name":"Arena 2006","type":"game","prices":[[1798847607,2511,3749,33,1799949612]]},
 "4700270":{"name":"CHAIN NOVA","type":"game","prices":[[1798463782,804,1149,30,1799085600]]},
 "4770270":{"name":"Hoverise Rebellion Demo","type":"demo","prices":[[1798463993,0,0,0]]},
 "4790270":{"name":"KYOTO XANADU -the Blooming Phantom- - Books for Status Up - Intermediate Level","type":"dlc","prices":[[1798464038,933,933,0]]},
@@ -254,6 +255,7 @@
 "5640270":{"name":"Tidy Gingerbread Shop","type":"game","prices":[[1798464410,1239,1549,20,1798480824],[1798497853,1549,1549,0]]},
 "5660270":{"name":"Breadly's Grandma Rescue: Rebake edition","type":"game","prices":[[1798463759,2399,2399,0]]},
 "5670270":{"name":"Sudoku Defense Demo","type":"demo","prices":[[1798464336,0,0,0]]},
-"5700270":{"name":"Strikers Party","type":"game","prices":[[1798464333,1439,1799,20,1798826449]]},
-"5810270":{"name":"runz - Supporter Pack","type":"dlc","prices":[[1798464258,1549,1549,0]]}
+"5700270":{"name":"Strikers Party","type":"game","prices":[[1798464333,1439,1799,20,1798826449],[1798848263,1799,1799,0]]},
+"5810270":{"name":"runz - Supporter Pack","type":"dlc","prices":[[1798464258,1549,1549,0]]},
+"5860270":{"name":"Backseat Hero - Supporter Pack","type":"dlc","prices":[[1798847622,909,909,0]]}
 }

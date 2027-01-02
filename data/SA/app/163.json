@@ -247,7 +247,7 @@
 "4731630":{"name":"Bug Spray","type":"game","prices":[[1798463762,299,599,50,1799085600]]},
 "4741630":{"name":"Submechanic","type":"game","prices":[[1798464336,1349,1349,0]]},
 "4771630":{"name":"Hang in there","type":"game","prices":[[1798463972,1875,1875,0]]},
-"4801630":{"name":"Us Against Wood","type":"game","prices":[[1798464461,1239,1549,20,1798826458]]},
+"4801630":{"name":"Us Against Wood","type":"game","prices":[[1798464461,1239,1549,20,1798826458],[1798848401,1549,1549,0]]},
 "4821630":{"name":"MarsCity3026","type":"game","prices":[[1798464078,2064,2949,30,1799085600]]},
 "4851630":{"name":"SnapCats","type":"game","prices":[[1798464299,449,599,25,1799085600]]},
 "4901630":{"name":"Lucy's Nightmare Demo","type":"demo","prices":[[1798464065,0,0,0]]},
@@ -282,5 +282,6 @@
 "5651630":{"name":"EVER Demo","type":"demo","prices":[[1798463890,0,0,0]]},
 "5781630":{"name":"FLAKRIG Demo","type":"demo","prices":[[1798497300,0,0,0]]},
 "5791630":{"name":"Ashes to Stars: Desktop Idler Demo","type":"demo","prices":[[1798463718,0,0,0]]},
-"5881630":{"name":"Cyan Soul Demo","type":"demo","prices":[[1798463820,0,0,0]]}
+"5881630":{"name":"Cyan Soul Demo","type":"demo","prices":[[1798463820,0,0,0]]},
+"5931630":{"name":"relay - CUDA Acceleration Pack","type":"dlc","prices":[[1798848146,0,0,0]]}
 }

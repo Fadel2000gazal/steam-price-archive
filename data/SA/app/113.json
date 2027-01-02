@@ -139,7 +139,7 @@
 "2841130":{"name":"ASMR Slicing","type":"game","prices":[[1798463718,239,1195,80,1799085600]]},
 "2851130":{"name":"Rebound Rivals","type":"game","prices":[[1798464220,0,0,0]]},
 "2901130":{"name":"Bull-Bia Ricky Music","type":"music","prices":[[1798463764,0,0,0]]},
-"2921130":{"name":"Astrum Vanguard Demo","type":"demo","prices":[[1798463720,0,0,0]]},
+"2921130":{"name":"Astrum Vanguard Demo","type":"demo","prices":[[1798463720,0,0,0],[1798848520,null]]},
 "2941130":{"name":"ヒサとヨミ 第１章 ２人の魔法使い Soundtrack","type":"music","prices":[[1798464524,0,0,0]]},
 "3031130":{"name":"Ninja 1987","type":"game","prices":[[1798464132,358,1195,70,1799085600]]},
 "3041130":{"name":"BUILD SCRAP","type":"game","prices":[[1798463762,1124,2249,50,1799085600]]},
@@ -201,7 +201,7 @@
 "4371130":{"name":"The Board is Yours Demo","type":"demo","prices":[[1798464368,0,0,0]]},
 "4381130":{"name":"Demon Fish Dead Ahead Demo","type":"demo","prices":[[1798463840,0,0,0]]},
 "4401130":{"name":"Beat Sentient Protocol","type":"game","prices":[[1798463737,275,275,0]]},
-"4411130":{"name":"Supermrket: Airport","type":"dlc","prices":[[1798464345,299,299,0],[1798761381,609,609,0]]},
+"4411130":{"name":"Supermrket: Airport","type":"dlc","prices":[[1798464345,299,299,0],[1798761381,609,609,0],[1798848273,299,299,0]]},
 "4431130":{"name":"Snow Survival","type":"game","prices":[[1798464302,1195,1195,0]]},
 "4441130":{"name":"Qiú 泅","type":"game","prices":[[1798464209,0,0,0]]},
 "4481130":{"name":"Grim Pulse: The First Blood","type":"game","prices":[[1798463964,2099,2099,0]]},
@@ -259,5 +259,6 @@
 "5731130":{"name":"Glimmerpine: A Tree-Keeper's Christmas Demo","type":"demo","prices":[[1798463951,0,0,0]]},
 "5781130":{"name":"Glitch: Living Patch — Hero Pack: Drift","type":"dlc","prices":[[1798463951,449,449,0]]},
 "5801130":{"name":"Echoes of Twilight Demo","type":"demo","prices":[[1798463874,0,0,0]]},
-"5861130":{"name":"ZOMGUN! Demo","type":"demo","prices":[[1798464518,0,0,0]]}
+"5861130":{"name":"ZOMGUN! Demo","type":"demo","prices":[[1798464518,0,0,0]]},
+"5871130":{"name":"KALUVEK!","type":"game","prices":[[1798847935,1316,1549,15,1799431231]]}
 }

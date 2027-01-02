@@ -30,7 +30,7 @@
 "789810":{"name":"RPG Maker VX Ace - Magical School Music Pack","type":"dlc","prices":[[1798464256,1544,5149,70,1799085600]]},
 "789811":{"name":"RPG Maker VX Ace - Grand Adventure Music Pack","type":"dlc","prices":[[1798464256,2158,7195,70,1799085600]]},
 "799810":{"name":"Returner 77","type":"game","prices":[[1798464229,1795,1795,0]]},
-"819810":{"name":"Super Seducer - Bonus Video 2: Daytime Strategy","type":"dlc","prices":[[1798464342,1195,1195,0]]},
+"819810":{"name":"Super Seducer - Bonus Video 2: Daytime Strategy","type":"dlc","prices":[[1798464342,1195,1195,0],[1798848273,370,1195,69,1799431200]]},
 "839810":{"name":"Drift 4000","type":"game","prices":[[1798463864,0,0,0]]},
 "899810":{"name":"Rocksmith® 2014 Edition – Remastered – The Rolling Stones - “Gimme Shelter”","type":"dlc","prices":[[1798464240,795,795,0]]},
 "899811":{"name":"Rocksmith® 2014 Edition – Remastered – The Rolling Stones - “Jumpin’ Jack Flash”","type":"dlc","prices":[[1798464240,795,795,0]]},
@@ -105,7 +105,7 @@
 "2169810":{"name":"Mermaid","type":"game","prices":[[1798464087,597,1195,50,1799085600]]},
 "2179810":{"name":"Cat Dimension Demo","type":"demo","prices":[[1798463777,0,0,0]]},
 "2199810":{"name":"Cyber Skirmish","type":"game","prices":[[1798463822,795,795,0]]},
-"2209810":{"name":"PIP L","type":"game","prices":[[1798464180,609,609,0]]},
+"2209810":{"name":"PIP L","type":"game","prices":[[1798464180,609,609,0],[1798848096,182,609,70,1800036000]]},
 "2219810":{"name":"Pixel Town: Akanemachi Mystery","type":"game","prices":[[1798464183,1102,2249,51,1799085600]]},
 "2259811":{"name":"Trainz Plus DLC - Blue Comet 2.0 - The Seashore's Finest Train","type":"dlc","prices":[[1798464438,1802,5149,65,1799085600]]},
 "2269810":{"name":"Dying Light 2 Stay Human: Rais Bundle","type":"dlc","prices":[[1798463872,795,795,0]]},
@@ -221,7 +221,7 @@
 "5019810":{"name":"Whispering Green Demo","type":"demo","prices":[[1798464491,0,0,0]]},
 "5039810":{"name":"Touhou Mushroom Defense Demo","type":"demo","prices":[[1798464429,0,0,0]]},
 "5049810":{"name":"Animal Mystery: 100 Hidden Cats","type":"game","prices":[[1798463705,157,315,50,1799085600]]},
-"5059810":{"name":"裂光のセリアーナ","type":"game","prices":[[1798464561,1409,2349,40,1798826400]]},
+"5059810":{"name":"裂光のセリアーナ","type":"game","prices":[[1798464561,1409,2349,40,1798826400],[1798848509,2349,2349,0]]},
 "5089810":{"name":"My Party Is Grinding - Stash Pack","type":"dlc","prices":[[1798464117,636,909,30,1799085600]]},
 "5109810":{"name":"Punching a Dirty Wizard","type":"game","prices":[[1798464207,818,909,10,1798480854],[1798497622,909,909,0]]},
 "5159810":{"name":"ArmorSim","type":"game","prices":[[1798463715,1102,3674,70,1799085600]]},
@@ -253,5 +253,6 @@
 "5819810":{"name":"The Vile Dungeon of Cairnmoor Demo","type":"demo","prices":[[1798464404,0,0,0]]},
 "5839810":{"name":"Fast Food Together: Prologue - Early Days","type":"game","prices":[[1798463911,0,0,0]]},
 "5849810":{"name":"Hellmouth Demo","type":"demo","prices":[[1798463980,0,0,0]]},
-"5859810":{"name":"Beat-Sensei - Dark & Future Pack","type":"dlc","prices":[[1798463737,1799,1799,0]]}
+"5859810":{"name":"Beat-Sensei - Dark & Future Pack","type":"dlc","prices":[[1798463737,1799,1799,0]]},
+"5899810":{"name":"Wild Magic - Santa","type":"dlc","prices":[[1798848436,609,609,0]]}
 }

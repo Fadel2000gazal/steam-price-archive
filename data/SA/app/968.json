@@ -169,7 +169,7 @@
 "2929680":{"name":"Boats N' Hoes","type":"game","prices":[[1798463752,137,275,50,1799085600]]},
 "2969680":{"name":"Train Sim World® 5: CSX C40-8W Loco Add-On","type":"dlc","prices":[[1798464432,1228,4095,70,1799085600]]},
 "2979680":{"name":"Selenaut Quest","type":"game","prices":[[1798464276,298,1195,75,1799085600]]},
-"2989680":{"name":"Twizzle Puzzle: Dinosaurs","type":"game","prices":[[1798464449,609,609,0]]},
+"2989680":{"name":"Twizzle Puzzle: Dinosaurs","type":"game","prices":[[1798464449,609,609,0],[1798848387,182,609,70,1800036000]]},
 "2999680":{"name":"Lost Estate Agent","type":"game","prices":[[1798464062,2249,2249,0]]},
 "3009680":{"name":"Trainz 2022 DLC - Model Trainz: Freemont Mills","type":"dlc","prices":[[1798464438,262,525,50,1799085600]]},
 "3029680":{"name":"You Want to Watch the World Burn","type":"game","prices":[[1798464512,2099,2099,0]]},
@@ -290,5 +290,6 @@
 "5609680":{"name":"恩波聆曲 Demo","type":"demo","prices":[[1798464544,0,0,0]]},
 "5629680":{"name":"Bluff","type":"game","prices":[[1798463752,1549,1549,0]]},
 "5649680":{"name":"Memory Games Summer Soundtrack","type":"music","prices":[[1798464087,1370,1370,0]]},
-"5719680":{"name":"Wavestorm Demo","type":"demo","prices":[[1798464484,0,0,0]]}
+"5719680":{"name":"Wavestorm Demo","type":"demo","prices":[[1798464484,0,0,0]]},
+"5819680":{"name":"Wayfellow","type":"game","prices":[[1798848430,3186,3749,15,1800036018]]}
 }

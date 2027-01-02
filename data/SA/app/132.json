@@ -79,7 +79,7 @@
 "1721320":{"name":"Legend Of The Ape - Supporter Art Pack","type":"dlc","prices":[[1798464047,275,275,0]]},
 "1731320":{"name":"Relentless Frontier Demo","type":"demo","prices":[[1798464226,0,0,0]]},
 "1751320":{"name":"HotGirls Sliding Puzzle","type":"game","prices":[[1798463993,198,795,75,1799085600]]},
-"1761320":{"name":"Poly Puzzle: Furries 2","type":"game","prices":[[1798464192,609,609,0]]},
+"1761320":{"name":"Poly Puzzle: Furries 2","type":"game","prices":[[1798464192,609,609,0],[1798848109,182,609,70,1800036000]]},
 "1771320":{"name":"Project XZ","type":"game","prices":[[1798464201,397,795,50,1799085600]]},
 "1811320":{"name":"Fantasy Grounds - D&D Adventurers League 10-08 Volatile Thoughts","type":"dlc","prices":[[1798463901,717,1195,40,1799085600]]},
 "1831320":{"name":"Rescue Team: Power Eaters","type":"game","prices":[[1798464226,478,1595,70,1799085600]]},
@@ -239,5 +239,6 @@
 "5711320":{"name":"Indie Game Dev Handbook - Supporter Pack","type":"dlc","prices":[[1798464006,1549,1549,0]]},
 "5731320":{"name":"One Million Mines Demo","type":"demo","prices":[[1798464149,0,0,0]]},
 "5831320":{"name":"LIFT Demo","type":"demo","prices":[[1798761096,0,0,0]]},
-"5921320":{"name":"Kingpin of the Strip Demo","type":"demo","prices":[[1798588450,0,0,0]]}
+"5921320":{"name":"Kingpin of the Strip Demo","type":"demo","prices":[[1798588450,0,0,0]]},
+"6021320":{"name":"Grand Prix Memories Demo","type":"demo","prices":[[1798847864,0,0,0]]}
 }

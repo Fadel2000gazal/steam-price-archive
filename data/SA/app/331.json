@@ -261,5 +261,6 @@
 "5633310":{"name":"HT desktop","type":"software","prices":[[1798463995,894,1052,15,1798740012],[1798761041,1052,1052,0]]},
 "5773310":{"name":"Demon Lord's Castle Demo","type":"demo","prices":[[1798463840,0,0,0]]},
 "5793310":{"name":"Suika Game Planet Pixel Hero's Journey","type":"dlc","prices":[[1798464524,685,685,0]]},
-"5893310":{"name":"Hamstrr: Run & Roam Demo","type":"demo","prices":[[1798463972,0,0,0]]}
+"5893310":{"name":"Hamstrr: Run & Roam Demo","type":"demo","prices":[[1798463972,0,0,0]]},
+"5983310":{"name":"Escape to Ariah - Emberwyrm Pack","type":"dlc","prices":[[1798847787,909,909,0]]}
 }

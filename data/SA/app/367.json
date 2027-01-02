@@ -145,6 +145,7 @@
 "2903670":{"name":"GreenColdBody","type":"game","prices":[[1798463964,262,525,50,1799085600]]},
 "2913670":{"name":"Paraplasm: Beyond the Veil","type":"game","prices":[[1798464163,137,275,50,1799085600]]},
 "2943670":{"name":"Night Club Simulator","type":"game","prices":[[1798464129,659,3295,80,1799085600]]},
+"2953670":{"name":"To Hell and Back Demo","type":"demo","prices":[[1798848360,0,0,0]]},
 "2963670":{"name":"Check Inn Demo","type":"demo","prices":[[1798463782,0,0,0]]},
 "2973670":{"name":"Hotel Architect Demo","type":"demo","prices":[[1798463993,0,0,0]]},
 "2993670":{"name":"Origami Ninja Star Demo","type":"demo","prices":[[1798464155,0,0,0]]},
@@ -262,5 +263,6 @@
 "5663670":{"name":"Beezarr Demo","type":"demo","prices":[[1798463737,0,0,0]]},
 "5673670":{"name":"Tengri Survivors","type":"game","prices":[[1798464362,818,909,10,1798653616],[1798675225,909,909,0]]},
 "5793670":{"name":"KOCHEGAR Demo","type":"demo","prices":[[1798497432,0,0,0]]},
-"5803670":{"name":"Sword Repair Shop Demo","type":"demo","prices":[[1798464348,0,0,0]]}
+"5803670":{"name":"Sword Repair Shop Demo","type":"demo","prices":[[1798464348,0,0,0]]},
+"5913670":{"name":"Formula Scia 06 Demo","type":"demo","prices":[[1798847834,0,0,0]]}
 }

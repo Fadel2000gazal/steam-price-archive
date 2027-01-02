@@ -177,7 +177,7 @@
 "3790880":{"name":"Kanbello - Portable Edition","type":"dlc","prices":[[1798464027,8046,11495,30,1799085600]]},
 "3800880":{"name":"Guac & Load","type":"game","prices":[[1798463966,0,0,0]]},
 "3820880":{"name":"Rush Roulette","type":"game","prices":[[1798464258,609,609,0]]},
-"3830880":{"name":"Space Memory: Chinchillas","type":"game","prices":[[1798464310,609,609,0]]},
+"3830880":{"name":"Space Memory: Chinchillas","type":"game","prices":[[1798464310,609,609,0],[1798848239,182,609,70,1800036000]]},
 "3840880":{"name":"Pivot of Hearts Soundtrack","type":"music","prices":[[1798464180,1046,1395,25,1799085600]]},
 "3870880":{"name":"SpongeBob SquarePants: Titans of the Tide - Plankton's Portal Challenge DLC","type":"dlc","prices":[[1798464319,1124,2249,50,1799085600]]},
 "3880880":{"name":"Food Facility","type":"game","prices":[[1798463927,0,0,0]]},
@@ -247,6 +247,8 @@
 "5620880":{"name":"If You Flip a Bear: A Hangul Puzzle","type":"game","prices":[[1798464003,1549,1549,0]]},
 "5660880":{"name":"Chess Champs Demo","type":"demo","prices":[[1798463784,0,0,0]]},
 "5670880":{"name":"Nancy Drew®: Alibi in Ashes Strategy Guide","type":"dlc","prices":[[1798464121,1199,1199,0]]},
+"5830880":{"name":"The Forge","type":"game","prices":[[1798848309,0,0,0]]},
+"5840880":{"name":"Derby Day","type":"game","prices":[[1798847738,2039,2399,15,1799431238]]},
 "5880880":{"name":"Black Canopy Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5890880":{"name":"Morituri Demo","type":"demo","prices":[[1798464106,0,0,0]]}
 }

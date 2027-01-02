@@ -31,7 +31,7 @@
 "814570":{"name":"The Great Escape","type":"game","prices":[[1798464380,208,995,79,1799085600]]},
 "824570":{"name":"Kine","type":"game","prices":[[1798464032,4495,4495,0]]},
 "854570":{"name":"Pamali: Indonesian Folklore Horror","type":"game","prices":[[1798464160,3295,3295,0]]},
-"864570":{"name":"Chocolate makes you happy 6","type":"game","prices":[[1798463787,609,609,0]]},
+"864570":{"name":"Chocolate makes you happy 6","type":"game","prices":[[1798463787,609,609,0],[1798847684,182,609,70,1800036000]]},
 "894570":{"name":"Supaplex HARD","type":"game","prices":[[1798464339,2995,2995,0]]},
 "904570":{"name":"TOK","type":"game","prices":[[1798464423,200,275,27,1799085600]]},
 "914570":{"name":"Cadria Item Shop - Business Pass","type":"dlc","prices":[[1798463767,2195,2195,0]]},
@@ -275,6 +275,7 @@
 "5774570":{"name":"Penny Acres Demo","type":"demo","prices":[[1798464169,0,0,0]]},
 "5784570":{"name":"STEEL PRINCESS Demo","type":"demo","prices":[[1798464564,0,0,0]]},
 "5854570":{"name":"FOB Thunder Demo","type":"demo","prices":[[1798463927,0,0,0]]},
+"5864570":{"name":"奇妙小屋 Demo","type":"demo","prices":[[1798848485,0,0,0]]},
 "5884570":{"name":"1000 Princes 2 Demo: Loving You Is My Duty","type":"demo","prices":[[1798463677,0,0,0]]},
 "5904570":{"name":"Inknest Demo","type":"demo","prices":[[1798761057,0,0,0]]},
 "5944570":{"name":"Harvest Millions Idle Farm Demo","type":"demo","prices":[[1798674807,0,0,0]]}

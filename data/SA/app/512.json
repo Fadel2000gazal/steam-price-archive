@@ -259,5 +259,6 @@
 "5655120":{"name":"Desktop Budgies DEMO","type":"demo","prices":[[1798463840,0,0,0]]},
 "5805120":{"name":"Samurai's Odyssey - Supporter Pack","type":"dlc","prices":[[1798464264,1619,1799,10,1798567227],[1798588705,1799,1799,0]]},
 "5825120":{"name":"Execution List Demo","type":"demo","prices":[[1798463893,0,0,0]]},
-"5845120":{"name":"Too Fun Demo","type":"demo","prices":[[1798464426,0,0,0]]}
+"5845120":{"name":"Too Fun Demo","type":"demo","prices":[[1798464426,0,0,0]]},
+"5855120":{"name":"Turtle Soup Detective","type":"game","prices":[[1798848387,2159,2399,10,1799431213]]}
 }

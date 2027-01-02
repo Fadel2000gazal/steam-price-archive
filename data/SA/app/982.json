@@ -42,7 +42,7 @@
 "769820":{"name":"Gravel Free car Ford Bronco","type":"dlc","prices":[[1798463961,0,0,0]]},
 "799820":{"name":"Crossing Souls Soundtrack","type":"dlc","prices":[[1798463815,330,1650,80,1799085600]]},
 "809820":{"name":"DreadStar Demo","type":"demo","prices":[[1798463861,0,0,0]]},
-"819820":{"name":"Super Seducer - Bonus Video 3: Earning the Kiss","type":"dlc","prices":[[1798464342,1195,1195,0]]},
+"819820":{"name":"Super Seducer - Bonus Video 3: Earning the Kiss","type":"dlc","prices":[[1798464342,1195,1195,0],[1798848273,370,1195,69,1799431200]]},
 "839820":{"name":"Match Connect Challenge","type":"game","prices":[[1798464078,299,599,50,1799085600]]},
 "859820":{"name":"TripTrip","type":"game","prices":[[1798464444,270,795,66,1799085600]]},
 "899820":{"name":"Rocksmith® 2014 Edition – Remastered – Paramore - “Rose-Colored Boy”","type":"dlc","prices":[[1798464240,795,795,0]]},
@@ -286,5 +286,6 @@
 "5789820":{"name":"Ability Roulette - Last Round Express - #1 Blackmere Case","type":"dlc","prices":[[1798463689,1549,1549,0]]},
 "5839820":{"name":"Car Repair Simulator: Prologue - Early Days","type":"game","prices":[[1798463772,0,0,0]]},
 "5859820":{"name":"Beat-Sensei - Supporter Pack","type":"dlc","prices":[[1798463737,1549,1549,0]]},
-"5869820":{"name":"The Eleventh Bell Demo","type":"demo","prices":[[1798464374,0,0,0]]}
+"5869820":{"name":"The Eleventh Bell Demo","type":"demo","prices":[[1798464374,0,0,0]]},
+"5949820":{"name":"Hero Autobattler - Starter Pack","type":"dlc","prices":[[1798847887,909,909,0]]}
 }

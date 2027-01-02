@@ -44,7 +44,7 @@
 "90728":{"name":"PARRYGON Complete","type":"bundle","prices":[[1798464166,1175,2945,60,1799085600]]},
 "100720":{"name":"LawnUp!","type":"bundle","prices":[[1798464044,5645,9984,43,1799085600]]},
 "100721":{"name":"Oomi's Nook x Book Nook","type":"bundle","prices":[[1798463754,4903,4903,0]]},
-"100723":{"name":"KORRIDOR x Rising Hell","type":"bundle","prices":[[1798464038,2968,4183,29,1799085600]]},
+"100723":{"name":"KORRIDOR x Rising Hell","type":"bundle","prices":[[1798464038,2968,4183,29,1799085600],[1798847947,2104,4183,50,1799085600]]},
 "100724":{"name":"Caspianborn Publishing Bundle","type":"bundle","prices":[[1798463754,6025,8948,33,1799085600]]},
 "100725":{"name":"Fruitbus + Locomoto","type":"bundle","prices":[[1798463937,4634,9268,50,1799085600]]},
 "100726":{"name":"Cozyrama x Cloud Getaway","type":"bundle","prices":[[1798463796,2860,3913,27,1799085600]]},
@@ -52,5 +52,5 @@
 "100729":{"name":"NecroSmash + Patch Quest","type":"bundle","prices":[[1798464123,2518,6114,59,1799085600]]},
 "110720":{"name":"Indian Horror Double Feature","type":"bundle","prices":[[1798463703,1223,3143,61,1799085600]]},
 "110721":{"name":"dotAGE x Combolands","type":"bundle","prices":[[1798463802,3758,5781,35,1799085600]]},
-"110727":{"name":"Perfectly Folded x Swish and Flick","type":"bundle","prices":[[1798464172,3346,3778,11,1798826441]]}
+"110727":{"name":"Perfectly Folded x Swish and Flick","type":"bundle","prices":[[1798464172,3346,3778,11,1798826441],[1798848091,3778,3778,0]]}
 }

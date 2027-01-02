@@ -222,7 +222,7 @@
 "4878150":{"name":"VoidEvolve","type":"game","prices":[[1798464472,1349,1349,0]]},
 "4888150":{"name":"Masters of the Universe™: Legends Unite","type":"game","prices":[[1798464078,3974,5299,25,1799085600]]},
 "4898150":{"name":"Mandat","type":"game","prices":[[1798464076,1006,1549,35,1799085600]]},
-"4928150":{"name":"Huiyu Party Run Demo","type":"demo","prices":[[1798463995,0,0,0]]},
+"4928150":{"name":"Huiyu Party Run Demo","type":"demo","prices":[[1798463995,0,0,0],[1798848520,null]]},
 "4968150":{"name":"Farm Together 2 - Zen Pack","type":"dlc","prices":[[1798463911,1214,1349,10,1799085600]]},
 "5018150":{"name":"Cage Legacy Demo","type":"demo","prices":[[1798463767,0,0,0]]},
 "5038150":{"name":"Core Logistics Demo","type":"demo","prices":[[1798463807,0,0,0]]},
@@ -257,5 +257,7 @@
 "5798150":{"name":"Cash on the Loose","type":"game","prices":[[1798463774,1439,1799,20,1799690431]]},
 "5828150":{"name":"Shadebound Demo","type":"demo","prices":[[1798464279,0,0,0]]},
 "5838150":{"name":"鸥式炸薯条 Frites à la Gull Demo","type":"demo","prices":[[1798464567,0,0,0]]},
-"5988150":{"name":"Retrograde Nexus Demo","type":"demo","prices":[[1798464229,0,0,0]]}
+"5958150":{"name":"禁止出院 Demo","type":"demo","prices":[[1798848503,0,0,0]]},
+"5988150":{"name":"Retrograde Nexus Demo","type":"demo","prices":[[1798464229,0,0,0]]},
+"6058150":{"name":"Galvarino Regresa Demo","type":"demo","prices":[[1798847845,0,0,0]]}
 }

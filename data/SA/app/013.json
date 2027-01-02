@@ -258,5 +258,6 @@
 "5680130":{"name":"Fatal Dice","type":"game","prices":[[1798588311,2399,2399,0]]},
 "5690130":{"name":"Drain The Pit Demo","type":"demo","prices":[[1798463861,0,0,0]]},
 "5770130":{"name":"Ikoi River Demo","type":"demo","prices":[[1798464003,0,0,0]]},
-"5790130":{"name":"Belt Bound Boxing Demo","type":"demo","prices":[[1798463740,0,0,0]]}
+"5790130":{"name":"Belt Bound Boxing Demo","type":"demo","prices":[[1798463740,0,0,0]]},
+"5920130":{"name":"Finding Julia","type":"game","prices":[[1798847820,0,0,0]]}
 }

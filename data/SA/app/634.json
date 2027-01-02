@@ -244,8 +244,9 @@
 "5586340":{"name":"Cozy Chess","type":"game","prices":[[1798463810,609,609,0]]},
 "5606340":{"name":"ExoImperium: Space Tycoon","type":"game","prices":[[1798463893,0,0,0]]},
 "5636340":{"name":"Life Ruckus","type":"game","prices":[[1798464050,1079,1199,10,1798912843]]},
-"5676340":{"name":"Doodle Chimera","type":"game","prices":[[1798463856,1019,1199,15,1798826450]]},
+"5676340":{"name":"Doodle Chimera","type":"game","prices":[[1798463856,1019,1199,15,1798826450],[1798847754,1199,1199,0]]},
 "5716340":{"name":"Taller Than Necessary Demo","type":"demo","prices":[[1798464354,0,0,0]]},
 "5736340":{"name":"Last Civilization: Inherited Flame - Northern Expedition","type":"dlc","prices":[[1798464040,909,909,0]]},
-"5776340":{"name":"Spitedeep Demo","type":"demo","prices":[[1798464316,0,0,0]]}
+"5776340":{"name":"Spitedeep Demo","type":"demo","prices":[[1798464316,0,0,0]]},
+"5926340":{"name":"Fumlo Demo","type":"demo","prices":[[1798847842,0,0,0]]}
 }

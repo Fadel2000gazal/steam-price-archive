@@ -203,7 +203,7 @@
 "4528890":{"name":"Incrementoad","type":"game","prices":[[1798464006,0,0,0]]},
 "4558890":{"name":"Faultline.Exe","type":"game","prices":[[1798463914,0,0,0]]},
 "4568890":{"name":"Legends of Rock Demo","type":"demo","prices":[[1798464047,0,0,0]]},
-"4588890":{"name":"Hack Protocol","type":"game","prices":[[1798463969,2349,2349,0]]},
+"4588890":{"name":"Hack Protocol","type":"game","prices":[[1798463969,2349,2349,0],[1798847876,2114,2349,10,1800036030]]},
 "4598890":{"name":"Click and Slash","type":"game","prices":[[1798463793,1679,2099,20,1799085600]]},
 "4608890":{"name":"VEINFORGE","type":"game","prices":[[1798464464,772,909,15,1799085600]]},
 "4618890":{"name":"Hidden Pets: 101 Cats in Toronto","type":"game","prices":[[1798463985,299,599,50,1799085600]]},
@@ -247,6 +247,7 @@
 "5618890":{"name":"Mortis Survivors: Blood Arena","type":"game","prices":[[1798464106,1549,1549,0]]},
 "5658890":{"name":"Portachrono Demo","type":"demo","prices":[[1798464192,0,0,0]]},
 "5688890":{"name":"Draw of War Demo","type":"demo","prices":[[1798463861,0,0,0]]},
+"5788890":{"name":"Dustline: Canyon Racers","type":"game","prices":[[1798847771,1239,1549,20,1800036011]]},
 "5798890":{"name":"Deadside \"Anarchy\" Skin Set","type":"dlc","prices":[[1798463832,1549,1549,0]]},
 "5898890":{"name":"Virtual Interactive Fireplace - Rabbits","type":"dlc","prices":[[1798464469,517,609,15,1798480844],[1798497921,609,609,0]]}
 }

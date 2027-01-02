@@ -44,7 +44,7 @@
 "991260":{"name":"Borderlands 2 VR","type":"game","prices":[[1798463754,5225,20900,75,1799085600]]},
 "1001260":{"name":"Bloody Chronicles Original Soundtrack","type":"dlc","prices":[[1798463749,488,1395,65,1799085600]]},
 "1011260":{"name":"Settlement Zero","type":"game","prices":[[1798464276,1724,3449,50,1799085600]]},
-"1021260":{"name":"Chocolate makes you happy: St.Patrick's Day","type":"game","prices":[[1798463787,609,609,0]]},
+"1021260":{"name":"Chocolate makes you happy: St.Patrick's Day","type":"game","prices":[[1798463787,609,609,0],[1798847684,182,609,70,1800036000]]},
 "1051260":{"name":"Forklift: Simulator","type":"game","prices":[[1798463930,318,795,60,1799085600]]},
 "1061260":{"name":"Click Space Miner 2","type":"game","prices":[[1798463793,0,0,0]]},
 "1071260":{"name":"Horizon Shift '81","type":"game","prices":[[1798463990,498,1995,75,1799085600]]},
@@ -187,7 +187,7 @@
 "3881260":{"name":"Ys X: Proud Nordics - S Lightning Shard Set","type":"dlc","prices":[[1798464512,592,592,0]]},
 "3921260":{"name":"仙之气 Demo","type":"demo","prices":[[1798464529,0,0,0]]},
 "3951260":{"name":"Miner to Die","type":"game","prices":[[1798464092,137,275,50,1799085600]]},
-"3981260":{"name":"Anime Dream Match: Predators","type":"game","prices":[[1798463708,609,609,0]]},
+"3981260":{"name":"Anime Dream Match: Predators","type":"game","prices":[[1798463708,609,609,0],[1798847601,182,609,70,1800036000]]},
 "4001260":{"name":"PhaigeX: Confiners Aptitude Exam","type":"demo","prices":[[1798464172,0,0,0]]},
 "4031260":{"name":"Jamp Demo","type":"demo","prices":[[1798464017,0,0,0]]},
 "4051260":{"name":"Static Signal","type":"game","prices":[[1798464328,2649,2649,0]]},
@@ -263,5 +263,6 @@
 "5681260":{"name":"Idle Mind Demo","type":"demo","prices":[[1798464001,0,0,0]]},
 "5711260":{"name":"Purrfect Order Demo","type":"demo","prices":[[1798464207,0,0,0]]},
 "5771260":{"name":"MICROBALISTA.","type":"game","prices":[[1798464089,179,299,40,1799344854]]},
-"5851260":{"name":"Claw Your Way Out! Demo","type":"demo","prices":[[1798463793,0,0,0]]}
+"5851260":{"name":"Claw Your Way Out! Demo","type":"demo","prices":[[1798463793,0,0,0]]},
+"5871260":{"name":"Nobody Told The Gnomes Demo","type":"demo","prices":[[1798848051,0,0,0]]}
 }

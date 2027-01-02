@@ -119,7 +119,7 @@
 "2619330":{"name":"INFECTED - Super Soldier Project - DEMO","type":"demo","prices":[[1798464006,0,0,0]]},
 "2629330":{"name":"MEMOLOGY: GOYDA","type":"game","prices":[[1798464087,262,525,50,1799085600]]},
 "2669330":{"name":"StarL2","type":"game","prices":[[1798464325,525,525,0]]},
-"2679330":{"name":"Midnight Monitor - Halloween Forever","type":"dlc","prices":[[1798464089,525,525,0]]},
+"2679330":{"name":"Midnight Monitor - Halloween Forever","type":"dlc","prices":[[1798464089,525,525,0],[1798848001,420,525,20,1799398800]]},
 "2689330":{"name":"Banana Drama - Alpaca","type":"dlc","prices":[[1798463730,239,299,20,1799085600]]},
 "2759330":{"name":"RealFlight Evolution - E-flite UMX Waco","type":"dlc","prices":[[1798464220,1295,1295,0]]},
 "2769330":{"name":"Line of Fire - Pirate Waltz Demo","type":"demo","prices":[[1798464054,0,0,0]]},
@@ -235,6 +235,8 @@
 "5589330":{"name":"Dokimon Frontier","type":"game","prices":[[1798463853,0,0,0]]},
 "5659330":{"name":"PinDonDracula","type":"game","prices":[[1798464180,2149,2149,0]]},
 "5809330":{"name":"Quad Damage Demo","type":"demo","prices":[[1798464209,0,0,0]]},
+"5839330":{"name":"Neon Roads 2030","type":"game","prices":[[1798848042,2149,2149,0]]},
 "5889330":{"name":"Save the Red Box Soundtrack","type":"music","prices":[[1798464267,0,0,0]]},
-"5899330":{"name":"Pocket Orbit Demo","type":"demo","prices":[[1798464189,0,0,0]]}
+"5899330":{"name":"Pocket Orbit Demo","type":"demo","prices":[[1798464189,0,0,0]]},
+"5919330":{"name":"Rigstead Demo","type":"demo","prices":[[1798848155,0,0,0]]}
 }

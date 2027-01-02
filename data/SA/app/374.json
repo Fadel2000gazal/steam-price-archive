@@ -249,7 +249,8 @@
 "5453740":{"name":"RIFT - Celestial Unicorn Power Pack","type":"dlc","prices":[[1798464231,6699,6699,0]]},
 "5563740":{"name":"Appulse Original Soundtrack","type":"music","prices":[[1798463710,1395,1395,0]]},
 "5593740":{"name":"Hammer & Harvest Soundtrack","type":"music","prices":[[1798463972,1549,1549,0]]},
-"5653740":{"name":"LAST SURVIVORS: The Fallen Kingdom","type":"game","prices":[[1798464044,1239,1549,20,1798826445]]},
+"5603740":{"name":"Task Bar Farm: Costume Pack","type":"dlc","prices":[[1798848289,1084,1549,30,1800036026]]},
+"5653740":{"name":"LAST SURVIVORS: The Fallen Kingdom","type":"game","prices":[[1798464044,1239,1549,20,1798826445],[1798847955,1549,1549,0]]},
 "5673740":{"name":"Pirate Island: Tidy Up the Treasury! Demo","type":"demo","prices":[[1798464180,0,0,0]]},
 "5733740":{"name":"Small Town Racing: Idle Demo","type":"demo","prices":[[1798464299,0,0,0]]},
 "5763740":{"name":"Deicide Demo","type":"demo","prices":[[1798463838,0,0,0]]},
@@ -257,5 +258,6 @@
 "5803740":{"name":"Weststone Chronicles Demo","type":"demo","prices":[[1798464488,0,0,0]]},
 "5813740":{"name":"Black Pilgrimage Demo","type":"demo","prices":[[1798588124,0,0,0]]},
 "5873740":{"name":"You will be ERAZED","type":"game","prices":[[1798464512,0,0,0]]},
+"5913740":{"name":"One Wall: NYC Handball","type":"game","prices":[[1798848066,0,0,0]]},
 "5943740":{"name":"Fluffy Coworkers Demo","type":"demo","prices":[[1798463925,0,0,0]]}
 }

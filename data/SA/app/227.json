@@ -235,7 +235,7 @@
 "5342270":{"name":"Sketch Defense","type":"game","prices":[[1798464293,337,1349,75,1799085600]]},
 "5372270":{"name":"Flux Fall","type":"game","prices":[[1798463927,0,0,0]]},
 "5382270":{"name":"KEYS","type":"game","prices":[[1798464030,1335,1335,0]]},
-"5392270":{"name":"Swish and Flick: Tidy Up Together","type":"game","prices":[[1798464348,1919,2399,20,1798826441]]},
+"5392270":{"name":"Swish and Flick: Tidy Up Together","type":"game","prices":[[1798464348,1919,2399,20,1798826441],[1798848277,2399,2399,0]]},
 "5402270":{"name":"SideTower Demo","type":"demo","prices":[[1798464288,0,0,0]]},
 "5442270":{"name":"GRIMBLE","type":"game","prices":[[1798463964,1239,1549,20,1798740048],[1798761012,1549,1549,0]]},
 "5552270":{"name":"Fantasy Grounds - Grim Hollow: Adventures in Etharis","type":"dlc","prices":[[1798463904,9999,9999,0]]},
@@ -246,5 +246,8 @@
 "5682270":{"name":"Benareal: A Strange Night Demo","type":"demo","prices":[[1798463740,0,0,0]]},
 "5692270":{"name":"Overspin Demo","type":"demo","prices":[[1798464158,0,0,0]]},
 "5832270":{"name":"Iron Husk Demo","type":"demo","prices":[[1798464014,0,0,0]]},
-"5942270":{"name":"随便挂挂 Demo","type":"demo","prices":[[1798464564,0,0,0]]}
+"5872270":{"name":"Orbital Desktop","type":"game","prices":[[1798848069,487,609,20,1799431223]]},
+"5942270":{"name":"随便挂挂 Demo","type":"demo","prices":[[1798464564,0,0,0]]},
+"5972270":{"name":"Chest & Blade - Costume Pack","type":"dlc","prices":[[1798847681,1549,1549,0]]},
+"6012270":{"name":"The Backslides Demo","type":"demo","prices":[[1798848300,0,0,0]]}
 }

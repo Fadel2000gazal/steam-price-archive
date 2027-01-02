@@ -116,7 +116,7 @@
 "2650800":{"name":"新叶旅者与少年的回忆","type":"game","prices":[[1798464547,995,995,0]]},
 "2660800":{"name":"Solitude Demo","type":"demo","prices":[[1798464305,0,0,0]]},
 "2670800":{"name":"Sunrise GP","type":"game","prices":[[1798464339,1336,3534,62,1799085600]]},
-"2680800":{"name":"Twizzle Puzzle: Dogs","type":"game","prices":[[1798464449,609,609,0]]},
+"2680800":{"name":"Twizzle Puzzle: Dogs","type":"game","prices":[[1798464449,609,609,0],[1798848390,182,609,70,1800036000]]},
 "2710800":{"name":"Counter Attack","type":"game","prices":[[1798463810,275,275,0]]},
 "2730800":{"name":"Incursion2D","type":"game","prices":[[1798464006,0,0,0]]},
 "2740800":{"name":"Ys X: Nordics - Crystal Set (1)","type":"dlc","prices":[[1798464512,275,275,0]]},
@@ -233,6 +233,7 @@
 "5510800":{"name":"Super Clown Traps","type":"game","prices":[[1798464339,209,909,77,1799085600]]},
 "5650800":{"name":"UNHOLY PEPPERONI Demo","type":"demo","prices":[[1798464455,0,0,0]]},
 "5670800":{"name":"One Long Peel Demo","type":"demo","prices":[[1798464149,0,0,0]]},
+"5710800":{"name":"Jetsam","type":"game","prices":[[1798847930,2159,2399,10,1799431220]]},
 "5820800":{"name":"Cryo Corps Demo","type":"demo","prices":[[1798463817,0,0,0]]},
 "5970800":{"name":"Senio Demo","type":"demo","prices":[[1798761313,0,0,0]]}
 }

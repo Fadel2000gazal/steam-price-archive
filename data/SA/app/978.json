@@ -124,7 +124,7 @@
 "2739780":{"name":"Trainz 2022 DLC - ProTrain The Eastern Range","type":"dlc","prices":[[1798464438,2158,7195,70,1799085600]]},
 "2769780":{"name":"CleanFall","type":"game","prices":[[1798463793,1977,3295,40,1799085600]]},
 "2789780":{"name":"Hard landing: Demo","type":"demo","prices":[[1798463974,0,0,0]]},
-"2819780":{"name":"Neon Fantasy: Butterflies","type":"game","prices":[[1798464127,609,609,0]]},
+"2819780":{"name":"Neon Fantasy: Butterflies","type":"game","prices":[[1798464127,609,609,0],[1798848042,182,609,70,1800036000]]},
 "2829780":{"name":"Trail of Singularity Demo","type":"demo","prices":[[1798464432,0,0,0]]},
 "2859780":{"name":"Tennis Girl","type":"game","prices":[[1798464558,597,1195,50,1799085600]]},
 "2889780":{"name":"SPELLHACK!!","type":"game","prices":[[1798464316,279,1395,80,1799085600]]},
@@ -255,10 +255,12 @@
 "5539780":{"name":"敲叽 Demo","type":"demo","prices":[[1798464547,0,0,0]]},
 "5549780":{"name":"Breed a Slime Demo","type":"demo","prices":[[1798463759,0,0,0]]},
 "5559780":{"name":"The Weeping Swan: Digital Artbook","type":"dlc","prices":[[1798464535,1195,1195,0]]},
+"5589780":{"name":"Dream Military Builder","type":"game","prices":[[1798847762,2654,2949,10,1799431209]]},
 "5639780":{"name":"Knitstead","type":"game","prices":[[1798464035,1826,2149,15,1798480859],[1798497432,2149,2149,0]]},
 "5669780":{"name":"Bankrupt all Billionaires Demo","type":"demo","prices":[[1798463730,0,0,0]]},
 "5719780":{"name":"CarX Street — 10th Anniversary DLC","type":"dlc","prices":[[1798463774,0,0,0]]},
-"5829780":{"name":"Ravager OST II","type":"music","prices":[[1798464218,2211,2949,25,1798826431]]},
+"5809780":{"name":"Arena of Might","type":"game","prices":[[1798847607,0,0,0]]},
+"5829780":{"name":"Ravager OST II","type":"music","prices":[[1798464218,2211,2949,25,1798826431],[1798848136,2949,2949,0]]},
 "5839780":{"name":"Aquapark Simulator: Prologue - Early Days","type":"game","prices":[[1798463710,0,0,0]]},
 "5859780":{"name":"Beat-Sensei - HipHop Pack","type":"dlc","prices":[[1798463737,1199,1199,0]]}
 }

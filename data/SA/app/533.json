@@ -254,7 +254,7 @@
 "5545330":{"name":"BREACHPOINT Demo","type":"demo","prices":[[1798463759,0,0,0]]},
 "5565330":{"name":"Sun is Lava","type":"game","prices":[[1798464339,2949,2949,0]]},
 "5585330":{"name":"Chromosome Evil 2 artbook","type":"dlc","prices":[[1798463787,609,609,0]]},
-"5605330":{"name":"Arkheron Supporter Siren Pack","type":"dlc","prices":[[1798463715,0,0,0]]},
+"5605330":{"name":"Arkheron Supporter Siren Pack","type":"dlc","prices":[[1798463715,0,0,0],[1798848520,null]]},
 "5635330":{"name":"The Tailor Shop Demo","type":"demo","prices":[[1798464401,0,0,0]]},
 "5645330":{"name":"Tide Table Demo","type":"demo","prices":[[1798464410,0,0,0]]},
 "5675330":{"name":"Poop Digger","type":"game","prices":[[1798675038,959,1199,20,1799863228]]},

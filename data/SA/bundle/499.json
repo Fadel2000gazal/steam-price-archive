@@ -4,7 +4,7 @@
 "4998":{"name":"Myarcadegames Super Bundle","type":"bundle","prices":[[1798464019,1170,2342,50,1799085600]]},
 "24991":{"name":"Knights of the Chalice 2 - Archmage Edition","type":"bundle","prices":[[1798464035,6709,9585,30,1799085600]]},
 "24995":{"name":"\"Mysteria of the world: the forest of Death\" + Soundtrack + Artbook","type":"bundle","prices":[[1798464117,1157,2085,45,1799085600]]},
-"24997":{"name":"Remnants of Mosaic's bundle","type":"bundle","prices":[[1798463930,2980,7210,59,1799085600]]},
+"24997":{"name":"Remnants of Mosaic's bundle","type":"bundle","prices":[[1798463930,2980,7210,59,1799085600],[1798847831,5192,9422,45,1799085600]]},
 "34990":{"name":"Dude VS Zombies","type":"bundle","prices":[[1798463956,1443,5393,73,1799085600]]},
 "34991":{"name":"Souls of Chronos - Pray of the Stars bundle","type":"bundle","prices":[[1798464308,588,3351,82,1799085600]]},
 "34993":{"name":"Digital Eclipse and Atari Bundle","type":"bundle","prices":[[1798463720,4616,17575,74,1799085600]]},
@@ -46,5 +46,6 @@
 "104993":{"name":"Sea Beast Odyssey - Supporter Edition","type":"bundle","prices":[[1798464270,2752,2752,0]]},
 "104994":{"name":"Find The Needle + A Game About Digging A Hole Together","type":"bundle","prices":[[1798463683,4534,5308,15,1799085600]]},
 "104996":{"name":"Clues & Grids","type":"bundle","prices":[[1798464111,960,1393,31,1799085600]]},
+"104997":{"name":"The Logic Expedition","type":"bundle","prices":[[1798847642,1320,2124,38,1799085600]]},
 "104998":{"name":"The Wee Pier + Captain Whiskers: Incremental Seas","type":"bundle","prices":[[1798464404,1354,1731,22,1799085600]]}
 }

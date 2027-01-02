@@ -143,6 +143,7 @@
 "2741650":{"name":"Burning Wall","type":"game","prices":[[1798463764,525,525,0]]},
 "2761650":{"name":"Angel Legion-DLC X Maid (Pink)","type":"dlc","prices":[[1798463705,0,0,0]]},
 "2771650":{"name":"Spheric Bombs","type":"game","prices":[[1798464316,397,795,50,1799085600]]},
+"2781650":{"name":"Shutdown Declined","type":"game","prices":[[1798848213,1549,1549,0]]},
 "2791650":{"name":"100 Cats Berlin","type":"game","prices":[[1798463675,137,275,50,1799085600]]},
 "2821650":{"name":"Capitals Quizzer - Globe Mode","type":"dlc","prices":[[1798463772,349,795,56,1799085600]]},
 "2841650":{"name":"Sniper Dan","type":"game","prices":[[1798464299,3434,5440,37,1799085600]]},
@@ -259,8 +260,9 @@
 "5651650":{"name":"Drawn Below Demo","type":"demo","prices":[[1798463861,0,0,0]]},
 "5671650":{"name":"Matter Lab Demo","type":"demo","prices":[[1798464081,0,0,0]]},
 "5681650":{"name":"Tetherbore","type":"game","prices":[[1798464362,0,0,0]]},
-"5771650":{"name":"Ruckus Express: The Missing Finale","type":"game","prices":[[1798464256,2211,2949,25,1798826440]]},
+"5771650":{"name":"Ruckus Express: The Missing Finale","type":"game","prices":[[1798464256,2211,2949,25,1798826440],[1798848180,2949,2949,0]]},
 "5821650":{"name":"Voxlore","type":"game","prices":[[1798588948,0,0,0]]},
+"5851650":{"name":"Freehand Golf","type":"game","prices":[[1798847836,2699,2699,0]]},
 "5861650":{"name":"Sixteen Suns Demo","type":"demo","prices":[[1798464290,0,0,0]]},
 "5951650":{"name":"Max Bid Demo","type":"demo","prices":[[1798464081,0,0,0]]}
 }

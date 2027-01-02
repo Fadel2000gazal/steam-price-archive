@@ -14,7 +14,7 @@
 "42194":{"name":"Ultimate General Fan","type":"bundle","prices":[[1798464452,6148,19523,69,1799085600]]},
 "42198":{"name":"Deadside Supporter Pack","type":"bundle","prices":[[1798463832,2810,7029,60,1799085600]]},
 "42199":{"name":"Bugz Complete Set","type":"bundle","prices":[[1798463762,752,1862,60,1799085600]]},
-"52190":{"name":"Deluxe Edition","type":"bundle","prices":[[1798464515,30079,44587,33,1799085600]]},
+"52190":{"name":"Deluxe Edition","type":"bundle","prices":[[1798464515,30079,44587,33,1799085600],[1798848459,31428,45936,32,1799085600]]},
 "52191":{"name":"Bubbles & Hexagons","type":"bundle","prices":[[1798463762,2032,2032,0]]},
 "52197":{"name":"Spirit Bundle","type":"bundle","prices":[[1798464380,3689,4611,20,1799085600]]},
 "52198":{"name":"Time Management Bundle","type":"bundle","prices":[[1798464057,11359,17209,34,1799085600]]},
@@ -58,7 +58,7 @@
 "102198":{"name":"Automats and Astrals","type":"bundle","prices":[[1798463723,5206,5893,12,1799085600]]},
 "102199":{"name":"Health & Safety","type":"bundle","prices":[[1798464054,3463,4678,26,1799085600]]},
 "112191":{"name":"Organize my Shop 3: Christmas Shop x Christmas Gingerbread Cookie Shop","type":"bundle","prices":[[1798463787,3096,3096,0]]},
-"112193":{"name":"Block Bash + Ascent of the Dragon","type":"bundle","prices":[[1798463718,336,619,46,1798826444]]},
-"112194":{"name":"Block Bash + Ascent of the Dragon + Save the Sandcastle","type":"bundle","prices":[[1798463718,795,1071,26,1798826444]]},
-"112195":{"name":"Block Bash + Ascent of the Dragon + Save the Sandcastle + Endless Snake","type":"bundle","prices":[[1798463718,982,1536,36,1798826444]]}
+"112193":{"name":"Block Bash + Ascent of the Dragon","type":"bundle","prices":[[1798463718,336,619,46,1798826444],[1798847612,444,619,28,1799085600]]},
+"112194":{"name":"Block Bash + Ascent of the Dragon + Save the Sandcastle","type":"bundle","prices":[[1798463718,795,1071,26,1798826444],[1798847612,900,1071,16,1799085600]]},
+"112195":{"name":"Block Bash + Ascent of the Dragon + Save the Sandcastle + Endless Snake","type":"bundle","prices":[[1798463718,982,1536,36,1798826444],[1798847612,1084,1536,29,1799085600]]}
 }

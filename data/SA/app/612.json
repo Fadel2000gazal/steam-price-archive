@@ -274,6 +274,7 @@
 "5606120":{"name":"Rock Racer GOLD","type":"game","prices":[[1798464237,1799,1799,0]]},
 "5656120":{"name":"Federal Reserve Simulator - European Central Bank","type":"dlc","prices":[[1798463914,456,609,25,1798740021],[1798760961,609,609,0]]},
 "5806120":{"name":"Gooooolf! - Level Editor","type":"dlc","prices":[[1798463958,609,609,0]]},
+"5816120":{"name":"Plinkdom Demo","type":"demo","prices":[[1798848106,0,0,0]]},
 "5866120":{"name":"Drone Operations Demo","type":"demo","prices":[[1798463864,0,0,0]]},
 "5916120":{"name":"Fantasy Grounds - Traveller - Traders and Gunboats","type":"dlc","prices":[[1798588308,12499,12499,0]]}
 }

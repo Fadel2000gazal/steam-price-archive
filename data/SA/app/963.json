@@ -239,6 +239,7 @@
 "5079630":{"name":"GameGuide Notes","type":"software","prices":[[1798463943,2625,2625,0]]},
 "5129630":{"name":"Send Them to Hell Demo","type":"demo","prices":[[1798464276,0,0,0]]},
 "5149630":{"name":"魔法少女×幸せ××××バイト Demo","type":"demo","prices":[[1798464567,0,0,0]]},
+"5229630":{"name":"Flag Carrier","type":"game","prices":[[1798847826,0,0,0]]},
 "5249630":{"name":"JollyRoll Demo","type":"demo","prices":[[1798464022,0,0,0]]},
 "5269630":{"name":"Gloombo Demo","type":"demo","prices":[[1798463953,0,0,0]]},
 "5299630":{"name":"量化情绪 Demo","type":"demo","prices":[[1798464564,0,0,0]]},
@@ -255,5 +256,7 @@
 "5699630":{"name":"Pollinator Palooza Demo","type":"demo","prices":[[1798464189,0,0,0]]},
 "5799630":{"name":"Poolbound Demo","type":"demo","prices":[[1798464192,0,0,0]]},
 "5809630":{"name":"Moomin: Midsummer Madness - DIGITAL COLORING BOOK","type":"dlc","prices":[[1798464526,0,0,0]]},
+"5869630":{"name":"High Ground","type":"game","prices":[[1798847893,2359,2949,20,1800036016]]},
+"5889630":{"name":"Thread & Thistle Demo","type":"demo","prices":[[1798848344,0,0,0]]},
 "5999630":{"name":"The Feather King Demo","type":"demo","prices":[[1798761414,0,0,0]]}
 }

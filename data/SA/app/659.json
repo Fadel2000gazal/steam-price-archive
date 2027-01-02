@@ -45,7 +45,7 @@
 "1096590":{"name":"Atma","type":"game","prices":[[1798463720,0,0,0]]},
 "1116590":{"name":"Full Animal Party","type":"game","prices":[[1798463937,298,1195,75,1799085600]]},
 "1126590":{"name":"Alfelus","type":"game","prices":[[1798463698,795,795,0]]},
-"1146590":{"name":"Ultima Defesa","type":"game","prices":[[1798464452,1195,1195,0]]},
+"1146590":{"name":"Ultima Defesa","type":"game","prices":[[1798464452,1195,1195,0],[1798848390,298,1195,75,1800036000]]},
 "1156590":{"name":"Morels: The Hunt","type":"game","prices":[[1798464106,349,3495,90,1799085600]]},
 "1176590":{"name":"Seek Hearts","type":"game","prices":[[1798464273,2500,5000,50,1799085600]]},
 "1186590":{"name":"Unnamed Adventure/无名之旅","type":"game","prices":[[1798464458,795,795,0]]},
@@ -229,6 +229,7 @@
 "5556590":{"name":"Prison 41 Demo","type":"demo","prices":[[1798464198,0,0,0]]},
 "5566590":{"name":"Obstacle Blaster Demo","type":"demo","prices":[[1798464140,0,0,0]]},
 "5576590":{"name":"Haunted Heist - Supporter Pack","type":"dlc","prices":[[1798463974,1549,1549,0]]},
+"5616590":{"name":"Nail art Shop","type":"game","prices":[[1798848037,4299,4299,0]]},
 "5626590":{"name":"Soulbanner Demo","type":"demo","prices":[[1798464308,0,0,0]]},
 "5786590":{"name":"Frog Record","type":"game","prices":[[1798674764,1079,1349,20,1799863252]]},
 "5806590":{"name":"JOIN tiles - Stained Glass","type":"dlc","prices":[[1798464022,749,749,0]]}

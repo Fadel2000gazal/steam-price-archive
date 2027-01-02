@@ -243,5 +243,7 @@
 "5706460":{"name":"Sandcastle - Supporter Pack","type":"dlc","prices":[[1798464264,909,909,0]]},
 "5716460":{"name":"Megabonk Apocalypse Demo","type":"demo","prices":[[1798464084,0,0,0]]},
 "5736460":{"name":"Idle Immortal Path Demo","type":"demo","prices":[[1798464544,0,0,0]]},
-"5826460":{"name":"Hoverslam Demo","type":"demo","prices":[[1798463993,0,0,0]]}
+"5826460":{"name":"Hoverslam Demo","type":"demo","prices":[[1798463993,0,0,0]]},
+"5896460":{"name":"Your Laptop Can Run This: Defense","type":"game","prices":[[1798848454,0,0,0]]},
+"5956460":{"name":"INCORP: GNOME DLC","type":"dlc","prices":[[1798847916,0,0,0]]}
 }

@@ -101,7 +101,7 @@
 "2232550":{"name":"Sackboy™: A Big Adventure - Jellybean Paint Pack","type":"dlc","prices":[[1798464261,0,0,0]]},
 "2242550":{"name":"v2mixer","type":"software","prices":[[1798464461,0,0,0]]},
 "2252550":{"name":"Hope","type":"game","prices":[[1798463990,190,795,76,1799085600]]},
-"2292550":{"name":"Poly Memory: Butterflies","type":"game","prices":[[1798464189,609,609,0]]},
+"2292550":{"name":"Poly Memory: Butterflies","type":"game","prices":[[1798464189,609,609,0],[1798848109,182,609,70,1800036000]]},
 "2322550":{"name":"Fox4Elite","type":"game","prices":[[1798463932,3999,3999,0]]},
 "2342550":{"name":"TOONCOP","type":"game","prices":[[1798464426,0,0,0]]},
 "2362550":{"name":"Total Football","type":"game","prices":[[1798464426,795,795,0]]},
@@ -152,7 +152,7 @@
 "3462550":{"name":"Locomoto Demo","type":"demo","prices":[[1798464059,0,0,0]]},
 "3472550":{"name":"The Mr. Rabbit Magic Show","type":"game","prices":[[1798464389,0,0,0]]},
 "3482550":{"name":"A Day's Work","type":"game","prices":[[1798463683,597,1195,50,1799085600]]},
-"3492550":{"name":"Cybergrid: Beat Survivors Demo","type":"demo","prices":[[1798463822,0,0,0]]},
+"3492550":{"name":"Cybergrid: Beat Survivors Demo","type":"demo","prices":[[1798463822,0,0,0],[1798848520,null]]},
 "3502550":{"name":"OG World","type":"game","prices":[[1798464143,0,0,0]]},
 "3512550":{"name":"Hell Worlds Reinvigorated Demo","type":"demo","prices":[[1798463980,0,0,0]]},
 "3522550":{"name":"Adira Nusantara","type":"game","prices":[[1798463691,1850,1850,0]]},
@@ -221,7 +221,7 @@
 "5302550":{"name":"DEADWICK","type":"game","prices":[[1798463832,1084,1549,30,1799085600]]},
 "5342550":{"name":"ATC: Tower & Ground Demo","type":"demo","prices":[[1798463720,0,0,0]]},
 "5352550":{"name":"Help, My Capybaras Escaped! Demo","type":"demo","prices":[[1798463980,0,0,0]]},
-"5382550":{"name":"Trust No Fruit","type":"game","prices":[[1798464446,1239,1549,20,1798826453]]},
+"5382550":{"name":"Trust No Fruit","type":"game","prices":[[1798464446,1239,1549,20,1798826453],[1798848384,1549,1549,0]]},
 "5422550":{"name":"Memory Games Horses","type":"game","prices":[[1798464087,1370,1370,0]]},
 "5432550":{"name":"BLACKROT Demo","type":"demo","prices":[[1798463744,0,0,0]]},
 "5452550":{"name":"Glorybound","type":"game","prices":[[1798463953,636,909,30,1799085600]]},
@@ -238,5 +238,6 @@
 "5762550":{"name":"Oakhollow: A Hero's Tale Demo","type":"demo","prices":[[1798464140,0,0,0]]},
 "5782550":{"name":"Fire Toast Prototype Collection: RockThrow","type":"dlc","prices":[[1798463919,0,0,0]]},
 "5822550":{"name":"Beyond the Railway Demo","type":"demo","prices":[[1798760787,0,0,0]]},
+"5862550":{"name":"ATONEMENT","type":"game","prices":[[1798847617,1394,1549,10,1799431259]]},
 "5922550":{"name":"Mini Golf Park Demo","type":"demo","prices":[[1798464095,0,0,0]]}
 }

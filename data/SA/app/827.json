@@ -139,7 +139,7 @@
 "2858270":{"name":"The Storyteller","type":"game","prices":[[1798464398,0,0,0]]},
 "2868270":{"name":"Labyrinth: The Wizard's Cat","type":"game","prices":[[1798464040,1195,1195,0]]},
 "2878270":{"name":"Metal: Hellsinger VR","type":"game","prices":[[1798464089,1844,6149,70,1799085600]]},
-"2888270":{"name":"X8 - NEO-19 White DLC","type":"dlc","prices":[[1798464505,6149,6149,0]]},
+"2888270":{"name":"X8 - NEO-19 White DLC","type":"dlc","prices":[[1798464505,6149,6149,0],[1798848520,null]]},
 "2898270":{"name":"Casino Simulator","type":"game","prices":[[1798463774,1574,2249,30,1799085600]]},
 "2908270":{"name":"Snackroach","type":"game","prices":[[1798464299,1195,1195,0]]},
 "2918270":{"name":"Tech Shop Simulator","type":"game","prices":[[1798464359,2675,2675,0]]},
@@ -245,7 +245,7 @@
 "5218270":{"name":"TuriTopia – Cross-Screen AI Desktop Pet","type":"game","prices":[[1798464535,0,0,0]]},
 "5228270":{"name":"EXORCIST K9 Demo","type":"demo","prices":[[1798463893,0,0,0]]},
 "5238270":{"name":"El Paso, Elsewhere 2 Demo","type":"demo","prices":[[1798463877,0,0,0]]},
-"5288270":{"name":"Mightmancer","type":"game","prices":[[1798464092,4419,5199,15,1798826416]]},
+"5288270":{"name":"Mightmancer","type":"game","prices":[[1798464092,4419,5199,15,1798826416],[1798848004,5199,5199,0]]},
 "5298270":{"name":"The Crash","type":"game","prices":[[1798464371,909,909,0]]},
 "5308270":{"name":"Christmas Crackhead Soundtrack","type":"music","prices":[[1798463787,299,299,0]]},
 "5328270":{"name":"Kill Dee 2 - Untold Stories","type":"dlc","prices":[[1798464030,179,299,40,1798480806],[1798497426,299,299,0]]},
@@ -264,6 +264,7 @@
 "5768270":{"name":"Sawedoffmysteries for Kids: The Garden Gate","type":"game","prices":[[1798497692,545,909,40,1799085622]]},
 "5788270":{"name":"Rigged Claw Demo","type":"demo","prices":[[1798464231,0,0,0]]},
 "5798270":{"name":"Ashenreign","type":"game","prices":[[1798463718,0,0,0]]},
+"5808270":{"name":"DeadLoot","type":"game","prices":[[1798847730,2699,2699,0]]},
 "5828270":{"name":"The Cursed Hour – The Corrupted","type":"dlc","prices":[[1798761408,1549,1549,0]]},
 "5838270":{"name":"Pugs of War Demo","type":"demo","prices":[[1798464204,0,0,0]]}
 }

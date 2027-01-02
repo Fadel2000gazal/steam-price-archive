@@ -266,6 +266,6 @@
 "5797950":{"name":"Chaos Chess Definitive Edition - The Court of Blood","type":"dlc","prices":[[1798463782,1199,1199,0]]},
 "5817950":{"name":"坠于浮华的赤色神女 Demo","type":"demo","prices":[[1798464535,0,0,0]]},
 "5827950":{"name":"Nuclekern The Great Shredding","type":"game","prices":[[1798674986,2579,4299,40,1799863234]]},
-"5847950":{"name":"ZorcMaw Demo","type":"demo","prices":[[1798464518,0,0,0]]},
+"5847950":{"name":"ZorcMaw Demo","type":"demo","prices":[[1798464518,0,0,0],[1798848520,null]]},
 "5897950":{"name":"Fate Keep Demo","type":"demo","prices":[[1798463914,0,0,0]]}
 }

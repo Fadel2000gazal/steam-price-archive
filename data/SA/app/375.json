@@ -257,8 +257,10 @@
 "5563750":{"name":"The Dust of Battle Demo","type":"demo","prices":[[1798464374,0,0,0]]},
 "5573750":{"name":"Lethal Algorithm Demo","type":"demo","prices":[[1798464050,0,0,0]]},
 "5593750":{"name":"Penguinstead Demo","type":"demo","prices":[[1798464169,0,0,0]]},
+"5603750":{"name":"Task Bar Farm: Inventory Pack","type":"dlc","prices":[[1798848289,1084,1549,30,1800036043]]},
 "5613750":{"name":"Art Demo","type":"demo","prices":[[1798463715,0,0,0]]},
 "5623750":{"name":"Flipside 86","type":"game","prices":[[1798463925,3749,3749,0]]},
 "5653750":{"name":"Clown box","type":"game","prices":[[1798464538,609,609,0]]},
-"5783750":{"name":"ECHO MORTIS Demo","type":"demo","prices":[[1798463874,0,0,0]]}
+"5783750":{"name":"ECHO MORTIS Demo","type":"demo","prices":[[1798463874,0,0,0]]},
+"5913750":{"name":"ToneParse","type":"software","prices":[[1798848362,0,0,0]]}
 }
